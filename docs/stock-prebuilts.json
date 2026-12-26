@@ -73,14 +73,14 @@
     "recovery/root/lib/modules/gh_virt_wdt.ko": "45482b1469d790ee251727be671383ca367920d8c38dcf5c7e68f5b7254ca0e3",
     "recovery/root/lib/modules/gic_intr_routing.ko": "61187de06b712b99afd9be68fd3297b5888c630685a26ea91250add09d1e6722",
     "recovery/root/lib/modules/glink_pkt.ko": "51262bb0715b2b268c18b2e88cab3dc0652279098232df65e9587b4ac62caeba",
-    "recovery/root/lib/modules/goodix_brl_mmi.ko": "6fabfb3d9c0ee2510e76f25fa3216c348890800520c2df43fcf5a8435f152b67",
+    "recovery/root/lib/modules/goodix_brl_mmi.ko": "165363b417e2af740544c3b5a4fab55f05928a22d351c82e96e37efdfa79f18f",
     "recovery/root/lib/modules/governor_gpubw_mon.ko": "0709f2ccc642260665ad105561199300e2b51b5e34b69da8da976471cf6903de",
     "recovery/root/lib/modules/governor_msm_adreno_tz.ko": "36ecfa520a3d400afb9b699bac0935e17fc56938d6ea18d77c930fcad1e57ddc",
     "recovery/root/lib/modules/gpr_dlkm.ko": "9b93d099801165bcc081381bb1654d8c165a953fcda3220c112199615f96771d",
     "recovery/root/lib/modules/gpucc-parrot.ko": "200017de6ff614b19b3bdc1517253ce262f0bfed7d0092a42e5ded66673a52f0",
     "recovery/root/lib/modules/gpucc-sm4450.ko": "37efee6d3de06274e769ee52a5f508590404db293a530f5b433f51a31247957c",
     "recovery/root/lib/modules/gunyah_loader.ko": "82f5bcda5204a5ed0a340bb7259db8f01187a90333fa08f86dfd1c9124fa0cc8",
-    "recovery/root/lib/modules/hall_pen.ko": "ed9614b3d1012b653d988a9d7a40f58cef7aeb095b4335d19ada938593e4e3f7",
+    "recovery/root/lib/modules/hall_pen.ko": "aa6e5c8ebc337d1a94121f7ec9429bb392eff140369fb7a5debca0c7628048e5",
     "recovery/root/lib/modules/hdcp_qseecom_dlkm.ko": "efa4e78eae2076e6ac938b6e29515ec0af432cec5c8c7b09f5a9992d386dc77b",
     "recovery/root/lib/modules/heap_mem_ext_v01.ko": "41aa593264e97399433842737b1299ad0cf863c7aa157ab7719a684459d76ce9",
     "recovery/root/lib/modules/hung_task_enh.ko": "9c778a9706cadf6fa7e44befab81ad4fcebb011eeccaa82bdb53bbd31e2b6162",
@@ -106,10 +106,10 @@
     "recovery/root/lib/modules/mhi_dev_dtr.ko": "d5b2d8baf7d8815f10b1ee32d669d1b00086b8134efda7a143a228825d04a42f",
     "recovery/root/lib/modules/mhi_dev_uci.ko": "aefed5240626633709879a8e6c19754d41867cf0991a82cb06cc703d2e89acd1",
     "recovery/root/lib/modules/minidump.ko": "55a60cd834234d3b46860dddab6f4ab31ce390ba9d057b73798a736f9f943df0",
-    "recovery/root/lib/modules/mmi_annotate.ko": "20932a54a8eb640b848193ebbceb29cc36e4c85f339322aaaab6a6f4ddc9758a",
+    "recovery/root/lib/modules/mmi_annotate.ko": "5ae2cf78e881f85dda5423399bc7bcfe30c40ef3e668b3a2f092518814ad00ff",
     "recovery/root/lib/modules/mmi_charger.ko": "9923f3e254afc40e89089e67eba5cb1f46bb8904bb0267d5009e1e44100977d2",
-    "recovery/root/lib/modules/mmi_info.ko": "4cb991795c2e03202dc9eb6bd5d654e4b6385f755bd2b3b722c0dda4bbcb7875",
-    "recovery/root/lib/modules/mmi_relay.ko": "ff813c17f205b0352d76a7b07cd3dbfe52363f2144307d6f1a773586c4f0e7b4",
+    "recovery/root/lib/modules/mmi_info.ko": "6610801425a1f251b883a20fc8f0a38b99ab777f8b277360ad8fa9b22439b34e",
+    "recovery/root/lib/modules/mmi_relay.ko": "1c5f1e039df1f8e88032686060b113fbca4c777e3b28577fc9d45f46762fb6ca",
     "recovery/root/lib/modules/modules.alias": "c4e8d82526ef053530e7bc30dcc9d3bf1339e195df85a3ceccba64ad25126e06",
     "recovery/root/lib/modules/modules.blocklist": "f941200055136153dd1303d7204e66d52c2bece02e54158fe3b395db66d600f5",
     "recovery/root/lib/modules/modules.dep": "aa80c4f6e2c464df57a4e3ddfcc2dd47b596b29c057c54ce914e217bba9e1f93",
@@ -130,7 +130,7 @@
     "recovery/root/lib/modules/msm_sysstats.ko": "926c918d943218f168cc835c0cf0673c29468879bd21bf847e718bcd5b2d1530",
     "recovery/root/lib/modules/nvmem_qcom-spmi-sdam.ko": "43ae0ad591db2d80819411b35e71a0950f3826765fe3c20a44ffd3ea42b28e38",
     "recovery/root/lib/modules/nvmem_qfprom.ko": "557a8202cd117e666aea15635ad4ba0099b026df5bd3289bd359941e63b67f12",
-    "recovery/root/lib/modules/panel_event_notifier.ko": "99e4930b85536a25386d00b3f053b63e86c9c21d1b7dbedf863d7bd7cf246f1c",
+    "recovery/root/lib/modules/panel_event_notifier.ko": "30fa9b19671a975909542fdca76b54d01b79f61e4a1944272875e6b753a79031",
     "recovery/root/lib/modules/pci-msm-drv.ko": "f81b1871506aa60c549c198777cbaefb45ab505a224ba3a6e462ee1bb3318df9",
     "recovery/root/lib/modules/pdr_interface.ko": "42ba86748f502968cef8e0a2abf9232f8532567ebde944507d34b975006a6fb8",
     "recovery/root/lib/modules/phy-generic.ko": "fe062319fe3dac3cfd2c887ab8ad0ba7776dc050e1027a47e89ddc9a0668062b",
@@ -237,7 +237,7 @@
     "recovery/root/lib/modules/sdhci-msm.ko": "83eb90eea2500fa9279c0b771a2be91ecef11c31dcf071b6e442426a8b17dcbe",
     "recovery/root/lib/modules/sdpm_clk.ko": "4f06d1de07e06db35e17339bfc1d1d7a338800d21b802f7b4ada8f9425f69ccb",
     "recovery/root/lib/modules/secure_buffer.ko": "6c00fac0d7b71bdd297f82bb1b86a75f9c9669687f2d361542e3c985e03db194",
-    "recovery/root/lib/modules/sensors_class.ko": "6b9420116901c91ad335353d133b1e5ac4b341f44b406fabc9ff54c216af8f50",
+    "recovery/root/lib/modules/sensors_class.ko": "a180c3e7cb1434ec9cdbebb02eecfc304a7cf6e2af80c45c5bfa7263f46117a5",
     "recovery/root/lib/modules/sg.ko": "b04d0b756756f73b404b557025082a5804dab66b69c41219a2a7f875528dca02",
     "recovery/root/lib/modules/si_core_module.ko": "9034834341688ace073f9e2c907198e231befdc07fa8ce930b7a065d0fe2ebb7",
     "recovery/root/lib/modules/slim-qcom-ngd-ctrl.ko": "76384f846018a849e2dd768ae4e722c008da6cb817ea00f29964074c7f16fc5d",
@@ -267,7 +267,7 @@
     "recovery/root/lib/modules/thermal_config.ko": "236506fd5d45514db1e0a01ee54087b1363dd94ec9f4224cbac5f2661756ef6f",
     "recovery/root/lib/modules/thermal_pause.ko": "9696e4e96444d4c717a882391eb3af9261915fd827cc32a521ec712e379d9693",
     "recovery/root/lib/modules/tmecom-intf.ko": "10ee14fbb73824a9112ade1866e4f18dc2b0f01ce88bea5bf6ad45f8e0a31eca",
-    "recovery/root/lib/modules/touchscreen_mmi.ko": "fbdcf05e2713e07e1698b0b71d2b4061c32ee9097e1bdfc8474540993bef6ae0",
+    "recovery/root/lib/modules/touchscreen_mmi.ko": "1fb843827a6cb0c1c73e1ecdee29b29f677363cc99ed1207b17e561d692e78ee",
     "recovery/root/lib/modules/tz_log_dlkm.ko": "688ff106a222175f08e2b3ff55a915cfeeb028c92dc5b97735ecff157b14e0be",
     "recovery/root/lib/modules/ucsi_qti_glink.ko": "aafde4a7c1a4bcb14648b9dd4d22a062768835f49201d9cf51e69518df58bd3e",
     "recovery/root/lib/modules/ufs-qcom.ko": "d2ea3d2e75cafc2e7fba1dcc28ad4517a1e8ac431b8df645b9b62ab88c7eba80",
@@ -281,6 +281,56 @@
     "recovery/root/lib/firmware/csot_goodix_cfg_group.bin": "b249ffd1985ba852c7272cb91e205f5d7bafd2044cdeeb358eb08eaf514a1eaf",
     "recovery/root/lib/firmware/goodix-csot-gt9916P-25012409-67933DE8-mona.bin": "47d9625a62ed5e0d09077f27debe83f4ba88567d0d98c43fb0cbc07ba78eaa24",
     "recovery/root/lib/firmware/goodix-tm-gt9916P-25012410-6793047A-mona.bin": "b8f516cf3f2343fb39924c1333267d7825edde71002f0df43c28c5cbb0f29988",
-    "recovery/root/lib/firmware/tm_goodix_cfg_group.bin": "5183c4fed4ef09feed0a66e1fe6fd3326648b9187f1e2a8500400080738d5d8e"
+    "recovery/root/lib/firmware/tm_goodix_cfg_group.bin": "5183c4fed4ef09feed0a66e1fe6fd3326648b9187f1e2a8500400080738d5d8e",
+    "recovery/root/lib/firmware/goodix-tm-gt9916P-2501240A-6793047A-mona.bin": "b8f516cf3f2343fb39924c1333267d7825edde71002f0df43c28c5cbb0f29988",
+    "recovery/root/vendor/firmware/goodix-tm-gt9916P-2501240A-6793047A-mona.bin": "b8f516cf3f2343fb39924c1333267d7825edde71002f0df43c28c5cbb0f29988"
+  },
+  "boost_touch_test_overlay": {
+    "firmware_build": "W1VAS36.62-22-26-1 (Boost CID50)",
+    "model": "XT2517-1",
+    "kernel_module_version": "6.6.87; compatible runtime kernel unverified",
+    "notes": "Only listed touch module files and stock-name firmware aliases were changed. Other prebuilts retain their original provenance. This is experimental; native Boost Android 16 decryption and module ABI compatibility are not verified.",
+    "files": {
+      "recovery/root/lib/firmware/goodix-tm-gt9916P-2501240A-6793047A-mona.bin": {
+        "upstream_sha256": null,
+        "sha256": "b8f516cf3f2343fb39924c1333267d7825edde71002f0df43c28c5cbb0f29988"
+      },
+      "recovery/root/lib/modules/goodix_brl_mmi.ko": {
+        "upstream_sha256": "6fabfb3d9c0ee2510e76f25fa3216c348890800520c2df43fcf5a8435f152b67",
+        "sha256": "165363b417e2af740544c3b5a4fab55f05928a22d351c82e96e37efdfa79f18f"
+      },
+      "recovery/root/lib/modules/hall_pen.ko": {
+        "upstream_sha256": "ed9614b3d1012b653d988a9d7a40f58cef7aeb095b4335d19ada938593e4e3f7",
+        "sha256": "aa6e5c8ebc337d1a94121f7ec9429bb392eff140369fb7a5debca0c7628048e5"
+      },
+      "recovery/root/lib/modules/mmi_annotate.ko": {
+        "upstream_sha256": "20932a54a8eb640b848193ebbceb29cc36e4c85f339322aaaab6a6f4ddc9758a",
+        "sha256": "5ae2cf78e881f85dda5423399bc7bcfe30c40ef3e668b3a2f092518814ad00ff"
+      },
+      "recovery/root/lib/modules/mmi_info.ko": {
+        "upstream_sha256": "4cb991795c2e03202dc9eb6bd5d654e4b6385f755bd2b3b722c0dda4bbcb7875",
+        "sha256": "6610801425a1f251b883a20fc8f0a38b99ab777f8b277360ad8fa9b22439b34e"
+      },
+      "recovery/root/lib/modules/mmi_relay.ko": {
+        "upstream_sha256": "ff813c17f205b0352d76a7b07cd3dbfe52363f2144307d6f1a773586c4f0e7b4",
+        "sha256": "1c5f1e039df1f8e88032686060b113fbca4c777e3b28577fc9d45f46762fb6ca"
+      },
+      "recovery/root/lib/modules/panel_event_notifier.ko": {
+        "upstream_sha256": "99e4930b85536a25386d00b3f053b63e86c9c21d1b7dbedf863d7bd7cf246f1c",
+        "sha256": "30fa9b19671a975909542fdca76b54d01b79f61e4a1944272875e6b753a79031"
+      },
+      "recovery/root/lib/modules/sensors_class.ko": {
+        "upstream_sha256": "6b9420116901c91ad335353d133b1e5ac4b341f44b406fabc9ff54c216af8f50",
+        "sha256": "a180c3e7cb1434ec9cdbebb02eecfc304a7cf6e2af80c45c5bfa7263f46117a5"
+      },
+      "recovery/root/lib/modules/touchscreen_mmi.ko": {
+        "upstream_sha256": "fbdcf05e2713e07e1698b0b71d2b4061c32ee9097e1bdfc8474540993bef6ae0",
+        "sha256": "1fb843827a6cb0c1c73e1ecdee29b29f677363cc99ed1207b17e561d692e78ee"
+      },
+      "recovery/root/vendor/firmware/goodix-tm-gt9916P-2501240A-6793047A-mona.bin": {
+        "upstream_sha256": null,
+        "sha256": "b8f516cf3f2343fb39924c1333267d7825edde71002f0df43c28c5cbb0f29988"
+      }
+    }
   }
 }
