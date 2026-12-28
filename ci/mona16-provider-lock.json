@@ -1375,6 +1375,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "8145c74ef98ec7f98c79a10ed79fda39f3efdb90",
       "commit": "7c5ab604646f1bd085ca5b7f086c125057231038"
+    },
+    "trusty/user/base": {
+      "name": "trusty/lib",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d6c7db305d68f047847cc26c605d99b361f54e65",
+      "commit": "388e1c4f148264da6f97c54806c099b609c04e48"
     }
   },
   "latest_three": [
@@ -2934,6 +2941,18 @@
       "modules": [
         "car-assist-client-lib"
       ]
+    },
+    "trusty/user/base/Android.bp": {
+      "sha256": "dda9188707eadbfb0e60b6bb9c7e9c1d9a6ac732cea339babdc4a997379c6038",
+      "modules": [
+        "trusty_dirgroup_trusty_user_base"
+      ]
+    },
+    "trusty/user/base/interface/storage/Android.bp": {
+      "sha256": "98c4a745a17ba7f1355028ca67dabfaff3ee1fe0906c9b09689bfe6f5a56b053",
+      "modules": [
+        "libtrustystorageinterface"
+      ]
     }
   },
   "proven_transitive": [
@@ -3117,6 +3136,7 @@
     "external/moshi",
     "packages/apps/Car/Notification",
     "external/downloader",
-    "packages/apps/Car/systemlibs"
+    "packages/apps/Car/systemlibs",
+    "trusty/user/base"
   ]
 }
