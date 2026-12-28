@@ -213,6 +213,97 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "bb67fdee8d889c8170a1f6f1b64862681c7e9171",
       "commit": "1cab31f96d1f903e190708c1ce665520a4a89d10"
+    },
+    "external/junit": {
+      "name": "platform/external/junit",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "70b08cbaea73f4fbad3d02c145724ff24183ce15",
+      "commit": "56c85a91bba5313da30e5ca94b95b37a2613d641"
+    },
+    "external/robolectric": {
+      "name": "platform/external/robolectric",
+      "groups": "pdk-cw-fs,pdk-fs,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "03a60bd4772ed72d23c374f3fe3a6513da18e16d",
+      "commit": "559c38b2cb0fbd87f2118bdcb8bea6f536164d70"
+    },
+    "external/auto": {
+      "name": "platform/external/auto",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "15fc922032d3002c4cf43febc0c7751a8bc92828",
+      "commit": "df40c3e9b3fc2bb8e37199c7f40ae177fde109b9"
+    },
+    "external/hamcrest": {
+      "name": "platform/external/hamcrest",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ca22553fe99c7ba613b195207cde23623084abe6",
+      "commit": "a4975acbd7161fbc95f11c1a8f68db544fe5936d"
+    },
+    "external/mockito": {
+      "name": "platform/external/mockito",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9d40a456af4a9a540fd388cae698049d41fa0da0",
+      "commit": "770ab8835bf0830a64aa833275c513281c47325c"
+    },
+    "external/objenesis": {
+      "name": "platform/external/objenesis",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "79622f8be4425c53b27eeb7e02654fbe8b4d7a09",
+      "commit": "ae9bf081469e4beaa2ea02549c417a13baf0c3c8"
+    },
+    "external/libphonenumber": {
+      "name": "platform/external/libphonenumber",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "33ac2455836d85845cee6aa187fb5989a39b7400",
+      "commit": "467b37350ac0c881864fac79358ecaa1265bcc54"
+    },
+    "external/escapevelocity": {
+      "name": "platform/external/escapevelocity",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9d3e89c36d570a745128f7315fa5aad362455760",
+      "commit": "c1615b26efb0acd888b6661506503c0c539dd2ae"
+    },
+    "external/javapoet": {
+      "name": "platform/external/javapoet",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8a0bba5798be4401b7ae00bbc8c57ccd2f31f7cc",
+      "commit": "1b3553d5df7a74703fe646aa212c4b2d7f9adea9"
+    },
+    "external/TestParameterInjector": {
+      "name": "platform/external/TestParameterInjector",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "987fd133f9194af9e77d3b0301b622e24f8a746b",
+      "commit": "3ece4c78c4ff10f1e0e8c78f7390561846f08fd0"
+    },
+    "external/dexmaker": {
+      "name": "platform/external/dexmaker",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "56be5b3a6c4711b1d2b623508704f15ee3f8b73b",
+      "commit": "73e46f3a1e0771fd9cd76e1b50f98b764df565dc"
+    },
+    "external/snakeyaml": {
+      "name": "platform/external/snakeyaml",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "3f971f823ca2675a9e88478e3113039f2dda9650",
+      "commit": "d60b842e114fc22db76c6d84f9aa7950e5e4c2ea"
+    },
+    "frameworks/multidex": {
+      "name": "platform/frameworks/multidex",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "115deca78406f1e4033ff851107358b1862c2608",
+      "commit": "5ac17fa926548f3666053ed8dfdf1f759a1e2292"
     }
   },
   "latest_three": [
@@ -371,6 +462,145 @@
         "libwifi-system",
         "libwifi-system-test"
       ]
+    },
+    "external/junit/Android.bp": {
+      "sha256": "fe67dd2b3fc0463a104e27a004836ee41cd3d08ee4a400e5422daff26e16f640",
+      "modules": [
+        "junit",
+        "junit-host"
+      ]
+    },
+    "external/robolectric/Android.bp": {
+      "sha256": "a14569f676ea8fc92a76857399edbcd517a937428040abea4c9f634d0b779a1a",
+      "modules": [
+        "robolectric-host-android_all",
+        "Robolectric_all"
+      ]
+    },
+    "external/robolectric/nativeruntime/Android.bp": {
+      "sha256": "addbde7160745945b513a529999ecec434ef27ed54a17d43c4ce8edc8dd9f1b6",
+      "modules": [
+        "Robolectric_nativeruntime"
+      ]
+    },
+    "external/robolectric/robolectric/Android.bp": {
+      "sha256": "7adba2c32d05b38b7b4beda2ea7c38076c2af864addb6e0da757bde3dc0421b0",
+      "modules": [
+        "Robolectric_robolectric"
+      ]
+    },
+    "external/robolectric/sandbox/Android.bp": {
+      "sha256": "f2b4a68213160a71539d882b8ed98fb5e50481ee20b3c809d32e160b9315faf9",
+      "modules": [
+        "Robolectric_sandbox"
+      ]
+    },
+    "external/robolectric/shadows/versioning/Android.bp": {
+      "sha256": "71262635df4c0b9aff77b4b8d5b3f80587d3a5d3d30a2941867c4e15dd398485",
+      "modules": [
+        "Robolectric_shadows_versioning"
+      ]
+    },
+    "external/robolectric/utils/reflector/Android.bp": {
+      "sha256": "872ab351d42a896873e685d09704c85a46f68e37d1d93fe85b2f07f82788f415",
+      "modules": [
+        "Robolectric_utils_reflector"
+      ]
+    },
+    "external/auto/service/Android.bp": {
+      "sha256": "75276666dd90adfff2fd4537c2d5f4f956127a5f9ebb9509afacbe091a1979c3",
+      "modules": [
+        "auto_service_annotations",
+        "libauto_service_plugin",
+        "auto_service_plugin"
+      ]
+    },
+    "external/auto/common/Android.bp": {
+      "sha256": "63444a6afeb9de60572a0bbd580783b5b79e4885352e91e31c301dbe9c1da0c4",
+      "modules": [
+        "auto_common"
+      ]
+    },
+    "external/auto/value/Android.bp": {
+      "sha256": "bf0200e25a48e55b83dabd4db0b58b89c37dc23d24b21c6900ecdeeba147e9cb",
+      "modules": [
+        "auto_value_plugin",
+        "auto_value_annotations",
+        "auto_annotation_plugin"
+      ]
+    },
+    "external/hamcrest/hamcrest-core/Android.bp": {
+      "sha256": "212c81d6bd725c5825c81e453b83a9708d63c15fa2ee5b022d21b783354995bd",
+      "modules": [
+        "hamcrest"
+      ]
+    },
+    "external/hamcrest/hamcrest-library/Android.bp": {
+      "sha256": "041db34efff304d8068615eb17e2cc0871a71ff60e13c083c205746795055182",
+      "modules": [
+        "hamcrest-library"
+      ]
+    },
+    "external/mockito/Android.bp": {
+      "sha256": "acee7cd4fd764bb82f0e9b113e0727e686a6b68b4527cf774f17e95c78ae291d",
+      "modules": [
+        "mockito",
+        "mockito-core",
+        "mockito-host",
+        "mockito-api"
+      ]
+    },
+    "external/objenesis/Android.bp": {
+      "sha256": "90b033589ea0f227e5af0ba4a4975aea48b29baadcb91104baafdb2b702d8141",
+      "modules": [
+        "objenesis",
+        "objenesis-host"
+      ]
+    },
+    "external/libphonenumber/Android.bp": {
+      "sha256": "9b3fd741048011e07f6222fd6422f78bc05da90070af497e7c8ed784f084105e",
+      "modules": [
+        "libphonenumber-platform",
+        "libphonenumber"
+      ]
+    },
+    "external/escapevelocity/Android.bp": {
+      "sha256": "5689cdf39ab38d39531820a2900e43c7814bbbc01ece1f9629954f8ac64aea60",
+      "modules": [
+        "escapevelocity"
+      ]
+    },
+    "external/javapoet/Android.bp": {
+      "sha256": "cfe7274c94a9b64a47d351234de396027255c90f929a41b3e1bfd74e09b21c45",
+      "modules": [
+        "javapoet"
+      ]
+    },
+    "external/TestParameterInjector/Android.bp": {
+      "sha256": "1486b78a24f72bb64eb0da3802599117ac05c95f424628621798b5158f19a8c5",
+      "modules": [
+        "TestParameterInjector"
+      ]
+    },
+    "external/dexmaker/Android.bp": {
+      "sha256": "c150cdccf32360f8d485a5c1dcac7a38efa735e2a2c67e94b58aa734985c05bf",
+      "modules": [
+        "mockito-target-extended",
+        "mockito-target",
+        "dexmaker"
+      ]
+    },
+    "external/snakeyaml/Android.bp": {
+      "sha256": "6478dc4def3d198ebf3615dfffc4a65897590f6bfaad7b0ccd978249b5d56593",
+      "modules": [
+        "snakeyaml"
+      ]
+    },
+    "frameworks/multidex/library/Android.bp": {
+      "sha256": "e44cff9601b6a06c930882ba51b025009898a20fb47a9fe76bd78aa88b24228e",
+      "modules": [
+        "android-support-multidex"
+      ]
     }
   },
   "proven_transitive": [
@@ -388,6 +618,19 @@
     "frameworks/opt/car/services",
     "hardware/st/nfc",
     "system/connectivity/wificond",
-    "frameworks/opt/net/wifi"
+    "frameworks/opt/net/wifi",
+    "external/junit",
+    "external/robolectric",
+    "external/auto",
+    "external/hamcrest",
+    "external/mockito",
+    "external/objenesis",
+    "external/libphonenumber",
+    "external/escapevelocity",
+    "external/javapoet",
+    "external/TestParameterInjector",
+    "external/dexmaker",
+    "external/snakeyaml",
+    "frameworks/multidex"
   ]
 }
