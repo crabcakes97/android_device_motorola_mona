@@ -1109,6 +1109,76 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "f40294e3e61460c71bb47b9bab29da962d37697f",
       "commit": "4581aa1b0230c0aa1683e2564afc4687f3a22b48"
+    },
+    "external/flac": {
+      "name": "platform/external/flac",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b27cdb43b8da43461370d0928a8172303fe100fe",
+      "commit": "600f14f40d737144c998e2ec7a483122d3776fbc"
+    },
+    "packages/modules/Nfc": {
+      "name": "platform/packages/modules/Nfc",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1c181697b46d3ca5e9f4b955cbb83af4c70a37c4",
+      "commit": "bdd94b3be31253e756355e6e22f2fe8983da6b1e"
+    },
+    "external/cpu_features": {
+      "name": "platform/external/cpu_features",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0f8d5d4371ae51bcc44035dc7d57b1c19b320308",
+      "commit": "3aed778c722edb68321d66a5e1cd7b35ae2c891c"
+    },
+    "external/tremolo": {
+      "name": "platform/external/tremolo",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9a190dfbf59bbb30448362592a1e6a0c6a699903",
+      "commit": "bda690e46497e1f65c5077173b9c548e6e0cd5a1"
+    },
+    "external/libldac": {
+      "name": "platform/external/libldac",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "946ff9cf711b4b50e67127ee338b04d3cc295acc",
+      "commit": "ba0389d2de9727375b779fb5890747a8d7dfe3a0"
+    },
+    "frameworks/compile/libbcc": {
+      "name": "platform/frameworks/compile/libbcc",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ea3a93a0c020128da1877896937f7e4d34cc8cb9",
+      "commit": "5b81b8df3c0e34c5e88ce4d913178e852ce2f072"
+    },
+    "frameworks/compile/slang": {
+      "name": "platform/frameworks/compile/slang",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "37097cc92d30ed4b26199e45f75465dd7f57775e",
+      "commit": "90ad5a5e7c9a8b8e36bc4f82421e7f51745a6059"
+    },
+    "external/dynamic_depth": {
+      "name": "platform/external/dynamic_depth",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c642aaa9c57715144ab727806849345d14524d3c",
+      "commit": "d8b4372b2d0c552e650741eed784aec9b1f9e88d"
+    },
+    "external/libexif": {
+      "name": "platform/external/libexif",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "dc0f0d7a12d7d4519fe2cd3631406c332e87136d",
+      "commit": "e6271597ffa3cfd4a67e984e1c2a99c3d4cbcdfd"
+    },
+    "external/aac": {
+      "name": "platform/external/aac",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9e3cf8e8a7e3d18783a56c10a1dabcf77087cdab",
+      "commit": "46faeaba7093d2ce88645a1da20e379fb5bcc20f"
     }
   },
   "latest_three": [
@@ -2313,6 +2383,69 @@
       "modules": [
         "xmp_toolkit"
       ]
+    },
+    "external/flac/src/libFLAC/Android.bp": {
+      "sha256": "c6b16635d25f3a9c3f6cde3bf8b3a95d64bf3beecd18658773655156bf56e01f",
+      "modules": [
+        "libFLAC"
+      ]
+    },
+    "packages/modules/Nfc/libnfc-nci/tools/casimir/Android.bp": {
+      "sha256": "1b5672c8dfff486b37659be7abdcbbb8ff03db153187d1b3d94ff3fad4f86869",
+      "modules": [
+        "casimir_rf_packets_cxx"
+      ]
+    },
+    "external/cpu_features/Android.bp": {
+      "sha256": "283a04027dea8bfa3da32d03d4a362524186ce5c516a4b35b5057cb37173814a",
+      "modules": [
+        "libcpu_features"
+      ]
+    },
+    "external/tremolo/Android.bp": {
+      "sha256": "7e7d134a8243a68927ded05f906ec296ce074a79f96a0610dfcbbde82720bd2a",
+      "modules": [
+        "libvorbisidec"
+      ]
+    },
+    "external/libldac/Android.bp": {
+      "sha256": "cd584173071a6375a317a56a7900942c894b27f987c513a75a768acc76993056",
+      "modules": [
+        "libldacBT_abr",
+        "libldacBT_enc"
+      ]
+    },
+    "frameworks/compile/libbcc/tools/bcc_compat/Android.bp": {
+      "sha256": "ea4c4f94e63227e29e886ed6d7df7a51ca94b9a3e8c743f8d569d1db8f40086a",
+      "modules": [
+        "bcc_compat"
+      ]
+    },
+    "frameworks/compile/slang/Android.bp": {
+      "sha256": "d35d89aff4360900e8d539bc5fd60c3fde59d3d9157f2f7c8c7fa556590822d2",
+      "modules": [
+        "llvm-rs-cc"
+      ]
+    },
+    "external/dynamic_depth/Android.bp": {
+      "sha256": "3e4fdba538c06b65e2a37c4a0e83730e3bf6b2c5fd950fc142bf49588b4b0bbf",
+      "modules": [
+        "libdynamic_depth-internal_headers",
+        "libdynamic_depth-public_headers",
+        "libdynamic_depth"
+      ]
+    },
+    "external/libexif/Android.bp": {
+      "sha256": "341ccf904de372b9c5b5a8eefcf3f5c9b8e4de09729bd7631a63ebcc367fb1a2",
+      "modules": [
+        "libexif"
+      ]
+    },
+    "external/aac/Android.bp": {
+      "sha256": "57ccbfbe2879c8b2d966734aa10f08a64ae13c79a6d80a19e57920808bdc64f8",
+      "modules": [
+        "libFraunhoferAAC"
+      ]
     }
   },
   "proven_transitive": [
@@ -2458,6 +2591,16 @@
     "external/deqp-deps/glslang",
     "external/deqp-deps/SPIRV-Headers",
     "external/s2-geometry-library-java",
-    "external/xmp_toolkit"
+    "external/xmp_toolkit",
+    "external/flac",
+    "packages/modules/Nfc",
+    "external/cpu_features",
+    "external/tremolo",
+    "external/libldac",
+    "frameworks/compile/libbcc",
+    "frameworks/compile/slang",
+    "external/dynamic_depth",
+    "external/libexif",
+    "external/aac"
   ]
 }
