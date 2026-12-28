@@ -65,10 +65,52 @@ index 0078524..46b7dc8 100644
 +	mBackingFile = GetSettingsStoragePath() + "/" TW_RECOVERY_NAME "/" TW_SETTINGS_FILE;
  }
 diff --git a/partitionmanager.cpp b/partitionmanager.cpp
-index 2766b4c..8c67766 100755
 --- a/partitionmanager.cpp
 +++ b/partitionmanager.cpp
-@@ -655,7 +655,13 @@ void TWPartitionManager::Decrypt_Data() {
+@@ -594,6 +594,7 @@
+ 				Mount_By_Path(Decrypt_Data->Key_Directory, false);
+ 		if (!Decrypt_Data->Key_Directory.empty()) {
+ 			Set_Crypto_Type("file");
++			LOGINFO("Mona FBE diagnostic: metadata decryption stage starting (existing keys only)\n");
+ #ifdef TW_INCLUDE_FBE_METADATA_DECRYPT
+ #ifdef USE_FSCRYPT
+ 			if (android::vold::fscrypt_mount_metadata_encrypted(Decrypt_Data->Actual_Block_Device, Decrypt_Data->Mount_Point, false, false, Decrypt_Data->Current_File_System, TWFunc::Path_Exists(additional_fstab) ? additional_fstab : "")) {
+@@ -607,17 +608,31 @@
+ 					usleep(500);
+ 				if (Decrypt_Data->Mount(false)) {
+ 					if (!Decrypt_Data->Decrypt_FBE_DE()) {
+-						LOGERR("Unable to decrypt FBE device\n");
++						LOGERR("Mona FBE diagnostic: metadata mapped, device-encrypted key stage failed; credential stage not available\n");
++						Decrypt_Data->Is_Decrypted = false;
++						DataManager::SetValue(TW_IS_DECRYPTED, 0);
++						DataManager::SetValue(TW_IS_ENCRYPTED, 1);
++						return;
+ 					}
++					LOGINFO("Mona FBE diagnostic: metadata and device-encrypted key stage succeeded; existing user credential remains required\n");
+ 
+ 				} else {
+-					LOGINFO("Failed to mount data after metadata decrypt\n");
++					LOGERR("Mona FBE diagnostic: metadata mapped but /data mount failed; refusing legacy password fallback\n");
++					Decrypt_Data->Is_Decrypted = false;
++					DataManager::SetValue(TW_IS_DECRYPTED, 0);
++					DataManager::SetValue(TW_IS_ENCRYPTED, 1);
++					return;
+ 				}
+ 			} else {
+-				LOGINFO("Unable to decrypt metadata encryption\n");
++				LOGERR("Mona FBE diagnostic: metadata key/decryption failed; refusing legacy password fallback\n");
++				Decrypt_Data->Is_Decrypted = false;
++				DataManager::SetValue(TW_IS_DECRYPTED, 0);
++				DataManager::SetValue(TW_IS_ENCRYPTED, 1);
++				return;
+ 			}
+ #else
+ 			LOGERR("Metadata FBE decrypt support not present in this TWRP\n");
++			return;
+ #endif
+ 		}
+ 		if (Decrypt_Data->Is_FBE) {
+@@ -655,7 +670,13 @@
  }
  
  void TWPartitionManager::Setup_Settings_Storage_Partition(TWPartition* Part) {
@@ -82,7 +124,23 @@ index 2766b4c..8c67766 100755
  }
  
  void TWPartitionManager::Setup_Android_Secure_Location(TWPartition* Part) {
-@@ -3305,6 +3311,8 @@ void TWPartitionManager::Set_Active_Slot(const string& Slot) {
+@@ -2105,6 +2126,15 @@
+ 
+ int TWPartitionManager::Decrypt_Device(string Password, int user_id) {
+ #ifdef TW_INCLUDE_CRYPTO
++	// The fstab's explicit metadata key directory identifies FBE even
++	// when metadata unlocking failed and TW_IS_FBE was not initialized.
++	// Do not pass an FBE credential to the unrelated FDE implementation.
++	TWPartition* data = Find_Partition_By_Path("/data");
++	if (data && !data->Key_Directory.empty() &&
++		(!data->Is_Decrypted || !data->Is_FBE || !DataManager::GetIntValue(TW_IS_FBE))) {
++		LOGERR("Mona FBE diagnostic: metadata/device-encrypted key setup incomplete; not invoking legacy cryptfs password handler\n");
++		return -1;
++	}
+ 	char crypto_blkdev[PROPERTY_VALUE_MAX];
+ 	std::vector<TWPartition*>::iterator iter;
+ 
+@@ -3305,6 +3335,8 @@
  		android::sp<IBootControl> module = IBootControl::getService();
  		if (module == nullptr) {
  			LOGERR("Error getting bootctrl module.\n");
@@ -91,7 +149,7 @@ index 2766b4c..8c67766 100755
  		} else {
  			uint32_t slot_number = 0;
  			if (Slot == "B")
-@@ -3312,8 +3320,10 @@ void TWPartitionManager::Set_Active_Slot(const string& Slot) {
+@@ -3312,8 +3344,10 @@
  			CommandResult result;
  			auto ret = module->setActiveBootSlot(slot_number, [&result]
  					(const CommandResult &cb_result) { result = cb_result; });
