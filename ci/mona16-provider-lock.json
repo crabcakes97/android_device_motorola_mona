@@ -619,6 +619,111 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "a1dfd60f513ca9300c5ea355f5bdd0931c2eab79",
       "commit": "649ad7a4c743cd110b6cdda764f832b088f1d953"
+    },
+    "external/testng": {
+      "name": "platform/external/testng",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "fda9c3ec3852c3565c0f3615ca65b957eca32770",
+      "commit": "8779cc45e4579acbc3a4ad19e8e99c79e96f793c"
+    },
+    "external/guice": {
+      "name": "platform/external/guice",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c235ac0e20294cd2a39ad0b2cde7d6106779a73d",
+      "commit": "f37a7d76021c22a64143224a14517c3f53b8b137"
+    },
+    "external/javaparser": {
+      "name": "platform/external/javaparser",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1d0d92567ad7e2d8b27617baf228e74245d2c1f9",
+      "commit": "f0340d8e30c177f9125cc02e7b512609509b136e"
+    },
+    "external/javassist": {
+      "name": "platform/external/javassist",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a00a8586a9ccf809d8f9d603b170c60741e5b7ce",
+      "commit": "f1fbf3c2ab775ce834e0af96b7a85bdc7a0eac65"
+    },
+    "prebuilts/cmdline-tools": {
+      "name": "platform/prebuilts/cmdline-tools",
+      "groups": "pdk-cw-fs,pdk-fs,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ab3ca4ca57ac6bb4a1b29e014c2aa8a8ea0a4a12",
+      "commit": "b5b2dcb54a4387a9eeae5f3fcd8ca9d5420f79ce"
+    },
+    "tools/asuite": {
+      "name": "platform/tools/asuite",
+      "groups": "pdk,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "56b186facab061fb8c13dbb9f97b75d4ab9c66c1",
+      "commit": "dcf45295b954eedb9850194166835fdeaa84ad01"
+    },
+    "external/jimfs": {
+      "name": "platform/external/jimfs",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c59cc61a76799714834811b956c9b0fd1ac6efbb",
+      "commit": "49a5260d7a9e5ad68cb04bb0bf7de1c044ca929f"
+    },
+    "external/python/google-api-python-client": {
+      "name": "platform/external/python/google-api-python-client",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6cd0310e0365bd6d4b81b66ad01bf507773e4295",
+      "commit": "732370cc0aa5c65d01fde5b95c20270e25c84962"
+    },
+    "external/python/httplib2": {
+      "name": "platform/external/python/httplib2",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "59d7e4550bbad9464475372b74056b7d8077e440",
+      "commit": "e025a5ec7cd2edd804c2d394a2c7841ab522db57"
+    },
+    "external/python/oauth2client": {
+      "name": "platform/external/python/oauth2client",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5bfafa4be2b2ed5367f3bed341df65ac1c711339",
+      "commit": "6598410cf1b485e24db4a4519ed58eefa6628018"
+    },
+    "external/python/pyfakefs": {
+      "name": "platform/external/python/pyfakefs",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "50dc394390364634df28a31fc2f75924cfe32e67",
+      "commit": "0448befc5e794113ba4533f8d62ce8c3c2feccbe"
+    },
+    "external/python/pyasn1": {
+      "name": "platform/external/python/pyasn1",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "df938df21de2a4728af3338f83c3179271464160",
+      "commit": "0071cbf57b52336b8261f3903612a2d4d81669af"
+    },
+    "external/python/pyasn1-modules": {
+      "name": "platform/external/python/pyasn1-modules",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "375e14616b6c4a419f8d7f2c1ac03e0f54018295",
+      "commit": "323b68127336bb8b8a47ad804487eda722c50489"
+    },
+    "external/python/rsa": {
+      "name": "platform/external/python/rsa",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1b28b7ff4a6ed2765af035d2f92ce14566a814a0",
+      "commit": "e5a899dcdc7d9a4dd590bf501bccc20db9cb03d0"
+    },
+    "external/python/uritemplates": {
+      "name": "platform/external/python/uritemplates",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "11046861169570ff34879649f23004bbc9ea0c95",
+      "commit": "44fcd14ebb8f3d1793bf1008ac0b881173864ddb"
     }
   },
   "latest_three": [
@@ -1384,6 +1489,103 @@
       "modules": [
         "lottie"
       ]
+    },
+    "external/testng/Android.bp": {
+      "sha256": "8d7e3103ca9fb19cc288e75cc34a972ac11ee47901a9c7f41771d70561e9ec65",
+      "modules": [
+        "testng"
+      ]
+    },
+    "external/guice/Android.bp": {
+      "sha256": "9db68e492451ff181bb7324c47f9b86e0a397d09a3a32af0d14f555ce259e5b1",
+      "modules": [
+        "guice",
+        "guice-no-guava"
+      ]
+    },
+    "external/javaparser/Android.bp": {
+      "sha256": "39f65b3a306cd41a78c26416d0a93bb17e2bba469a133ee62f9072798e15f921",
+      "modules": [
+        "javaparser",
+        "javaparser-symbol-solver"
+      ]
+    },
+    "external/javassist/Android.bp": {
+      "sha256": "21bbbf7ba86ea6b88ab1e844914acc5d93eb335f6390d6d68095f495ab8f9958",
+      "modules": [
+        "javassist"
+      ]
+    },
+    "prebuilts/cmdline-tools/Android.bp": {
+      "sha256": "0eb7a8a79c9742dee5dd55227c5d389a749f658b57bbd4913df96f340b1bb1d1",
+      "modules": [
+        "lint_api",
+        "lint",
+        "lint_tests",
+        "resourceshrinker"
+      ]
+    },
+    "tools/asuite/Android.bp": {
+      "sha256": "04118667724a0433770f8d913207c510b5103a41d44600da62c337434ed2c5ae",
+      "modules": [
+        "asuite_proto_java_lite",
+        "asuite_proto",
+        "tradefed-protos-py"
+      ]
+    },
+    "external/jimfs/jimfs/Android.bp": {
+      "sha256": "ba0aca424deb294572edec43cd2df0e269a82b87d6371a58ef876105f327e540",
+      "modules": [
+        "jimfs"
+      ]
+    },
+    "external/python/google-api-python-client/Android.bp": {
+      "sha256": "0e4d4b22a368c48994797102ce19c37516c893c10644adcda92ea295ba073bc8",
+      "modules": [
+        "py-google-api-python-client"
+      ]
+    },
+    "external/python/httplib2/Android.bp": {
+      "sha256": "aa348e8e1ce63899a1bf344f5d0b4ecbfe140894381bc1ee11d0dbad5b644c8f",
+      "modules": [
+        "py-httplib2"
+      ]
+    },
+    "external/python/oauth2client/oauth2client/Android.bp": {
+      "sha256": "34fab3eee6cf54e57440c89dc063d2310e6b26c41ca03acb561d00f076e360c0",
+      "modules": [
+        "py-oauth2client"
+      ]
+    },
+    "external/python/pyfakefs/pyfakefs/Android.bp": {
+      "sha256": "2b55c9a624a8222276207d846947318980b499c1e14ba888e1121c1703f45486",
+      "modules": [
+        "pyfakefs"
+      ]
+    },
+    "external/python/pyasn1/pyasn1/Android.bp": {
+      "sha256": "e6c4e49f554edf8cd8e0e613c84fa258d4691a4ce71be17c0a1d19733becada5",
+      "modules": [
+        "py-pyasn1"
+      ]
+    },
+    "external/python/pyasn1-modules/pyasn1_modules/Android.bp": {
+      "sha256": "193c203c70fad21899d8984522dfe85350c709b5628f5bcebfda6e2c7295eeae",
+      "modules": [
+        "py-pyasn1-modules"
+      ]
+    },
+    "external/python/rsa/rsa/Android.bp": {
+      "sha256": "dfa5ef469aab81bf3bcda6b46c0ad6d07b3637652e90b02adf45c47bb591335b",
+      "modules": [
+        "py-rsa"
+      ]
+    },
+    "external/python/uritemplates/uritemplate/Android.bp": {
+      "sha256": "9aadaa186800f26e78ac49ce9930fde768c6502face003fa719dc9c6a330fe18",
+      "modules": [
+        "py-uritemplate"
+      ]
     }
   },
   "proven_transitive": [
@@ -1459,6 +1661,21 @@
     "frameworks/libs/systemui",
     "system/testing/gtest_extras",
     "packages/apps/Launcher3",
-    "external/lottie"
+    "external/lottie",
+    "external/testng",
+    "external/guice",
+    "external/javaparser",
+    "external/javassist",
+    "prebuilts/cmdline-tools",
+    "tools/asuite",
+    "external/jimfs",
+    "external/python/google-api-python-client",
+    "external/python/httplib2",
+    "external/python/oauth2client",
+    "external/python/pyfakefs",
+    "external/python/pyasn1",
+    "external/python/pyasn1-modules",
+    "external/python/rsa",
+    "external/python/uritemplates"
   ]
 }
