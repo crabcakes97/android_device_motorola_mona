@@ -192,6 +192,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "6fad586ef2bcf9dd0dd3314e84266e4ad6da020a",
       "commit": "d1edb5049c9e9bcadc38fa1069e6dbb525bb4d43"
+    },
+    "hardware/st/nfc": {
+      "name": "platform/hardware/st/nfc",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "167d49d39e0e4b1a2c479eb5c43a8af3147f8c2b",
+      "commit": "ffc570734ef14c1d153b0dcc13ce63a733d6540a"
     }
   },
   "latest_three": [
@@ -314,6 +321,19 @@
       "modules": [
         "car-frameworks-service"
       ]
+    },
+    "hardware/st/nfc/aidl/Android.bp": {
+      "sha256": "dac0432d44ca057a02d13b55dd64731b8c8bc662740fc08b6f1dcbc6083f361a",
+      "modules": [
+        "nfc_service_fuzzer",
+        "android.hardware.nfc-service.st_default"
+      ]
+    },
+    "hardware/st/nfc/st21nfc/Android.bp": {
+      "sha256": "13a7f264aad56a521c8f9a4e12d2a3b94e511a6593ab1c58f3d774df2dbb8765",
+      "modules": [
+        "nfc_nci.st21nfc.default"
+      ]
     }
   },
   "proven_transitive": [
@@ -328,6 +348,7 @@
     "external/emboss",
     "external/virtio-media",
     "external/rust/crates/v4l2r",
-    "frameworks/opt/car/services"
+    "frameworks/opt/car/services",
+    "hardware/st/nfc"
   ]
 }
