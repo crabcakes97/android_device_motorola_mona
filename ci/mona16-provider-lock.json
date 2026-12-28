@@ -1298,6 +1298,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "723c839ac0d3d49e6526bb9239c24388585f9665",
       "commit": "b9614572ab5a66088a9c4fbf345058d1bf699f89"
+    },
+    "external/mpdecimal": {
+      "name": "platform/external/mpdecimal",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "db4f01d20fc2bfc3d25b1023221658ba70d0bbfa",
+      "commit": "ed7ca08a5e74aab5f0c5a15cbc08f2364dbe69a3"
     }
   },
   "latest_three": [
@@ -2778,6 +2785,13 @@
         "igt-gpu-tools-defaults",
         "igt-gpu-tools-test-defaults"
       ]
+    },
+    "external/mpdecimal/Android.bp": {
+      "sha256": "748570e4c6e3c52d3da18b57e3ae1c3d8d9c3d57d9b9f9b317a1ee6178b1e0a7",
+      "modules": [
+        "libmpdec",
+        "mpdecimal_h"
+      ]
     }
   },
   "proven_transitive": [
@@ -2950,6 +2964,7 @@
     "hardware/google/apf",
     "external/libpcap",
     "external/bcc",
-    "external/igt-gpu-tools"
+    "external/igt-gpu-tools",
+    "external/mpdecimal"
   ]
 }
