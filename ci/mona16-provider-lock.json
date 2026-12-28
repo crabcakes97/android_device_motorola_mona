@@ -528,6 +528,34 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "8754d6c020280c47c82fa5d0555f77b74a15f5f7",
       "commit": "57ee36e9ad21509a1089323c0b9559cbb91701fe"
+    },
+    "external/dagger2": {
+      "name": "platform/external/dagger2",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "49d80c6416176a19753eefac41952dc52e226a97",
+      "commit": "eb622db751720f39a1ad974096dd371c75e34482"
+    },
+    "external/google-java-format": {
+      "name": "platform/external/google-java-format",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6af6ecf3a5772dc8c6da16850046afbe0e5b702e",
+      "commit": "10816b529e1d7005ca788e7b4c5efd1c72957e26"
+    },
+    "external/jakarta.inject": {
+      "name": "platform/external/jakarta.inject",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b1608e2000e1d33318323671defff18c25c2418c",
+      "commit": "6deaa544ee90038fbc099429f3ee47c04c2cce04"
+    },
+    "external/jspecify": {
+      "name": "platform/external/jspecify",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "3ecdd3eedadfdcf749ee364a9ca089711fe86eb5",
+      "commit": "35b27b915ed9f1a58b71b29ada4d5ce0b41458ef"
     }
   },
   "latest_three": [
@@ -1210,6 +1238,34 @@
         "libruy_headers",
         "libruy_static"
       ]
+    },
+    "external/dagger2/Android.bp": {
+      "sha256": "6b7efcbffc734d1551891826301b6cfdf05366c088f6e6571641fb15c6ccd16c",
+      "modules": [
+        "hilt_core",
+        "dagger2",
+        "dagger2-compiler",
+        "hilt_define_component_processor",
+        "hilt_generates_root_input_processor"
+      ]
+    },
+    "external/google-java-format/Android.bp": {
+      "sha256": "031207a9f2e0f2b6fde9bd2f31fc335d736c6913976f7158ed5dfe1610f41810",
+      "modules": [
+        "google_java_format"
+      ]
+    },
+    "external/jakarta.inject/Android.bp": {
+      "sha256": "a9c1d5b0cff7ad1e0955fd310270b47995d6df01d5e361c6cbad62a07f2af40c",
+      "modules": [
+        "jakarta.inject"
+      ]
+    },
+    "external/jspecify/Android.bp": {
+      "sha256": "59f23c3773091955b7b9d888e828c1ecaa4eeedefe949ecefa57ce8dd80ba70e",
+      "modules": [
+        "jspecify"
+      ]
     }
   },
   "proven_transitive": [
@@ -1272,6 +1328,10 @@
     "external/FP16",
     "external/gemmlowp",
     "external/libtextclassifier",
-    "external/ruy"
+    "external/ruy",
+    "external/dagger2",
+    "external/google-java-format",
+    "external/jakarta.inject",
+    "external/jspecify"
   ]
 }
