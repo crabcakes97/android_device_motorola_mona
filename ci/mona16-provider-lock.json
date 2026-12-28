@@ -1011,6 +1011,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "f65777956a4510cfd419ede2addc338af5a5ccd1",
       "commit": "06a9728c3609f856e87db38a6602196cec3ab727"
+    },
+    "external/cn-cbor": {
+      "name": "platform/external/cn-cbor",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "3797e8d9be22efdd496ff39a110584845b59953a",
+      "commit": "250a8956c5106b42b96f66c660141693d0ed35ea"
+    },
+    "system/libsysprop": {
+      "name": "platform/system/libsysprop",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0a198f5a87d70ecb8ba1d712d4954944f17ca4fe",
+      "commit": "0abfc7ad91e9914459b11e65a572de9f8a546365"
     }
   },
   "latest_three": [
@@ -2128,6 +2142,18 @@
       "modules": [
         "easymock"
       ]
+    },
+    "external/cn-cbor/Android.bp": {
+      "sha256": "b6dfeb4dcd97381a916cbadc49af46061ccecfc98f040ee1668845d5c910866b",
+      "modules": [
+        "libcn-cbor"
+      ]
+    },
+    "system/libsysprop/srcs/Android.bp": {
+      "sha256": "c3e3d16d2b9c1650f292371d0908e6a9cb9ad75a1abb79b574ccfadf9242959f",
+      "modules": [
+        "PlatformProperties"
+      ]
     }
   },
   "proven_transitive": [
@@ -2259,6 +2285,8 @@
     "external/pciutils",
     "external/curl",
     "external/jline",
-    "external/easymock"
+    "external/easymock",
+    "external/cn-cbor",
+    "system/libsysprop"
   ]
 }
