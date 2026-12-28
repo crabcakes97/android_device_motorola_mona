@@ -780,6 +780,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "ec8318f3870dbe3d0d9d0d54a9af39738e92ab38",
       "commit": "e16429ac5ad2d18b7c9e5dbcd673005c5257e7a9"
+    },
+    "external/google-benchmark": {
+      "name": "platform/external/google-benchmark",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4774ed11a4f9195d314b390978d93cf183798e6d",
+      "commit": "68f58239bba93c71a39e4cd872bcbf5f69d971ec"
+    },
+    "external/arm-trusted-firmware": {
+      "name": "platform/external/arm-trusted-firmware",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "648a4133032920ab2c8c1a4f2133517657806d74",
+      "commit": "54fd6939e177f8ff529b10183254802c76df6d08"
     }
   },
   "latest_three": [
@@ -1692,6 +1706,18 @@
       "modules": [
         "xz-java"
       ]
+    },
+    "external/google-benchmark/Android.bp": {
+      "sha256": "0613698c3ff44dbced8a4725762d1932ec65971b6b90d51420ee65e074fcdc4a",
+      "modules": [
+        "libgoogle-benchmark"
+      ]
+    },
+    "external/arm-trusted-firmware/Android.bp": {
+      "sha256": "82c54b2c58b287a5c37196fb0d692f2ef7d3f25db55a4c81bc0ce233c9afa969",
+      "modules": [
+        "arm_dt_bindings_headers"
+      ]
     }
   },
   "proven_transitive": [
@@ -1790,6 +1816,8 @@
     "external/libdivsufsort",
     "external/connectedappssdk",
     "external/libjpeg-turbo",
-    "external/xz-java"
+    "external/xz-java",
+    "external/google-benchmark",
+    "external/arm-trusted-firmware"
   ]
 }
