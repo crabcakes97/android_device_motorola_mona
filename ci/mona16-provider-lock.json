@@ -1382,6 +1382,27 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "d6c7db305d68f047847cc26c605d99b361f54e65",
       "commit": "388e1c4f148264da6f97c54806c099b609c04e48"
+    },
+    "external/cbor-java": {
+      "name": "platform/external/cbor-java",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a81034b05f5772e6592829c3d0acdacef79716ee",
+      "commit": "2abec0b574627877ddc8a2dff7315ca2fe489e56"
+    },
+    "frameworks/opt/vcard": {
+      "name": "platform/frameworks/opt/vcard",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d5f0ffe3c36506ce8892a4345bbb7c28a9a77902",
+      "commit": "09192f417d6f105cee940f566c0daa0db5fddb20"
+    },
+    "hardware/ril": {
+      "name": "platform/hardware/ril",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2ae80d88e4f26a9882fde85f7a4fc3ea6cb496e8",
+      "commit": "6bd627062458024e2cd1c13cf3d0b6c71cdfa495"
     }
   },
   "latest_three": [
@@ -2953,6 +2974,50 @@
       "modules": [
         "libtrustystorageinterface"
       ]
+    },
+    "external/cbor-java/Android.bp": {
+      "sha256": "0e30e069d7d94ae4071858824f4338552d1aaaf666b58e7a8171bb5ebe6fb42b",
+      "modules": [
+        "cbor-java",
+        "CborJavaTestCases"
+      ]
+    },
+    "frameworks/opt/vcard/Android.bp": {
+      "sha256": "f56b3b30d0c6b55993fcd9ee85b275a91551ca97fb3f83af8b5da887e2061dad",
+      "modules": [
+        "com.android.vcard"
+      ]
+    },
+    "hardware/ril/Android.bp": {
+      "sha256": "86bce79076e432f4067428a83aa2844d371579ee6ebd891809af008fabd88014",
+      "modules": [
+        "ril_headers"
+      ]
+    },
+    "hardware/ril/librilutils/Android.bp": {
+      "sha256": "7c18b12f903e3ccf6c7821b0fca75835b68bc9794f3b9f4949fc2dfdcc343be7",
+      "modules": [
+        "librilutils",
+        "sap-api-java-static"
+      ]
+    },
+    "hardware/ril/libril/Android.bp": {
+      "sha256": "185a370c3e4c02596145e86258a29c23a8f152368a50a90dd04ba14264c91f09",
+      "modules": [
+        "libril"
+      ]
+    },
+    "hardware/ril/rild/Android.bp": {
+      "sha256": "e6f0639c1eaa5822a808fdde34cb3808235415f7372ef8126a33e35a39d39cb4",
+      "modules": [
+        "rild"
+      ]
+    },
+    "hardware/ril/reference-ril/Android.bp": {
+      "sha256": "d78ffb55c84d011081ef707a2b6616b4ba421637cc5f672d56280423baa1c079",
+      "modules": [
+        "libreference-ril"
+      ]
     }
   },
   "proven_transitive": [
@@ -3137,6 +3202,9 @@
     "packages/apps/Car/Notification",
     "external/downloader",
     "packages/apps/Car/systemlibs",
-    "trusty/user/base"
+    "trusty/user/base",
+    "external/cbor-java",
+    "frameworks/opt/vcard",
+    "hardware/ril"
   ]
 }
