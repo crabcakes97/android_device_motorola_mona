@@ -1193,6 +1193,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "753bdd3baf908b67afaba547b44adc1762e59ef0",
       "commit": "9712c20fc9bbfbac4935993a2ca0b3958c5adad2"
+    },
+    "frameworks/minikin": {
+      "name": "platform/frameworks/minikin",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5e2a13634809da259da3d153278699c744225e73",
+      "commit": "1e1d5d137d487df875d7db69b5ff24e7d0291612"
     }
   },
   "latest_three": [
@@ -2472,6 +2479,28 @@
       "modules": [
         "breakpad_client"
       ]
+    },
+    "frameworks/minikin/Android.bp": {
+      "sha256": "93fc02b83bdf1ab57335d88d4be8d30937a422784e16691b2c812917a5982cb2",
+      "modules": [
+        "libminikin_defaults",
+        "libminikin_headers"
+      ]
+    },
+    "frameworks/minikin/libs/minikin/Android.bp": {
+      "sha256": "8b90ecd388ff80df2dc9cb5bc62421d1e8da68191fb2e4316f1a9ed96f340a01",
+      "modules": [
+        "libminikin",
+        "libminikin_from_rust_to_cpp"
+      ]
+    },
+    "frameworks/minikin/rust/Android.bp": {
+      "sha256": "00369fad28d91d24efa0a87bf9c14cca94865869e366459150d1ca408e485c91",
+      "modules": [
+        "libminikin_rust_ffi",
+        "libminikin_cxx_bridge_code",
+        "libminikin_cxx_bridge_header"
+      ]
     }
   },
   "proven_transitive": [
@@ -2629,6 +2658,7 @@
     "external/libexif",
     "external/aac",
     "external/fdlibm",
-    "external/google-breakpad"
+    "external/google-breakpad",
+    "frameworks/minikin"
   ]
 }
