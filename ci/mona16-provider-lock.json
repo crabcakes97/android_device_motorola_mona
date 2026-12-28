@@ -1340,6 +1340,41 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "06c86f2d04dc8e60f8b8bb1dad74c9932af716c5",
       "commit": "0bdef7b65a85435705cf37408cb3e438d2c2f64e"
+    },
+    "external/jsmn": {
+      "name": "platform/external/jsmn",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f49fd23520966f0d2aa5af24d655fee2cb528be1",
+      "commit": "75c0d7b4f48725ffa51f1f5ee7b1af0034e2f280"
+    },
+    "external/moshi": {
+      "name": "platform/external/moshi",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0a26dadddedf044bef3d089f3e350f63a4c7745b",
+      "commit": "57cf8f201e673c82d1640738c5928ed758a4ff75"
+    },
+    "packages/apps/Car/Notification": {
+      "name": "platform/packages/apps/Car/Notification",
+      "groups": "pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a71ab69f582eaa5be5dc8a0e68ebc374ec5271ac",
+      "commit": "b898ef2fdf52ec885d6e18a0e0b63b897a6d2f34"
+    },
+    "external/downloader": {
+      "name": "platform/external/downloader",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bbaa154a03b44c6e50fc5c2a6a13ee006a6ddf32",
+      "commit": "53a45f0c0d914c6a2d5c31fa077ef0e47b0aa9f9"
+    },
+    "packages/apps/Car/systemlibs": {
+      "name": "platform/packages/apps/Car/systemlibs",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8145c74ef98ec7f98c79a10ed79fda39f3efdb90",
+      "commit": "7c5ab604646f1bd085ca5b7f086c125057231038"
     }
   },
   "latest_three": [
@@ -2865,6 +2900,40 @@
       "modules": [
         "slf4j-jdk14"
       ]
+    },
+    "external/jsmn/Android.bp": {
+      "sha256": "de5d7b1cb3bafacd2c4d8bd4761bd8f444a60243cb0f9ba47d98cf79bf026f18",
+      "modules": [
+        "libjsmn"
+      ]
+    },
+    "external/moshi/Android.bp": {
+      "sha256": "b08f19db679cdd19e16409a9a877fea46405880da95ea9d9047bac435794ea6b",
+      "modules": [
+        "moshi"
+      ]
+    },
+    "packages/apps/Car/Notification/Android.bp": {
+      "sha256": "aa71696a0dac11ec2c3926264a58a486f6cdbeaf18a8c669841768952e05dd08",
+      "modules": [
+        "CarNotificationLib",
+        "CarNotification-res",
+        "CarNotificationLibForUnitTesting",
+        "CarNotification",
+        "CarNotificationForRoboTesting"
+      ]
+    },
+    "external/downloader/src/main/Android.bp": {
+      "sha256": "4f09c799fa2918d3bb0bed042a04fcdc39827ca85a180350e896a924e13de8ba",
+      "modules": [
+        "android_downloader_lib"
+      ]
+    },
+    "packages/apps/Car/systemlibs/car-assist-client-lib/Android.bp": {
+      "sha256": "56ebbad6d3ac511bd71bb9c3065591e94df2e420217d5f4fc1074e8e49a626dc",
+      "modules": [
+        "car-assist-client-lib"
+      ]
     }
   },
   "proven_transitive": [
@@ -3043,6 +3112,11 @@
     "external/mockftpserver",
     "external/mockwebserver",
     "external/nist-pkits",
-    "external/javasqlite"
+    "external/javasqlite",
+    "external/jsmn",
+    "external/moshi",
+    "packages/apps/Car/Notification",
+    "external/downloader",
+    "packages/apps/Car/systemlibs"
   ]
 }
