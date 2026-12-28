@@ -1242,6 +1242,195 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "df81890627c337373fe8f2c5b55e086df9cacd20",
       "commit": "61aafefc3df2bda22588c7764d1177018f0af4e4"
+    },
+    "external/oboe": {
+      "name": "platform/external/oboe",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "339d17f3bc439c588995807b6f51ccd40de2deb6",
+      "commit": "dd93a0db2d7458fceea325612623b9996feba378"
+    },
+    "frameworks/wilhelm": {
+      "name": "platform/frameworks/wilhelm",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "41394caea411848a96d3af3ddfd8c6b72c18cd36",
+      "commit": "529601b3e1df4cbbf6065bc66a4c30246ffdbe1b"
+    },
+    "frameworks/rs": {
+      "name": "platform/frameworks/rs",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8c9825a79b822efa37fdd82c16c9d8648364ae05",
+      "commit": "0b7a6a27c1a995a9b5969582599248888799b167"
+    },
+    "external/cblas": {
+      "name": "platform/external/cblas",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "93ef2ac7d7f961b2b26584e7ea132dc9a1dac575",
+      "commit": "9a08d559988d01c83eae1d7f0ed8bf1a99c756a1"
+    },
+    "hardware/google/apf": {
+      "name": "platform/hardware/google/apf",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bb4825c9c4ccded6b0078fe00bb7e57cda7e4c7d",
+      "commit": "40d36d317d9367641e685e88e46343f25b192fc4"
+    },
+    "external/libpcap": {
+      "name": "platform/external/libpcap",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "35095846d8a2318df9c806535067cf11fb2d164c",
+      "commit": "2e9a50d7694425ead7595bf98d3a9c0ab790e4f9"
+    },
+    "external/bcc": {
+      "name": "platform/external/bcc",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2be0a1a01e78ea03f83434c219f1c0ea30ca29b4",
+      "commit": "d3fb98e35da3af11c4678b6e911d926ac0ad1fff"
+    },
+    "external/igt-gpu-tools": {
+      "name": "platform/external/igt-gpu-tools",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "723c839ac0d3d49e6526bb9239c24388585f9665",
+      "commit": "b9614572ab5a66088a9c4fbf345058d1bf699f89"
+    },
+    "trusty/device/arm/generic-arm64": {
+      "name": "trusty/device/arm/generic-arm64",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "478921da1ef97c1798727e8c0ea1408496dbf48c",
+      "commit": "cbd6c1f5dd5c515959ddbc7b058e66ff9ac3eaa2"
+    },
+    "trusty/device/common": {
+      "name": "trusty/device/common",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "21e9309a050d33e04be827b193d4aacdde5e5d1a",
+      "commit": "4d127ab6d6602502e2212f7986656748d0cb31b9"
+    },
+    "trusty/device/desktop": {
+      "name": "trusty/device/desktop",
+      "groups": "android-desktop,pdk,trusty",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ccd31d96281af014b33c9eb0008a6b8e17b8d755",
+      "commit": "770482c0a37b602d336f7371c36f2bde76927505"
+    },
+    "trusty/device/x86/generic-x86_64": {
+      "name": "trusty/device/x86/generic-x86_64",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f6a809c936d96a52a2b8a9f929506c2f3dca9af6",
+      "commit": "aeef4b5dd20e4748c1446fb4e6d9dd97d73d7e41"
+    },
+    "trusty/kernel": {
+      "name": "trusty/lk/trusty",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "072ab6c8b46c91547edda6935caac2491e579abb",
+      "commit": "eaa5c6434da0d5e549ec871536c78ff8501e91fb"
+    },
+    "trusty/user/app/authmgr": {
+      "name": "trusty/app/authmgr",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ad6a61d0c65c4445fa72b23aa93aa3a085c10a39",
+      "commit": "9f00266eb42bcbb7a70fb052c07912e9b3322058"
+    },
+    "trusty/user/app/avb": {
+      "name": "trusty/app/avb",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9dd7e333380c6d4c0bb85d56e57140ab7159589e",
+      "commit": "37f23dcfbc532c128c1444e304c57a78fa8a0233"
+    },
+    "trusty/user/app/cast-auth": {
+      "name": "trusty/app/cast-auth",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "513a4a11fe14078ed7885128a113563e3dc530ef",
+      "commit": "671e698b54447db92fc2257de5e59f5026a2e624"
+    },
+    "trusty/user/app/confirmationui": {
+      "name": "trusty/app/confirmationui",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "db67737d77a30a7f40a75ca84c4fa3bf0419b147",
+      "commit": "5765679b587ce7714ae31adb17ef5f3b5ecc48e0"
+    },
+    "trusty/user/app/gatekeeper": {
+      "name": "trusty/app/gatekeeper",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "344cb47bccca5c57a59ee4792dff5c19b9e1e04e",
+      "commit": "a6e48833914f1c2c8e78c013dbba44bb264c64e6"
+    },
+    "trusty/user/app/keymaster": {
+      "name": "trusty/app/keymaster",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "63ce876acf1606081227ce9097a10cbf34cb4ea9",
+      "commit": "18105879369567637668c3c787ddfd18525d9954"
+    },
+    "trusty/user/app/keymint": {
+      "name": "trusty/app/keymint",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0112391678e35b609abc68b3cf2d82cd5274d575",
+      "commit": "d2ec9412e7a40dedb5ac3777ef61751b36400f77"
+    },
+    "trusty/user/app/sample": {
+      "name": "trusty/app/sample",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b9480dfb8ed2af337c11b971420433d68220b20c",
+      "commit": "992f12a51fe30792084b3b1923d8565217e15aa6"
+    },
+    "trusty/user/app/secretkeeper": {
+      "name": "trusty/app/secretkeeper",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f2e9ca16ff2f2f0febc4a26a4cf03ea33fe923b8",
+      "commit": "1e3968d3aac74f7b6901b65b396531c5f5e6f757"
+    },
+    "trusty/user/app/storage": {
+      "name": "trusty/app/storage",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d736462875bf2999a469d7eba0a3197c1f618139",
+      "commit": "565a5059e648326b3a6413fad00ab5b0fb0d0ba7"
+    },
+    "trusty/user/base": {
+      "name": "trusty/lib",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d6c7db305d68f047847cc26c605d99b361f54e65",
+      "commit": "388e1c4f148264da6f97c54806c099b609c04e48"
+    },
+    "trusty/user/desktop": {
+      "name": "trusty/user/desktop",
+      "groups": "android-desktop,pdk,trusty",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "192efd81f10332222e0be9cd7a2a435ff7b784eb",
+      "commit": "2a72a18f19f145a0d2841e445271b8ba0aa6338a"
+    },
+    "trusty/vendor/google/aosp": {
+      "name": "trusty/vendor/google/aosp",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "34f5cabe94192f7c76f135a2381a0273dbb4dc9f",
+      "commit": "a21859e452c614de890ea8949faee561650f2a6d"
+    },
+    "trusty/host/common": {
+      "name": "trusty/host/common",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "03795b3289e92d77b194c3fa1a47ba159241b3c9",
+      "commit": "6949df5b55fd07de23c4624e915d65e70b7e94c8"
     }
   },
   "latest_three": [
@@ -2487,7 +2676,8 @@
     "frameworks/compile/slang/Android.bp": {
       "sha256": "d35d89aff4360900e8d539bc5fd60c3fde59d3d9157f2f7c8c7fa556590822d2",
       "modules": [
-        "llvm-rs-cc"
+        "llvm-rs-cc",
+        "rs-version"
       ]
     },
     "external/dynamic_depth/Android.bp": {
@@ -2594,6 +2784,261 @@
         "pdfium-third-party",
         "libpdfium-third_party-base",
         "libpdfium-libopenjpeg2"
+      ]
+    },
+    "external/oboe/Android.bp": {
+      "sha256": "f056f5b6fbd5f84aeae02a47c5ed5d457151936cf33c514216ff7a1342f6f265",
+      "modules": [
+        "oboe",
+        "oboe_headers"
+      ]
+    },
+    "frameworks/wilhelm/Android.bp": {
+      "sha256": "7cf9cd1028100cc64c8079c7f107997c8a9c4137944d658bf750646f29115301",
+      "modules": [
+        "libOpenSLES",
+        "libOpenSLES_headers",
+        "libOpenSLES_ndk_headers"
+      ]
+    },
+    "frameworks/wilhelm/src/Android.bp": {
+      "sha256": "70925d675d7d910f8d0906a0316cffccc0e5c6718149d4f750a0142cc1b93f31",
+      "modules": [
+        "libOpenSLES",
+        "libwilhelm",
+        "libopensles_helper",
+        "libOpenSLESUT"
+      ]
+    },
+    "frameworks/rs/Android.bp": {
+      "sha256": "cfdba2058ea1256d5e733b18e1d22337dc62d287af0f307c332ef1640127a2fa",
+      "modules": [
+        "rs-headers",
+        "rs_defaults",
+        "libRS_internal",
+        "libRSDriver",
+        "libRS"
+      ]
+    },
+    "frameworks/rs/cpp/Android.bp": {
+      "sha256": "14c8e4d22d07898dd20f47d458e3f05962a8c45db3eedf2279758db0951bd4a5",
+      "modules": [
+        "libRSDispatch",
+        "libRScpp-defaults",
+        "libRScpp_static"
+      ]
+    },
+    "frameworks/rs/cpu_ref/Android.bp": {
+      "sha256": "d0f338cc4bfade574c6198d68e2054ded7fd2e6603582e87f5ea5747563df1f1",
+      "modules": [
+        "libRSCpuRef"
+      ]
+    },
+    "external/cblas/Android.bp": {
+      "sha256": "2dec50d33d017a483cf18df3f4cf8231802a1e478c1e2a40bcd90507acc5d03c",
+      "modules": [
+        "libblas",
+        "libblasV8"
+      ]
+    },
+    "external/eigen/blas/Android.bp": {
+      "sha256": "b263ea6f0fbd844bd172790bec96099ff594826c6960534f6298e9d99c312dcb",
+      "modules": [
+        "libF77blas",
+        "libF77blasV8"
+      ]
+    },
+    "external/gemmlowp/eight_bit_int_gemm/Android.bp": {
+      "sha256": "2456b3c7a8cf5f86829d6ca0ef1aeff52c6710f1532c4e1d19248f4e0eeac090",
+      "modules": [
+        "libbnnmlowp",
+        "libbnnmlowpV8"
+      ]
+    },
+    "frameworks/compile/libbcc/bcinfo/Android.bp": {
+      "sha256": "5de036d60938ea6fd8f5ec0ece88427a76a5e1539de6b8e13f6ad9c92577632d",
+      "modules": [
+        "libbcinfo"
+      ]
+    },
+    "hardware/google/apf/Android.bp": {
+      "sha256": "b7fa3e833c42db9a68880e84db3fc94246487ec07a68caa3524d9769ba0f4e86",
+      "modules": [
+        "libapf",
+        "libapfdisassembler",
+        "libapfbuf"
+      ]
+    },
+    "hardware/google/apf/next/Android.bp": {
+      "sha256": "12946c25bc65f3232fb8ba5343a1e8f1f7a11c41c61b39b9615ee448675fc8d2",
+      "modules": [
+        "libapf_next"
+      ]
+    },
+    "hardware/google/apf/v6/Android.bp": {
+      "sha256": "a74b96fcb254de780350b9b36051704745b65b3cafd4a095c20b6a5459c086ca",
+      "modules": [
+        "libapf_v6"
+      ]
+    },
+    "external/libpcap/Android.bp": {
+      "sha256": "cae372b3f5d1eda7d387e2129d5e2d12b469902657543c892f1e7ea20d97ea2b",
+      "modules": [
+        "libpcap"
+      ]
+    },
+    "external/bcc/Android.bp": {
+      "sha256": "3812ae267266e5f84d42c95b4010e4fb186dc693d585a85b6ef2546df2416192",
+      "modules": [
+        "libbpf_bcc",
+        "libbpf_bcc_headers"
+      ]
+    },
+    "external/igt-gpu-tools/Android.bp": {
+      "sha256": "529f7da28eb883efccafb630cd0e84c7507580561ecf0add2e711db7d3af730c",
+      "modules": [
+        "kms_addfb_basic",
+        "kms_vblank",
+        "kms_plane_scaling",
+        "core_auth",
+        "kms_prop_blob",
+        "kms_atomic",
+        "kms_plane_lowres",
+        "kms_setmode",
+        "kms_atomic_interruptible",
+        "kms_properties",
+        "igt-gpu-tools",
+        "igt-gpu-tools-defaults",
+        "igt-gpu-tools-test-defaults"
+      ]
+    },
+    "trusty/device/arm/generic-arm64/Android.bp": {
+      "sha256": "218cf8f6899203441558bdee37f34ae412bd51d32b4a4520ef4d1afd54af5d74",
+      "modules": [
+        "trusty_dirgroup_trusty_device_arm_generic-arm64"
+      ]
+    },
+    "trusty/device/common/Android.bp": {
+      "sha256": "cb33c874e21fdaf4feb01cfdca03e578536aea2662671be937091c8d4653c701",
+      "modules": [
+        "trusty_dirgroup_trusty_device_common"
+      ]
+    },
+    "trusty/device/desktop/Android.bp": {
+      "sha256": "cd756d911f826bef1f1860375ed4fcd1b44ae725ac41a4606f6112e1e5d5883e",
+      "modules": [
+        "trusty_dirgroup_trusty_device_desktop"
+      ]
+    },
+    "trusty/device/x86/generic-x86_64/Android.bp": {
+      "sha256": "85ef5a6418420e2876aef5941af2cabc7fff66a5b422d76504fe82af49b95663",
+      "modules": [
+        "trusty_dirgroup_trusty_device_x86_generic-x86_64"
+      ]
+    },
+    "trusty/kernel/Android.bp": {
+      "sha256": "4d52312de7dfb2b21670619e99852c25f49ae0d09f851e0334f915579675e742",
+      "modules": [
+        "trusty_dirgroup_trusty_kernel"
+      ]
+    },
+    "trusty/user/app/authmgr/Android.bp": {
+      "sha256": "e9cb1b4bf57c88611f1843fda344c648c26309db03ebbe353a1943f44f358be6",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_authmgr"
+      ]
+    },
+    "trusty/user/app/avb/Android.bp": {
+      "sha256": "a2dd6685373e9e4080e02de9282328b327c62a13383455fc4f14f23c751a0495",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_avb"
+      ]
+    },
+    "trusty/user/app/cast-auth/Android.bp": {
+      "sha256": "307fd7df0559d5a9744477fd6605c933b818687c7a2da26ab6c7b2d22039767f",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_cast-auth"
+      ]
+    },
+    "trusty/user/app/confirmationui/Android.bp": {
+      "sha256": "f504f989fe9d8a05b2f726b59b0cfd47423df462b18fa39b3bd3699a2feaae1b",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_confirmationui"
+      ]
+    },
+    "trusty/user/app/gatekeeper/Android.bp": {
+      "sha256": "bd456f3df48933c6a590f2bee6a378848d1a8a27c138ce64f52518e126123e40",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_gatekeeper"
+      ]
+    },
+    "trusty/user/app/keymaster/Android.bp": {
+      "sha256": "07e211eabed59d184e2db1c8322818b3d56de5d0f832b68d69f5c16d340f2db4",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_keymaster"
+      ]
+    },
+    "trusty/user/app/keymint/Android.bp": {
+      "sha256": "c04732eafb029b161c35eeaa486a2704e545f09da4f0ff89a2495ce9bf27b3db",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_keymint"
+      ]
+    },
+    "trusty/user/app/sample/Android.bp": {
+      "sha256": "1e656c8f2699bcfff07ad506c9e4817607d30d4a8f856cc15e084a1fc9390a56",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_sample"
+      ]
+    },
+    "trusty/user/app/secretkeeper/Android.bp": {
+      "sha256": "d2abc4cbab538c07150fb02097e8536c51b1fdc3843585bd80b92b2a6fc96022",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_secretkeeper"
+      ]
+    },
+    "trusty/user/app/storage/Android.bp": {
+      "sha256": "b4c059d1c876780387fe297ec1932137b8d550d369413c4fe63f23deb02e7e52",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_storage"
+      ]
+    },
+    "trusty/user/base/Android.bp": {
+      "sha256": "dda9188707eadbfb0e60b6bb9c7e9c1d9a6ac732cea339babdc4a997379c6038",
+      "modules": [
+        "trusty_dirgroup_trusty_user_base"
+      ]
+    },
+    "trusty/user/desktop/Android.bp": {
+      "sha256": "faceec5b43e6982e47df2898070560f28e9f12290307b58414d263186fdfd20d",
+      "modules": [
+        "trusty_dirgroup_trusty_user_desktop"
+      ]
+    },
+    "trusty/vendor/google/aosp/Android.bp": {
+      "sha256": "7b700365e43af21e111cdb8f4709498dd5e2ebbd3f7c3df0f0fd4ac1e7ff3224",
+      "modules": [
+        "trusty_dirgroup_trusty_vendor_google_aosp"
+      ]
+    },
+    "trusty/vendor/google/aosp/scripts/Android.bp": {
+      "sha256": "aa1db7d766e97ead3ffef05945418cdb8bfb62666f9295913f53111359b5f694",
+      "modules": [
+        "trusty_test_vm_unsigned",
+        "trusty_test_vm_os_unsigned",
+        "trusty_test_vm_arm64.bin",
+        "trusty_test_vm_os_arm64.bin",
+        "trusty_test_vm_x86_64.elf",
+        "trusty_test_vm_os_x86_64.elf",
+        "trusty_aosp.gen.defaults",
+        "trusty_aosp_dirgroups",
+        "trusty_aosp_filegroups",
+        "build_trusty"
+      ]
+    },
+    "trusty/host/common/scripts/metrics_atoms_protoc_plugin/Android.bp": {
+      "sha256": "8b86aa5c9847c307f6b05352bc51c31e179e8d8e8328bcb895027c712de79b33",
+      "modules": [
+        "trusty_metrics_atoms_protoc_plugin"
       ]
     }
   },
@@ -2759,6 +3204,33 @@
     "external/marisa-trie",
     "external/libcups",
     "prebuilts/ndk",
-    "external/pdfium"
+    "external/pdfium",
+    "external/oboe",
+    "frameworks/wilhelm",
+    "frameworks/rs",
+    "external/cblas",
+    "hardware/google/apf",
+    "external/libpcap",
+    "external/bcc",
+    "external/igt-gpu-tools",
+    "trusty/device/arm/generic-arm64",
+    "trusty/device/common",
+    "trusty/device/desktop",
+    "trusty/device/x86/generic-x86_64",
+    "trusty/kernel",
+    "trusty/user/app/authmgr",
+    "trusty/user/app/avb",
+    "trusty/user/app/cast-auth",
+    "trusty/user/app/confirmationui",
+    "trusty/user/app/gatekeeper",
+    "trusty/user/app/keymaster",
+    "trusty/user/app/keymint",
+    "trusty/user/app/sample",
+    "trusty/user/app/secretkeeper",
+    "trusty/user/app/storage",
+    "trusty/user/base",
+    "trusty/user/desktop",
+    "trusty/vendor/google/aosp",
+    "trusty/host/common"
   ]
 }
