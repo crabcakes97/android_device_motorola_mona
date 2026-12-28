@@ -794,6 +794,202 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "648a4133032920ab2c8c1a4f2133517657806d74",
       "commit": "54fd6939e177f8ff529b10183254802c76df6d08"
+    },
+    "tools/dexter": {
+      "name": "platform/tools/dexter",
+      "groups": "tools,pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "42a08560611c62c19a80f53b271109485b99adf1",
+      "commit": "4ce3b1286e402f28c53e0729925e1cde691fe968"
+    },
+    "external/vixl": {
+      "name": "platform/external/vixl",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "58a0cbaf797a3172ed0e19c7c89ab0c05217f573",
+      "commit": "e685e67c8f41596dad341b086a649e9f4a7d6062"
+    },
+    "test/vts-testcase/vndk": {
+      "name": "platform/test/vts-testcase/vndk",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f8bd37b2f49886b93dc2423e4dbd9264b4a8acc4",
+      "commit": "ab0f26db5d6a14928538904e3f335a265ba9defd"
+    },
+    "external/python/absl-py": {
+      "name": "platform/external/python/absl-py",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a41e92f28d96de84860817cca217264dfc5a38e2",
+      "commit": "7b59b5e5824651c2c65bf35dcd950a091cf286a5"
+    },
+    "external/scapy": {
+      "name": "platform/external/scapy",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "990c46f5f3ac5365526541d819f378e51bb0e099",
+      "commit": "f377b770d982debb11f5e988d0f65b9e7c5ecd81"
+    },
+    "external/python/watchdog": {
+      "name": "platform/external/python/watchdog",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "739034d761441954b511211039c7390715e01ae6",
+      "commit": "228887b8167a3cd9f43e04b305f7f9af32ced0d5"
+    },
+    "external/fonttools": {
+      "name": "platform/external/fonttools",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "61eae4b867e06a3e130e645b97c96c28c2429ddd",
+      "commit": "e1fe3e4ad2793916b15cccdc4a7da52a7e1dd0e9"
+    },
+    "external/google-fruit": {
+      "name": "platform/external/google-fruit",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a1669d6b3200972d152067c7a43eb709fd99f394",
+      "commit": "3e86b2b9e24f44c030f58caf9082a7bf649c3d2c"
+    },
+    "external/OpenCSD": {
+      "name": "platform/external/OpenCSD",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f6ec68fe4057eb8cc17dcd16517d3c23cf52eb03",
+      "commit": "98045c29085b5e10460f0c920d919597fbc91eeb"
+    },
+    "external/libwebsockets": {
+      "name": "platform/external/libwebsockets",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "efc32847ab28c6f5937a13b4dba2d5b452621ad7",
+      "commit": "ecb3d8ce5fe923dac09cc855e0676fd23fecc579"
+    },
+    "external/image_io": {
+      "name": "platform/external/image_io",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "fe8923a18d8c54b8c3e5fd31f948b5dcfb44511d",
+      "commit": "ed236bb2d9a3a65a78ea4abca94a2c7c5dbec1b8"
+    },
+    "external/libprotobuf-mutator": {
+      "name": "platform/external/libprotobuf-mutator",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "48fe6cbc399e5273de31af2d1d087f2dc69e1a7f",
+      "commit": "1257b81718eeb7970057853201a6820a336bc5f5"
+    },
+    "external/flashrom": {
+      "name": "platform/external/flashrom",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "fd1fe06ec711581c07f39a7a9a6c9e5c1d8cac3a",
+      "commit": "0d8ada436607417fbbc39a3271c6f9093189f4ca"
+    },
+    "external/webrtc": {
+      "name": "platform/external/webrtc",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "7d79c7ca2afea8478a895f9cc90b0a28bcdbba9d",
+      "commit": "57ee4f162c0f4b3ab68faf26596437033f0fa2ba"
+    },
+    "external/libopus": {
+      "name": "platform/external/libopus",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c4f1fdc4a582d418603cbe9523f43e94b27a6022",
+      "commit": "0e4b55f930cdf2b853dbdee1f5273f3c1c27f81f"
+    },
+    "external/libsrtp2": {
+      "name": "platform/external/libsrtp2",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8daad8854a413dc42c6041e174406a4207c33b0a",
+      "commit": "3a2bd469a7219556aa17ea771c4887ad94160f7c"
+    },
+    "external/webp": {
+      "name": "platform/external/webp",
+      "groups": "pdk,qcom_msm8x26",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0e075bae2bc674e1f1315336971f5e8c879a3a4e",
+      "commit": "7698c1d3a5cbecdf336510eeb3366d1de752454a"
+    },
+    "external/harfbuzz_ng": {
+      "name": "platform/external/harfbuzz_ng",
+      "groups": "pdk,qcom_msm8x26",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "75513614b6c78bcb28f1694a82ed19d585f756c9",
+      "commit": "e489c416b6f8d2a9a2e0e85b781d1e4a0c431401"
+    },
+    "frameworks/proto_logging": {
+      "name": "platform/frameworks/proto_logging",
+      "groups": "pdk-cw-fs,pdk-fs,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a8491131d25e37b7e0cc4492984f904673290cad",
+      "commit": "29d96a39adaffda3ad1b08ae17b6befbe2a625fa"
+    },
+    "tools/test/mobly_extensions": {
+      "name": "platform/tools/test/mobly_extensions",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e7e92ec4751d631536e10dffe7f81f597e8c8cba",
+      "commit": "9b4d9968df2deea5164340bad0c46f724aa5a4f0"
+    },
+    "external/parameter-framework": {
+      "name": "platform/external/parameter-framework",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a4b77d979cd82153d4900c414f7a5a1afe659d85",
+      "commit": "eede61bcaf52412ab329b8571872b127764e1776"
+    },
+    "external/python/parse_type": {
+      "name": "platform/external/python/parse_type",
+      "groups": "vts,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "dd82689010a75b5de47c4e201109863d3559bfcb",
+      "commit": "05a141a9980f2357419aa004bcffac985baa0b56"
+    },
+    "external/ply": {
+      "name": "platform/external/ply",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d3d54739ad7b92e128ed333787f63dd5e5692090",
+      "commit": "137b3d2f79f24c330e1a34782ed49e1516eb65e1"
+    },
+    "external/openscreen": {
+      "name": "platform/external/openscreen",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9f34d7df6168e5ad136f1603630e613cd7a6e55b",
+      "commit": "3f982cf4871df8771c9d4abe6e9a6f8d829b2736"
+    },
+    "external/libaom": {
+      "name": "platform/external/libaom",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1c31cdf86889b2c37a7e9817890ce9bb494678eb",
+      "commit": "f919cc204179ff88eff36fd60226540c0c7a79bb"
+    },
+    "external/pffft": {
+      "name": "platform/external/pffft",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2b82322bac818cb7a9cd9663905fee2d35cbcc24",
+      "commit": "efa0bc5d226e063f65b21afd35390cce22e8e09d"
+    },
+    "external/rnnoise": {
+      "name": "platform/external/rnnoise",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bd55924990c69e6536517ef065cc85e7b459ce10",
+      "commit": "1295d6828459cc82c3c29cc5d7d297215250a74b"
+    },
+    "external/pciutils": {
+      "name": "platform/external/pciutils",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d75e5bfa32786fce0ba1300ec0bd2b15f1272464",
+      "commit": "a7121b40f52a45c391cda8fb48430a833522a430"
     }
   },
   "latest_three": [
@@ -1718,6 +1914,181 @@
       "modules": [
         "arm_dt_bindings_headers"
       ]
+    },
+    "tools/dexter/slicer/Android.bp": {
+      "sha256": "ff4c9805ad17fa33fde0d4fe27d7e20850cafa8e04da39ca694b510dedfd2f1e",
+      "modules": [
+        "slicer",
+        "slicer_no_rtti"
+      ]
+    },
+    "external/vixl/Android.bp": {
+      "sha256": "4cdf8f478f10f27efd451ad64166c479ce11a29b6d2036f8c56240fc4c64722c",
+      "modules": [
+        "libvixld",
+        "libvixl"
+      ]
+    },
+    "test/vts-testcase/vndk/Android.bp": {
+      "sha256": "685520afd4d04d7a5454361706ff289804477d6f9c24631102a47814dbf57f59",
+      "modules": [
+        "vts_vndk_utils"
+      ]
+    },
+    "external/python/absl-py/Android.bp": {
+      "sha256": "c6f20cd28b53137cb6c6639f01ebc22e098f7a156483ebf8408cc3bdc0445014",
+      "modules": [
+        "absl-py"
+      ]
+    },
+    "external/scapy/Android.bp": {
+      "sha256": "116fe925311c6568aab026a7e8eca453bb9830f1d07f8aee7d4ce2c839ad1c44",
+      "modules": [
+        "scapy"
+      ]
+    },
+    "external/python/watchdog/src/watchdog/Android.bp": {
+      "sha256": "8580071e5cd98620834a301cacd66dfd70444fcf9de6db5ff80e7ceb8cb1f772",
+      "modules": [
+        "watchdog"
+      ]
+    },
+    "external/fonttools/Lib/fontTools/Android.bp": {
+      "sha256": "608d160fed3eba7064d32baa455c1e48fac3f57b438a0fe94e7bed6ea071ad73",
+      "modules": [
+        "fontTools"
+      ]
+    },
+    "external/google-fruit/Android.bp": {
+      "sha256": "fc0730304150b8779e49dfc5f4a7591a91fd174c67124350902e401e5b933b37",
+      "modules": [
+        "libfruit"
+      ]
+    },
+    "external/OpenCSD/Android.bp": {
+      "sha256": "efcec29cab96baa51be18ca91fde92eb0d3d4a194b6b53aaf615d836ee0f7a1d",
+      "modules": [
+        "libopencsd_decoder"
+      ]
+    },
+    "external/libwebsockets/Android.bp": {
+      "sha256": "a85952ebeecea1f91c9a9f17149306a3df0722a7497794363971109c1eed4b5d",
+      "modules": [
+        "libwebsockets"
+      ]
+    },
+    "external/image_io/Android.bp": {
+      "sha256": "e5f2dfbec79d61b8eb94b40f41346a9342bcd1278ef84fe4fc6778125cb0afa0",
+      "modules": [
+        "libimage_io"
+      ]
+    },
+    "external/libprotobuf-mutator/Android.bp": {
+      "sha256": "51ba62322ab0a34f70fc56136510c49398dea70a1a73e97bda738212cd80d5ff",
+      "modules": [
+        "libprotobuf-mutator"
+      ]
+    },
+    "external/flashrom/Android.bp": {
+      "sha256": "6b6312c72bdf6b84f0caba72c30d1122b4b500053b6550cc0c68670843c00657",
+      "modules": [
+        "libflashrom"
+      ]
+    },
+    "external/webrtc/Android.bp": {
+      "sha256": "ffcf435f8b430d94dd9120b7848130a2d3c2c2b75d790df718d00adf4d9f5613",
+      "modules": [
+        "webrtc_audio_processing",
+        "libwebrtc"
+      ]
+    },
+    "external/libopus/Android.bp": {
+      "sha256": "0f8e6547ff3ae25962efc84356b7a02370f3d710c7a41738429f7c3dba6d88c3",
+      "modules": [
+        "libopus"
+      ]
+    },
+    "external/libsrtp2/Android.bp": {
+      "sha256": "1d33de9f690c544ae806d06951dd2505fed7ad5b5e9ae874276897339db5f759",
+      "modules": [
+        "libsrtp2"
+      ]
+    },
+    "external/webp/Android.bp": {
+      "sha256": "8c4db5ab538a816906cd9ce86394c17d005962db952aba14c48f4ccdf0018ed9",
+      "modules": [
+        "libwebp-decode",
+        "libwebp-encode"
+      ]
+    },
+    "external/harfbuzz_ng/Android.bp": {
+      "sha256": "02393c97deee24420fee50100c9beccd5a998bade71b260d170fcdac9ae831f2",
+      "modules": [
+        "libharfbuzz_subset"
+      ]
+    },
+    "frameworks/proto_logging/stats/enums/bluetooth/Android.bp": {
+      "sha256": "b4aa8f7b3942e39d1ea1862b6965dcc87b684bcc96c5418b2f58af51d721e4c5",
+      "modules": [
+        "libbt-platform-protos-lite"
+      ]
+    },
+    "tools/test/mobly_extensions/Android.bp": {
+      "sha256": "056f9b1532c9c79efe6b30b7fe2e328410445c3c5df63cc76f80fad6e01b8d57",
+      "modules": [
+        "mobly_device_flags"
+      ]
+    },
+    "external/parameter-framework/Android.bp": {
+      "sha256": "bd8cffbc6aed01eca71ba4a62eae483c2c0842a3611907eda836477e9c786ec9",
+      "modules": [
+        "EddParser.py",
+        "PFWScriptGenerator.py",
+        "hostConfig.py"
+      ]
+    },
+    "external/python/parse_type/parse_type/Android.bp": {
+      "sha256": "00ceb5ce27cc84e0a57e2455b43c313bb7492e419e4fd720b58f6e361af6cc89",
+      "modules": [
+        "py-parse_type"
+      ]
+    },
+    "external/ply/ply/Android.bp": {
+      "sha256": "b7c3376daa7e3b94872793a6745b8c3c4a96246c60afcd53c694ebe2e3342cb4",
+      "modules": [
+        "py-ply"
+      ]
+    },
+    "external/openscreen/Android.bp": {
+      "sha256": "d081703fe3c8c2c13dc87074c7d348694eb6122b9948c6d63b1816bb28069c0a",
+      "modules": [
+        "libopenscreen-discovery",
+        "libopenscreen-platform-impl"
+      ]
+    },
+    "external/libaom/Android.bp": {
+      "sha256": "b129be9a447cf0eb71ed1d18d0834a7108f1f1e17b992eee3500b156eae2cc14",
+      "modules": [
+        "libaom"
+      ]
+    },
+    "external/pffft/Android.bp": {
+      "sha256": "ee7a1baa29a10223bf091cbf1e82e065a1520adf1a415dfd08bb80eae4606193",
+      "modules": [
+        "libpffft"
+      ]
+    },
+    "external/rnnoise/Android.bp": {
+      "sha256": "5a8e68158c697ed8ceb9d95407142818a3ff5138b90f39188bfa4c8119897b4c",
+      "modules": [
+        "rnnoise_rnn_vad"
+      ]
+    },
+    "external/pciutils/Android.bp": {
+      "sha256": "6c7b94d79d26484bb988db0b6fb806de46fa6f3e6a9c9fffdad48f44e41794ea",
+      "modules": [
+        "libpci"
+      ]
     }
   },
   "proven_transitive": [
@@ -1818,6 +2189,34 @@
     "external/libjpeg-turbo",
     "external/xz-java",
     "external/google-benchmark",
-    "external/arm-trusted-firmware"
+    "external/arm-trusted-firmware",
+    "tools/dexter",
+    "external/vixl",
+    "test/vts-testcase/vndk",
+    "external/python/absl-py",
+    "external/scapy",
+    "external/python/watchdog",
+    "external/fonttools",
+    "external/google-fruit",
+    "external/OpenCSD",
+    "external/libwebsockets",
+    "external/image_io",
+    "external/libprotobuf-mutator",
+    "external/flashrom",
+    "external/webrtc",
+    "external/libopus",
+    "external/libsrtp2",
+    "external/webp",
+    "external/harfbuzz_ng",
+    "frameworks/proto_logging",
+    "tools/test/mobly_extensions",
+    "external/parameter-framework",
+    "external/python/parse_type",
+    "external/ply",
+    "external/openscreen",
+    "external/libaom",
+    "external/pffft",
+    "external/rnnoise",
+    "external/pciutils"
   ]
 }
