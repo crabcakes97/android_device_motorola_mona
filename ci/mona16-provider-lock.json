@@ -1305,6 +1305,41 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "db4f01d20fc2bfc3d25b1023221658ba70d0bbfa",
       "commit": "ed7ca08a5e74aab5f0c5a15cbc08f2364dbe69a3"
+    },
+    "external/exoplayer": {
+      "name": "platform/external/exoplayer",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "dc48cad5340ccc20790e6d2bf6a9004c54a4c259",
+      "commit": "562c956cd875e623d041e0819f39125f903722c5"
+    },
+    "external/mockftpserver": {
+      "name": "platform/external/mockftpserver",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e209c2a8d0fef820cf1caf9d9e20ab75d79e5dd9",
+      "commit": "59892565b6b7f8e60db9299b4bb7ace4a16dff7a"
+    },
+    "external/mockwebserver": {
+      "name": "platform/external/mockwebserver",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1689a424c1038909cb5e207efbac5304c1933b2a",
+      "commit": "a94bb9bc1f426fc1ae3e892ff08f0efeb763a809"
+    },
+    "external/nist-pkits": {
+      "name": "platform/external/nist-pkits",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d5b5cb60765efb57ab44d514d9a85e6a933599a8",
+      "commit": "ee62ccc6b7665d12a4328db024f449f7ca5320fb"
+    },
+    "external/javasqlite": {
+      "name": "platform/external/javasqlite",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "06c86f2d04dc8e60f8b8bb1dad74c9932af716c5",
+      "commit": "0bdef7b65a85435705cf37408cb3e438d2c2f64e"
     }
   },
   "latest_three": [
@@ -2792,6 +2827,44 @@
         "libmpdec",
         "mpdecimal_h"
       ]
+    },
+    "external/exoplayer/Android.bp": {
+      "sha256": "aaa8a08ac053b44a77b575a80600a9b9682443156b932547c8716af3c0ad67b8",
+      "modules": [
+        "exoplayer-media_apex",
+        "exoplayer-annotation_stubs"
+      ]
+    },
+    "external/mockftpserver/Android.bp": {
+      "sha256": "fd78d8e5e373e4dca8b93d1190aa26aaf37b3dd1c8c7c03f391ed0768b669f93",
+      "modules": [
+        "mockftpserver"
+      ]
+    },
+    "external/mockwebserver/Android.bp": {
+      "sha256": "4c445d586dd113cb3426ee2d5ba5ebc2c53e14a4b948a7936d7abbfc44e708fd",
+      "modules": [
+        "mockwebserver"
+      ]
+    },
+    "external/nist-pkits/Android.bp": {
+      "sha256": "fda52e19d6777fa60e4112477837302d4c9efdba88c2e50cdd9bc13ae78f1dda",
+      "modules": [
+        "nist-pkix-tests"
+      ]
+    },
+    "external/javasqlite/Android.bp": {
+      "sha256": "be950d37715bd63e9b798344bf9396c64cfbbf5f35c120a86b7e1f25b9dadcb3",
+      "modules": [
+        "sqlite-jdbc",
+        "libsqlite_jni"
+      ]
+    },
+    "external/slf4j/Android.bp": {
+      "sha256": "0aaecf7c9fdcf0132866b293e68c08abc5f9f3669f3fdd4633ac7813eeeb8d02",
+      "modules": [
+        "slf4j-jdk14"
+      ]
     }
   },
   "proven_transitive": [
@@ -2965,6 +3038,11 @@
     "external/libpcap",
     "external/bcc",
     "external/igt-gpu-tools",
-    "external/mpdecimal"
+    "external/mpdecimal",
+    "external/exoplayer",
+    "external/mockftpserver",
+    "external/mockwebserver",
+    "external/nist-pkits",
+    "external/javasqlite"
   ]
 }
