@@ -13,11 +13,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 AB_OTA_UPDATER := true
-AB_OTA_PARTITIONS := boot init_boot vendor_boot recovery dtbo vbmeta vbmeta_system system system_ext product vendor vendor_dlkm system_dlkm odm
-PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+AB_OTA_PARTITIONS := boot init_boot vendor_boot recovery dtbo vbmeta vbmeta_system system system_ext product vendor vendor_dlkm system_dlkm
 PRODUCT_PACKAGES += android.hardware.boot@1.1-impl-qti.recovery bootctrl.parrot.recovery
 PRODUCT_PACKAGES += android.hardware.fastboot@1.0-impl-mock fastbootd
 PRODUCT_PACKAGES += update_engine_sideload update_verifier
-PRODUCT_SHIPPING_API_LEVEL := 30
-PRODUCT_TARGET_VNDK_VERSION := 30
+PRODUCT_PACKAGES += mona_bootctrl_check
+PRODUCT_SHIPPING_API_LEVEL := 35
+
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)

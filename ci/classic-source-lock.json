@@ -1,0 +1,7 @@
+{
+  "partitionmanager.cpp": "dc20d6f1f245bd6e50b974035eb3259736c0ea6ae3c1516264d685b7f216e0bd",
+  "gui/action.cpp": "7d4ad31665b53c3d215d4cc9b154d32b451f48a2f291c1b57b5ef84c8573d788",
+  "twrp.cpp": "0933246d974cabe8090ced2eea77dd6a34d17c2cdf8f32a87037ddc62e97c11c",
+  "twrpRepacker.cpp": "486b5f6687928b63cb720639ea992b0ea1c7c24cae9ef1a5e484bdef79cf23f1",
+  "twrpminui/graphics_drm.cpp": "373f8d732617c23a2fb510846e4df8d4e1ec9e0aacc0660596a403a5a9e72cdc"
+}

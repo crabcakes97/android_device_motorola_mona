@@ -15,7 +15,7 @@ TARGET_CPU_VARIANT := generic
 TARGET_CPU_VARIANT_RUNTIME := kryo300
 TARGET_NO_BOOTLOADER := true
 TARGET_BOARD_PLATFORM := parrot
-TARGET_BOOTLOADER_BOARD_NAME := parrot
+TARGET_BOOTLOADER_BOARD_NAME := mona
 TARGET_SCREEN_DENSITY := 450
 
 # Stock recovery is a header-v4 ramdisk-only image. Use the installed kernel.
@@ -30,30 +30,31 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 134217728
 BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 100663296
 BOARD_HAS_LARGE_FILESYSTEM := true
 BOARD_FLASH_BLOCK_SIZE := 262144
+BOARD_AVB_ENABLE := true
 TARGET_COPY_OUT_VENDOR := vendor
-BOARD_SUPER_PARTITION_SIZE := 9126805504
-BOARD_SUPER_PARTITION_GROUPS := motorola_dynamic_partitions
-BOARD_MOTOROLA_DYNAMIC_PARTITIONS_PARTITION_LIST := system system_ext product vendor odm vendor_dlkm
-BOARD_MOTOROLA_DYNAMIC_PARTITIONS_SIZE := 9122611200
+BOARD_SUPER_PARTITION_SIZE := 10317987840
+BOARD_SUPER_PARTITION_GROUPS := mot_dp_group
+BOARD_MOT_DP_GROUP_PARTITION_LIST := system system_ext product vendor vendor_dlkm system_dlkm
+BOARD_MOT_DP_GROUP_SIZE := 10313793536
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery.fstab
 TARGET_RECOVERY_DEVICE_DIRS := $(DEVICE_PATH)
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 BOARD_HAS_NO_SELECT_BUTTON := true
-BOARD_SUPPRESS_SECURE_ERASE := true
 RECOVERY_SDCARD_ON_DATA := true
 TARGET_RECOVERY_QCOM_RTC_FIX := true
 
 # Android 15 FBEv2 + metadata encryption + hardware-wrapped keys.
-TW_INCLUDE_CRYPTO := true
-TW_INCLUDE_CRYPTO_FBE := true
-TW_INCLUDE_FBE_METADATA_DECRYPT := true
+# Native Boost authenticated crypto remains a separate validation gate; no Android 15 key service prebuilts.
+TW_INCLUDE_CRYPTO := false
+TW_INCLUDE_CRYPTO_FBE := false
+TW_INCLUDE_FBE_METADATA_DECRYPT := false
 TW_THEME := portrait_hdpi
-TW_Y_OFFSET := 100
-TW_H_OFFSET := -100
+TW_Y_OFFSET := 0
+TW_H_OFFSET := 0
 TW_EXTRA_LANGUAGES := true
-TW_DEVICE_VERSION := mona-android16-test1
+TW_DEVICE_VERSION := mona-a16-source-qa
 TW_BRIGHTNESS_PATH := /sys/class/backlight/panel0-backlight/brightness
 TW_MAX_BRIGHTNESS := 16120
 TW_DEFAULT_BRIGHTNESS := 2000
@@ -64,8 +65,6 @@ TW_USE_NEW_MINADBD := true
 TW_NO_LEGACY_PROPS := true
 TW_EXCLUDE_APEX := true
 TW_INCLUDE_REPACKTOOLS := true
-TW_INCLUDE_RESETPROP := true
-TW_INCLUDE_LIBRESETPROP := true
 TW_USE_LEGACY_BATTERY_SERVICES := true
 TW_CUSTOM_BATTERY_PATH := /sys/class/power_supply/battery
 TW_INCLUDE_LPTOOLS := true
@@ -73,7 +72,10 @@ TW_INCLUDE_NTFS_3G := true
 TW_INCLUDE_FB2PNG := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 TW_LOAD_VENDOR_BOOT_MODULES := true
-TW_LOAD_VENDOR_MODULES := "goodix_brl_mmi.ko adsp_loader_dlkm.ko qti_glink_charger.ko"
+# Exact matching private stock touch inputs only.
+ifneq ($(wildcard $(DEVICE_PATH)/recovery/root/lib/modules/goodix_brl_mmi.ko),)
+TW_LOAD_VENDOR_MODULES := "mmi_relay.ko sensors_class.ko panel_event_notifier.ko touchscreen_mmi.ko hall_pen.ko mmi_annotate.ko mmi_info.ko goodix_brl_mmi.ko"
+endif
 TWRP_INCLUDE_LOGCAT := true
 TARGET_USES_LOGD := true
 

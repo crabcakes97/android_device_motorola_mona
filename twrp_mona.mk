@@ -23,7 +23,4 @@ PRODUCT_MANUFACTURER := motorola
 
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
-PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="mona-user 15 V2VAS35.29-49-1 03a3a-6df9b8 release-keys"
-
-BUILD_FINGERPRINT := motorola/mona/mona:15/V2VAS35.29-49-1/03a3a-6df9b8:user/release-keys
+# Preserve the actual build fingerprint and security patch; do not masquerade as Android 15 stock.

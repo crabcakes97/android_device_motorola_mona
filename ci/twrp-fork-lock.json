@@ -1,0 +1,248 @@
+{
+  "bootable/recovery": {
+    "name": "android_bootable_recovery",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "0315dbb53c47a0532546b7056f6af71b4dc0ddab"
+  },
+  "external/lvgl": {
+    "name": "android_external_lvgl",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "992dd52fc5112b24845078ea60c1cf1e2e27c5b5"
+  },
+  "external/libvpx": {
+    "name": "android_external_libvpx",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "f42506c3faf4592a9d8929c9ca832fd72fff94a0"
+  },
+  "external/libwebm": {
+    "name": "android_external_libwebm",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "99fcd14602ba76998d086b602f29a243e1d5c835"
+  },
+  "build/make": {
+    "name": "android_build",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "1ff6b0ae732a31412d94882aaa89d030f0a6be17"
+  },
+  "build/soong": {
+    "name": "android_build_soong",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "95e4cb167d65d5f2a034f1eeac73a920adebc09d"
+  },
+  "bionic": {
+    "name": "android_bionic",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "99926c766ef7f121950611f047dba4769a25226c"
+  },
+  "cts": {
+    "name": "android_cts",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "e70f92f52c9830ee8f93d89d032e2b14765c5941"
+  },
+  "external/exfatprogs": {
+    "name": "android_external_exfatprogs",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "32b1f77915b3ac456d5ac39a9906ae9a8fc91038"
+  },
+  "external/freetype": {
+    "name": "android_external_freetype",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "e8daa090dd2a18a2d18ca6fbf3059df82031f7fa"
+  },
+  "external/icu": {
+    "name": "android_external_icu",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "6b20f143b6e9aea31a09762db119f1d776f25c9e"
+  },
+  "external/libchrome": {
+    "name": "android_external_libchrome",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "ea5e82b2c1b9e741903be0dcdaf66af60b23c951"
+  },
+  "external/libxml2": {
+    "name": "android_external_libxml2",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "97b8b0bcb00b062c418758d40db2208fe04ab0c7"
+  },
+  "external/scrypt": {
+    "name": "android_external_scrypt",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "6ae39e28aba54ce4e8b394213201c23df5c996ac"
+  },
+  "external/sqlite": {
+    "name": "android_external_sqlite",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "0cffd67e0aeca8e7427c5398142ed8edf0e29ce1"
+  },
+  "external/wpa_supplicant_8": {
+    "name": "android_external_wpa_supplicant_8",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "19c8ab27b3d7dd00974e9e74c82dd1fe8ba80d9f"
+  },
+  "external/zstd": {
+    "name": "android_external_zstd",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "7a8e6fea5ce69cdd3c7ed0d18d6480d7770503eb"
+  },
+  "frameworks/base": {
+    "name": "android_frameworks_base",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "6f7be9d065ea575a34a3e562da6e39e6ca6f594d"
+  },
+  "frameworks/hardware/interfaces": {
+    "name": "android_frameworks_hardware_interfaces",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "51d97a046f77b7dc3531cc6bb99407539d4e29b6"
+  },
+  "hardware/interfaces": {
+    "name": "android_hardware_interfaces",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "3e2bcbf17426a5783f034c8b0bb0d26743b39892"
+  },
+  "system/core": {
+    "name": "android_system_core",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "eeedf3aa98da5d3fcd52fbe61764d5ad8b319c89"
+  },
+  "system/extras": {
+    "name": "android_system_extras",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "6788ab704ad9a7418fbde7dd470bffb99c81c943"
+  },
+  "system/hardware/interfaces": {
+    "name": "android_system_hardware_interfaces",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "ee6d7c54ce09cffb9808afc86fcd4828be2f077a"
+  },
+  "system/keymaster": {
+    "name": "android_system_keymaster",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "9e111ed820350961202c637b4135ff83aa06a70b"
+  },
+  "system/libhidl": {
+    "name": "android_system_libhidl",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "9bb79519173ff86773dfd144172bcd789fc88e01"
+  },
+  "system/libziparchive": {
+    "name": "android_system_libziparchive",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "5ad9237353b072d1d36f201f4c3aedac8e080865"
+  },
+  "system/sepolicy": {
+    "name": "android_system_sepolicy",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "372f37fc90e86824e2f25500ac26f3e2b468c11a"
+  },
+  "system/security": {
+    "name": "android_system_security",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "d614e274b585a67e80d3d3fbc3a6e9f695998f78"
+  },
+  "system/update_engine": {
+    "name": "android_system_update_engine",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "2e4b689d3540243de06fe06bc770cd7e2c02ae1d"
+  },
+  "system/vold": {
+    "name": "android_system_vold",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "e7e26ed2ffd9ad0469a05515cfd91940a3366d19"
+  },
+  "vendor/twrp": {
+    "name": "android_vendor_twrp",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "4c5070577457a8dbb87f71ed53925cb56b397234"
+  },
+  "external/libmicrohttpd": {
+    "name": "android_external_libmicrohttpd",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "37408f6e22f1fe935129e11f1a5c9a5091b4b97a"
+  },
+  "external/libncurses": {
+    "name": "android_external_libncurses",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "c750f7bae035137182c1ae8b4a133ff2c1801066"
+  },
+  "external/se_omapi": {
+    "name": "android_se_omapi",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "4d1e09a8b18dc3e2bec644e50401e28ea695f3d1"
+  },
+  "external/magisk-prebuilt": {
+    "name": "external_magisk-prebuilt",
+    "fetch": "https://github.com/TWRP-Test",
+    "branch": "twrp-16.0",
+    "commit": "06808ed6045f6fdd7752124aba94b9698463c92c"
+  },
+  "external/lptools": {
+    "name": "phhusson/vendor_lptools",
+    "fetch": "https://github.com",
+    "branch": "master",
+    "commit": "c8be7de57b80eab61a6f94ec86464a01fb9056f2"
+  },
+  "external/bash": {
+    "name": "android_external_bash",
+    "fetch": "https://github.com/LineageOS",
+    "branch": "lineage-23.2",
+    "commit": "1094f161361ad75af92c968da680f2f5b3cf752b"
+  },
+  "external/nano": {
+    "name": "android_external_nano",
+    "fetch": "https://github.com/LineageOS",
+    "branch": "lineage-23.2",
+    "commit": "b83fc23d564c5377fc7c3322e5f75e81d8dad37e"
+  },
+  "external/ntfs-3g": {
+    "name": "android_external_ntfs-3g",
+    "fetch": "https://github.com/LineageOS",
+    "branch": "lineage-23.2",
+    "commit": "e2415df401538976fb89aa20370903e0c46e51ff"
+  },
+  "prebuilts/tools-lineage": {
+    "name": "android_prebuilts_tools-lineage",
+    "fetch": "https://github.com/LineageOS",
+    "branch": "lineage-23.2",
+    "commit": "7cf9452c82a0265d00e8c444f25639b7aa66969d"
+  },
+  "external/ublksrv": {
+    "name": "platform/external/ublksrv",
+    "fetch": "https://android.googlesource.com",
+    "branch": "refs/tags/android-17.0.0_r1",
+    "commit": "e5e6aea584863ff187b6f0d29a33bbd87c470143"
+  }
+}

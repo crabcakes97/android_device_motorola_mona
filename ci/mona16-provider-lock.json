@@ -1,0 +1,313 @@
+{
+  "twrp_manifest_commit": "814b553116ceedde197f70389cff9661d81d8337",
+  "twrp_manifest_url": "https://github.com/TWRP-Test/platform_manifest_twrp_aosp.git",
+  "aosp_release_tag": "refs/tags/android-16.0.0_r1",
+  "aosp_fetch": "https://android.googlesource.com",
+  "projects": {
+    "system/bpf": {
+      "name": "platform/system/bpf",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a0ea7cbe558e6892c72e0f25193a0bf084ca8b69",
+      "commit": "4447acd742bf443f9088c300bd69f96ede8eaeb1"
+    },
+    "hardware/google/gfxstream": {
+      "name": "platform/hardware/google/gfxstream",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e52ae59747915bb6a13d67407fc4e2afec375c79",
+      "commit": "fc0dca02291e1d5ba1d2dad1d0b58b4f2ef255d0"
+    },
+    "platform_testing": {
+      "name": "platform/platform_testing",
+      "groups": "pdk-fs,pdk-cw-fs,cts,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "227feb216bb23daa476c390cd6d20ef0e24fc55c",
+      "commit": "7b48625b052b94b1ef24573ef5e8ffa5e2ea9783"
+    },
+    "external/skia": {
+      "name": "platform/external/skia",
+      "groups": "pdk,qcom_msm8x26",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b77084a8778c91753e5c0d59bf0349bc61ded62f",
+      "commit": "bcb0f77c44783b1800ba37641ba7ecab04f05e07"
+    },
+    "packages/modules/Virtualization": {
+      "name": "platform/packages/modules/Virtualization",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "dd953f048a5a7ecf22cda1b7198993c2b310176e",
+      "commit": "c984fc337c11ca5edc03ccf02037b2455dd8fcaf"
+    },
+    "device/google/cuttlefish": {
+      "name": "device/google/cuttlefish",
+      "groups": "device,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "664745d19beed301301b39f86ad86f4e8ae1b4bb",
+      "commit": "c6a8b05c38d88e8d19b83fd8d47f75c0686f2e69"
+    },
+    "device/generic/goldfish": {
+      "name": "device/generic/goldfish",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6f7809806e551a097649a00672e8f6a1b42b000e",
+      "commit": "40f1fffd800a519f942320f2c265bb7abfa5681f"
+    },
+    "device/generic/goldfish-opengl": {
+      "name": "device/generic/goldfish-opengl",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8bd08325860bea752e3536aeb2effc8567b2cff8",
+      "commit": "ad6692caa5eeda26fb0dde1a6ca44494f07712d5"
+    },
+    "packages/modules/NetworkStack": {
+      "name": "platform/packages/modules/NetworkStack",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b9e3635abd62335b4aa3bc01372bd9493354e894",
+      "commit": "f9da1fc7154ea007aa835f88e8070c6ac46d54e9"
+    },
+    "packages/services/Car": {
+      "name": "platform/packages/services/Car",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c598b23e37f03b30c3acc4523e9d98f65565e243",
+      "commit": "61256ae811853028effed5c2c7227aebc347dc5e"
+    },
+    "packages/apps/DocumentsUI": {
+      "name": "platform/packages/apps/DocumentsUI",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ad95e57bbc5b34951abd91ce3d04debfca536467",
+      "commit": "b0f64324499a3f65aca817d3f221c716d953a800"
+    },
+    "packages/modules/NeuralNetworks": {
+      "name": "platform/packages/modules/NeuralNetworks",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9239c15f016f3cd8a8ce8bac83b324ba4e5f3e79",
+      "commit": "6cd97dca5e3ce0bd539d84d78f777a3576e673e3"
+    },
+    "external/pigweed": {
+      "name": "platform/external/pigweed",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4e126994be3d4fa0912164ec60aaed6c5abd9b71",
+      "commit": "6b21bb2df225f4559fcfe495a73d20ba11d87d60"
+    },
+    "external/mesa3d": {
+      "name": "platform/external/mesa3d",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f0b7047d8534794d59fdfe950f0f44d5cebef986",
+      "commit": "1ab807486dbc8cd2a1bb6c10d2ebebc5e545faca"
+    },
+    "frameworks/libs/native_bridge_support": {
+      "name": "platform/frameworks/libs/native_bridge_support",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5da5ad49e2e27d820f0511365ea752463ac087ae",
+      "commit": "b527289974e3883460370012325ab3736d59268a"
+    },
+    "external/swiftshader": {
+      "name": "platform/external/swiftshader",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4fddecc04aa49a984ed67f76eb0dc6112726c97e",
+      "commit": "a4305fb793e7a96b3e1baf248b9717f68eedd238"
+    },
+    "external/minigbm": {
+      "name": "platform/external/minigbm",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5194b263f192a5244ceb555983c62b891faaf779",
+      "commit": "10d2dbeec1d248e7a040ecab225a075caa34b2bf"
+    },
+    "external/crosvm": {
+      "name": "platform/external/crosvm",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "7410ed659a385fac3497b2450c9060e5c7c6f137",
+      "commit": "8a4abfbaea5567de24e49cc43874c820098987d0"
+    },
+    "external/libepoxy": {
+      "name": "platform/external/libepoxy",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "216ef9e7798c0681f2ab9bb2fc42ca2a27b6da9d",
+      "commit": "220661d543ca0cd3cd73b0e87868064ad4d1e834"
+    },
+    "external/virglrenderer": {
+      "name": "platform/external/virglrenderer",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4b20a873edaa5d88a24997beb8e4810ba0347920",
+      "commit": "34d8dbfc7ba18adf8d012a469c26fe00cd0f796e"
+    },
+    "external/wayland": {
+      "name": "platform/external/wayland",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bbd0693f08f3f01adb2987e71fb0de843b6ca56e",
+      "commit": "91dc38d8c70bd5fc6eaca346c52f5eef1c02a1fb"
+    },
+    "external/vulkan-headers": {
+      "name": "platform/external/vulkan-headers",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "48fb18483bc40609d8b02a409d99f396f7de475f",
+      "commit": "7e80b474147eb0c6a9464c2e867ae6ba277a3102"
+    },
+    "external/wayland-protocols": {
+      "name": "platform/external/wayland-protocols",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0b0dedeb390b91cd101078d89b6f9ed5f4a47fbd",
+      "commit": "91460fd294110884e6fa5d96ac7ce9c8c67f6339"
+    },
+    "external/emboss": {
+      "name": "platform/external/emboss",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "462eeec7f501103a45b164ac945b987dfaba84a8",
+      "commit": "c003e8aff9ab3dce46d1ba22c9002541e45c5178"
+    },
+    "external/virtio-media": {
+      "name": "platform/external/virtio-media",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c6dc11f183dc78aceb7d68e9eed6cc4ace7b1830",
+      "commit": "fef1c2fb80d79b5c526e0c7e40b6bb8838f17786"
+    },
+    "external/rust/crates/v4l2r": {
+      "name": "platform/external/rust/crates/v4l2r",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e6fbb5acac74b0f64d85b226035e32fdeffbd228",
+      "commit": "6397d7473aa4dda5edc7ec4f9e58c7d0962f08e7"
+    }
+  },
+  "latest_three": [
+    "external/pigweed",
+    "external/mesa3d",
+    "frameworks/libs/native_bridge_support"
+  ],
+  "required_blueprints": {
+    "external/pigweed/pw_rpc/Android.bp": {
+      "sha256": "aea81ee5b0cd9d19e90df0cbac1e6997365d0c3322e57f2cef2fe5a38f65ef8e",
+      "modules": [
+        "pw_rpc_defaults",
+        "pw_rpc_generate_nanopb_proto",
+        "pw_rpc_generate_nanopb_rpc_header"
+      ]
+    },
+    "external/pigweed/pw_rpc/nanopb/Android.bp": {
+      "sha256": "d5d2d469d473795b25f6da8fee3b9e6fac6ccc2b5abf86bdcc280191c76221c1",
+      "modules": [
+        "pw_rpc_nanopb_defaults"
+      ]
+    },
+    "external/pigweed/pw_rpc/raw/Android.bp": {
+      "sha256": "b06be795f5ebfb92aac043fd5c55ebe30ab04eb6cde9a0f94464412b12de8212",
+      "modules": [
+        "pw_rpc_raw_defaults"
+      ]
+    },
+    "external/mesa3d/src/gfxstream/guest/platform/Android.bp": {
+      "sha256": "e43e5ed63385916fd1678bcc9e2a9456be6d609b18712eff1307b5a7a5694c56",
+      "modules": [
+        "mesa_platform_virtgpu_defaults"
+      ]
+    },
+    "frameworks/libs/native_bridge_support/android_api/libc/Android.bp": {
+      "sha256": "96fefd306c1d11a32bf93a282f838b8bb977df97d44cd543730464813831a5b5",
+      "modules": [
+        "native_bridge_proxy_libc_defaults"
+      ]
+    },
+    "external/swiftshader/third_party/llvm-16.0/Android.bp": {
+      "sha256": "f221456c55620b5d46b8300c0debbb6f3560e13618a5866a987681c5f3762d78",
+      "modules": [
+        "libLLVM16_swiftshader"
+      ]
+    },
+    "external/minigbm/Android.bp": {
+      "sha256": "3cfc4b961843591f3f149be281d5b6e20ace144f986bf39c4f541b8d09b65d56",
+      "modules": [
+        "minigbm_headers"
+      ]
+    },
+    "external/crosvm/rutabaga_gfx/kumquat/gpu_client/Android.bp": {
+      "sha256": "04d8ae1e3acc1351b55563b5afe640ab7bf21ffba90b910dacf87c2bb24c7f38",
+      "modules": [
+        "virtgpu_kumquat_ffi_headers",
+        "libvirtgpu_kumquat_ffi"
+      ]
+    },
+    "external/libepoxy/Android.bp": {
+      "sha256": "4ff87bdbf333583969df79f7c6c84136a4c22740e66ae92b62126d52d8a81306",
+      "modules": [
+        "libepoxy"
+      ]
+    },
+    "external/virglrenderer/Android.bp": {
+      "sha256": "a51bade1582a320c37b4ff6e59ef952d658402fc149b8f5526e1715040651a72",
+      "modules": [
+        "libvirglrenderer"
+      ]
+    },
+    "external/wayland/Android.bp": {
+      "sha256": "a416e5ecff5ef8bef72c54d1cbb59ef064f37bcbc85d468871780b104bee64d6",
+      "modules": [
+        "libwayland_client",
+        "libwayland_client_static",
+        "libwayland_server",
+        "wayland_scanner"
+      ]
+    },
+    "external/vulkan-headers/Android.bp": {
+      "sha256": "1e0014846acf9ce92102d50ebbbc4cb8c0a2ba3fe543d6a0cfcf197239da5a74",
+      "modules": [
+        "vulkan_headers"
+      ]
+    },
+    "external/wayland-protocols/Android.bp": {
+      "sha256": "3841d4ec891be161e3cf7d9a0bfd3c3f0cf927a5403ab0675c5090b4e200d686",
+      "modules": [
+        "wayland_extension_protocol_sources"
+      ]
+    },
+    "external/emboss/Android.bp": {
+      "sha256": "5c3c7eb8b3699b8f710a5e1d9da61dae8a6ab94be3c4ba0d4604e52ce222e007",
+      "modules": [
+        "emboss_compiler",
+        "emboss_runtime_headers"
+      ]
+    },
+    "external/virtio-media/device/Android.bp": {
+      "sha256": "784e029d4b1fa9d02892082cd10d156fa9fa60bfc9daf9476fc27d3680890cd6",
+      "modules": [
+        "libvirtio_media"
+      ]
+    },
+    "external/rust/crates/v4l2r/lib/Android.bp": {
+      "sha256": "ebd62586f0c1280d26273609d4cf4352430dc7f80ed0037545602ea04945d62b",
+      "modules": [
+        "libv4l2r"
+      ]
+    }
+  },
+  "proven_transitive": [
+    "external/swiftshader",
+    "external/minigbm",
+    "external/crosvm",
+    "external/libepoxy",
+    "external/virglrenderer",
+    "external/wayland",
+    "external/vulkan-headers",
+    "external/wayland-protocols",
+    "external/emboss",
+    "external/virtio-media",
+    "external/rust/crates/v4l2r"
+  ]
+}

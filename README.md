@@ -1,168 +1,29 @@
-> Repository branches were consolidated on 2026-10-31. See [BRANCHES.md](BRANCHES.md) for the two maintained source branches and archived build files.
+# CRONCH Labs Mona Android 16 TWRP — isolated source-only QA
 
-> **Android 16 compatibility branch:** This branch targets the tested LineageOS
-> 23.2 Treble hybrid on mona, using Android 16 System with the stock Motorola
-> vendor/kernel. Its build is `3.7.1_12-mona-android16-test1`. The older published
-> CLI-fix release below targets stock Android 15 and is not this branch's image.
-> See [Android 16 validation](docs/ANDROID16-VALIDATION.md) for the exact checksum,
-> passing Data backup and reboot tests, and compatibility limits. Codex was used
-> to make these follow-up changes. The exact artifact checksum is recorded in the validation report.
+Experimental classic TWRP-Test Android 16 build for the Motorola Moto G Stylus 5G 2025 (Mona, XT2517-1). **Not a release or approved hardware image. Do not flash.** The tested Android 12.1 branches are independent and must remain unchanged.
 
-# TWRP device tree for Motorola mona
+## Verified provenance and scope
 
-Moto G Stylus (2025), tested on **XT2517-1** with Android 15
-`V2VAS35.29-49-1` and kernel
-`6.6.50-android15-8-g0e20c07d648b-ab12946712-4k`.
+- Original Sammyz public device-tree reference: commit `c2413847398cbc34bcbdcd09213603bbe1b67e54` on the current fork's Android 12.1 base, preserving its full Git history.
+- Recovered CRONCH native-Android-16 source precursor: repository backup branch `mona-twrp-qa` commit `964c12616729591f0ede9db15f0d52a1294a5bde`. This is the dated pre-haptics native-16 source backup, **not** the missing final historical CI run commit. The prior public native-16 QA run #52027940939 at `36af06101fde0c9a1b8d0cdd1281bec9184dcdcd` was reverified. A new isolated QA branch is proposed; no remote refs are modified.
+- Pinned TWRP-Test manifest: `814b553116ceedde197f70389cff9661d81d8337` on `twrp-16.0`. Default AOSP source: `android-16.0.0_r1`. Pinned classic pre-GUI2 recovery: `0315dbb53c47a0532546b7056f6af71b4dc0ddab`. Other TWRP/Lineage fork HEADs are captured in `ci/twrp-fork-lock.json`, not floating during the build.
+- Provider repair: `ci/mona16-provider-lock.json` records the real matching AOSP commits and exact Blueprint bytes for the previously missing Pigweed, Mesa, and Native Bridge defaults, eleven additional real transitive provider projects (SwiftShader, minigbm, crosvm, libepoxy, virglrenderer, Wayland, Wayland protocols, Vulkan headers, Emboss, virtio-media, and v4l2r), and the earlier 12 source restores. The generator restores only missing providers; it refuses mismatched revisions. No fake module, no security bypass.
+- Source tree works with stock product shipping API **35**, dedicated kernel-less recovery header v4, maximum image size 128 MiB. The stock kernel, boot and vendor_boot are not replaced.
+- Keep the recovered native Android 16 boot-only validation gate: no userdata/metadata mounting and no claimed decryption. The 12.1 build that boots had signal-6 data decryption failure; resolving authenticated native decryption requires matching stock service integration and device logs, not force-encryption bypass.
+- Full-screen offsets zero, haptics remain disabled. The known local touch-input manifest and verifier are retained, but **no proprietary input files** are included or redistributed in source-only CI. Physical touch and vibration are not claimed.
 
-## Credits and history
+## QA flow
 
-This is a fork of [SavedByLight/android_device_motorola_mona](https://github.com/SavedByLight/android_device_motorola_mona),
-based on its `android-12.1` commit `6e12663c80cfd49db19dc7882c3d936e5d96b99d`.
-SavedByLight's original commits, boot-control/GPT code, initialization work,
-and existing file notices are retained. The original generated tree credits
-The Android Open Source Project and SebaUbuntu's TWRP device tree generator
-(Apache-2.0); Qualcomm/Linux Foundation notices remain in their files.
+The only automatic workflow trigger is an explicitly created and authorized `mona-android16-provider-qa` branch; default variant **eng**. The product exposes all three lunch targets:
 
-The [twrpdtgen mona tree](https://github.com/twrpdtgen/android_device_motorola_mona/tree/mona-user-15-V2VAS35V.29-49-ST2.4-6a189-release-keys)
-at `0849e7941312418ebb4b8fef5e61c1a3835f16dd` was reviewed for comparison.
-It was not the working-tree base and no commits from it were cherry-picked.
-Codex was used to make the original fixes and the new integration changes,
-at sammyz's direction. The subsequent crypto work also imports the user's
-earlier Antigravity QTI service/blob setup; it is credited separately. The
-Gatekeeper interface definitions remain AOSP's work, with original notices
-and provenance in the platform patch. The resulting recovery was tested on sammyz's phone, with
-sammyz confirming touch and clock visibility. TWRP itself is provided by
-TeamWin and its contributors.
+- `twrp_mona-bp2a-eng`
+- `twrp_mona-bp2a-userdebug`
+- `twrp_mona-bp2a-user`
 
-Stock kernel modules and touch firmware are **prebuilt binaries extracted
-from the tested Motorola firmware**, not newly authored driver source.
-Their provenance and hashes are in `docs/stock-prebuilts.json`; existing
-binary licensing is not replaced by the device-tree source notices.
-The old `prebuilt/kernel` and `prebuilt/dtb.img` remain as inherited history
-but are not used by this ramdisk-only recovery configuration.
+Workflow_dispatch exposes the three choices where the workflow is registered by GitHub; a branch-only workflow that does not exist on the default branch may not be available for manual dispatch. A push to this uniquely scoped QA branch can start eng without editing the default/12.1 branches. No public release step, no repository write credentials in the runner.
 
-## Build
+The workflow verifies the source-only tree before platform sync, exact manifest/project pins and genuine module definitions after sync, and existing stock verified-boot and authenticated protection guards before compiling. It runs the selected lunch, strict Soong dependencies, bounded Go memory, a manifest-wide prune/namespace inventory, an explicit `m nothing` dependency graph preflight, and then `mka recoveryimage -j2`. Neither static inventory nor provider pin checks establish full graph closure. Successful compilation and header/size/checksum validation are separate from QEMU or phone boot tests. Failed builds upload bounded diagnostics only, never a recovery image. No custom/OEM signing claim; normal upstream Android/TWRP build signing paths remain in effect.
 
-Use the [minimal TWRP AOSP manifest](https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp)
-branch `twrp-12.1`. `docs/platform-manifest.xml` pins the platform revisions
-used for the verified build. From a Linux TWRP checkout, place this tree at
-`device/motorola/mona`, then run:
+## Credits
 
-```sh
-sh device/motorola/mona/tools/apply-recovery-patches.sh
-python3 device/motorola/mona/tools/check-tree.py
-export ALLOW_MISSING_DEPENDENCIES=true
-source build/envsetup.sh
-lunch twrp_mona-eng
-mka -j4 recoveryimage mona_bootctrl_check
-```
-
-Output: `out/target/product/mona/recovery.img`. The stock recovery partition
-is 134217728 bytes; header version is 4 and kernel size must be **zero**.
-The installed stock kernel must match the bundled modules. This is not a
-general compatibility claim for other firmware or model variants.
-
-## Stock Android 15 validation (historical)
-
-See [validation and fix mapping](docs/VALIDATION.md). Touch, microSD,
-charging/battery readings, cutout clearance, EROFS mounts, normal Android
-reboot, and persistence of recovery were verified on the test device.
-
-**Android 15 Data decryption passed on the tested firmware.** Enter the
-existing lock-screen PIN in TWRP: metadata, device-encrypted files and user-0
-credential-encrypted internal storage unlocked while System stayed readable.
-PIN unlock was repeated after a normal Android boot; the clock was correct.
-This is device/firmware-specific, not a general Android 15 support claim. USB initialization parses, but file transfer,
-USB OTG, fastbootd, backup/restore and OTA installation have not all received
-end-to-end testing. This is an unofficial recovery.
-
-The tested image was installed to recovery_a only, after backing up both
-stock recovery slots. Android booted with its original fingerprint and
-SELinux Enforcing. A temporary `fastboot boot` attempt entered Android with
-the installed normal ramdisk and did not test recovery; validate through
-the appropriate recovery partition. Those early stock-firmware checks did not include userdata formatting.
-The later Android 16 tests and formatting limitation are documented separately.
-
-## Settings storage and boot-slot follow-up
-
-Recovery preferences are stored on an inserted portable microSD card at
-`/external_sd/TWRP/.twrps`, so preferences remain available before PIN unlock. Keep the
-card inserted to load/save preferences. The supplied platform patch fixes
-an unset settings path and construction of the settings filename in the
-pinned TWRP revision. Apply it before building as shown above.
-
-The recovery-only VINTF fragment declares the packaged Qualcomm HIDL boot
-control implementation. Previously IBootControl::getService() returned null,
-and TWRP misleadingly changed its displayed slot despite failing. The patch
-keeps the displayed slot unchanged on HAL errors and shows an explicit slot
-error. This is independent of Data decryption.
-
-Codex was used to make all follow-up changes at sammyz's direction.
-
-The recovery-only device manifest also replaces the incompatible stock
-Android 15 sepolicy version and the default binder boot HAL fragments.
-Only the packaged passthrough implementation is advertised. The Qualcomm
-slot enumeration counts boot_a/boot_b exactly, excluding the boot alias.
-`mona_bootctrl_check` reports the HAL slot count/current slot without changing
-slots; its optional `--set-current` argument reselects the running slot.
-
-
-## Android 15 decryption and logging
-
-The unlock failure was the older recovery code requesting HIDL Gatekeeper
-while the stock phone exposes AIDL. The supplied patches add an opt-in,
-verification-only AIDL client and existing-key-only recovery initialization.
-They never enroll, reset or replace the lock-screen credential. The PIN must
-be entered locally on each recovery boot; it is not stored by these changes.
-
-The patch helper applies the existing recovery patch plus the new recovery
-and vold patches, and is safe to run again. Their bases are pinned in
-`docs/platform-manifest.xml`: recovery `5c3d206a5eeb3d446bcda8248a405a4b278bab5c`
-and vold `a164ba05c5fef288059774a776b2e6e1119957cf`.
-Crypto prebuilt provenance/hashes: `docs/stock-crypto-prebuilts.json`.
-
-Logging uses TWRP's default behavior: the active recovery log is
-`/tmp/recovery.log`, with the standard TWRP log-saving and manual Copy Log
-actions. There is no custom logging daemon, automatic microSD mount loop,
-periodic log copying, or forced `/external_sd/twrp_logs` output. A microSD card
-is not required for logging. User-requested log export can still target it.
-
-The earlier diagnostic logger was removed because its open logcat file kept
-the microSD busy and prevented unmounting, including before SD-card
-partitioning/formatting. Existing diagnostic files on a card are not deleted.
-
-System is a read-only EROFS logical partition in Super. The pinned TWRP core
-disables individual logical-partition backups and offers raw Super backup;
-that is distinct from mount/read access. A Data backup before successful PIN
-unlock is incomplete. Full backup/restore and OTA workflows remain untested.
-Keep slot A on the tested phone: its existing B Android installation boot-looped.
-
-
-## Stock Android 15 release (historical)
-
-`3.7.1_12-mona-cli-fd-fix` fixes CLI hangs after mounting the exFAT microSD card by preventing the filesystem daemon from inheriting TWRP command handles. Apply patch 0005 through the patch helper before building. See [the final test report](docs/CLI-FD-FIX-VALIDATION.md) for the image checksum, passing tests, and limits. Codex was used to make all changes in this follow-up. Recovery-only backup passed; restore remains untested.
-
-
-[Download the final tested recovery image and checksum](https://github.com/sammyz/android_device_motorola_mona/releases/tag/twrp-mona-cli-fd-fix-20261026). The release asset is the exact flashed image, verified by SHA-256 during publication.
-
-
-## Android 16 compatibility artifact for this branch
-
-Build version: `3.7.1_12-mona-android16-test1` (unofficial prerelease).
-Image: `twrp-mona-android16-test1.img`, 45,465,600 bytes.
-SHA256: `6d4bdc0a416721f1b5fee763181a3b50c6094f9e09dfda118432c83668b78770`.
-
-This branch targets LineageOS 23.2 System with patch level 2026-10-01 and
-stock Motorola Android 15 vendor with patch level 2025-05-01 and the matching
-6.6.50 kernel. It is not the full native Android 16 vendor configuration.
-Data decryption, a real Data backup, all six logical partition reads, and a
-normal Android/recovery reboot cycle passed. Restore is untested. Data backup
-excludes internal-storage media. See the [validation and known limitations](docs/ANDROID16-VALIDATION.md),
-including the stale userdata mapping issue during Format Data.
-
-Codex was used to make all Android 16 compatibility changes, at the user's
-direction. Existing source history, original notices, and prior Antigravity
-work are retained and credited above.
-
-
-Published naming uses `twrp-mona-android16-test1`. The unchanged, previously tested image still reports `3.7.1_12-mona-lineage16-test1` internally; its SHA256 remains unchanged. Source now uses `mona-android16-test1` for subsequent builds. LineageOS references describe the tested ROM, not recovery branding.
+Original Mona recovery source: [Sammyz](https://github.com/sammyz/android_device_motorola_mona) and SavedByLight; credits also retained for AOSP, TeamWin, SebaUbuntu, Qualcomm/Linux Foundation and upstream contributors. This source-only adaptation preserves original source notices and the separate boot-control notice. All private stock firmware blobs, vendor services, credentials, and historical Android 12.1-specific patches are excluded from this active Android 16 QA source snapshot. No existing working branch or upstream history is removed.
