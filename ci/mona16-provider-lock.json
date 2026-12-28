@@ -185,6 +185,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "e6fbb5acac74b0f64d85b226035e32fdeffbd228",
       "commit": "6397d7473aa4dda5edc7ec4f9e58c7d0962f08e7"
+    },
+    "frameworks/opt/car/services": {
+      "name": "platform/frameworks/opt/car/services",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6fad586ef2bcf9dd0dd3314e84266e4ad6da020a",
+      "commit": "d1edb5049c9e9bcadc38fa1069e6dbb525bb4d43"
     }
   },
   "latest_three": [
@@ -295,6 +302,18 @@
       "modules": [
         "libv4l2r"
       ]
+    },
+    "frameworks/opt/car/services/updatableServices/Android.bp": {
+      "sha256": "c98cdb4c54079898559230e70339f02e4fe8439529818a7b76aee990a99faddf",
+      "modules": [
+        "car-frameworks-service-module"
+      ]
+    },
+    "frameworks/opt/car/services/builtInServices/Android.bp": {
+      "sha256": "fcb35d3fa28b10811dddb3d324eb542ec424c630590af4742579dea58b37bc62",
+      "modules": [
+        "car-frameworks-service"
+      ]
     }
   },
   "proven_transitive": [
@@ -308,6 +327,7 @@
     "external/wayland-protocols",
     "external/emboss",
     "external/virtio-media",
-    "external/rust/crates/v4l2r"
+    "external/rust/crates/v4l2r",
+    "frameworks/opt/car/services"
   ]
 }
