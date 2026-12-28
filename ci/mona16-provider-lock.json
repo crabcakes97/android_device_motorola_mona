@@ -199,6 +199,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "167d49d39e0e4b1a2c479eb5c43a8af3147f8c2b",
       "commit": "ffc570734ef14c1d153b0dcc13ce63a733d6540a"
+    },
+    "system/connectivity/wificond": {
+      "name": "platform/system/connectivity/wificond",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e8c972601a71d8194cb01adb5ef22febcbd28525",
+      "commit": "65a446e53318aa491314d4a858c383676a4499cf"
+    },
+    "frameworks/opt/net/wifi": {
+      "name": "platform/frameworks/opt/net/wifi",
+      "groups": "pdk,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bb67fdee8d889c8170a1f6f1b64862681c7e9171",
+      "commit": "1cab31f96d1f903e190708c1ce665520a4a89d10"
     }
   },
   "latest_three": [
@@ -334,6 +348,29 @@
       "modules": [
         "nfc_nci.st21nfc.default"
       ]
+    },
+    "system/connectivity/wificond/Android.bp": {
+      "sha256": "c770fde91620ad2f9254f414de3f13aaebe1ee0a0d9f09479534db358df5ef61",
+      "modules": [
+        "wificond_service_fuzzer",
+        "wificond",
+        "libwificond",
+        "libwificond_ipc"
+      ]
+    },
+    "frameworks/opt/net/wifi/libwifi_system_iface/Android.bp": {
+      "sha256": "3bc95ee28d4ebcddb8a83c0ed6cfa0351041f51b61684346593c3b8e356f351d",
+      "modules": [
+        "libwifi-system-iface",
+        "libwifi-system-iface-test"
+      ]
+    },
+    "frameworks/opt/net/wifi/libwifi_system/Android.bp": {
+      "sha256": "8ecc7aeba9f3bb4e44e5664b5403654524befd7a19e675d89bd5ce7bce9a3eb9",
+      "modules": [
+        "libwifi-system",
+        "libwifi-system-test"
+      ]
     }
   },
   "proven_transitive": [
@@ -349,6 +386,8 @@
     "external/virtio-media",
     "external/rust/crates/v4l2r",
     "frameworks/opt/car/services",
-    "hardware/st/nfc"
+    "hardware/st/nfc",
+    "system/connectivity/wificond",
+    "frameworks/opt/net/wifi"
   ]
 }
