@@ -1179,6 +1179,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "9e3cf8e8a7e3d18783a56c10a1dabcf77087cdab",
       "commit": "46faeaba7093d2ce88645a1da20e379fb5bcc20f"
+    },
+    "external/fdlibm": {
+      "name": "platform/external/fdlibm",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d6c059f1d87dfff9b4d4cacedd67ef7209a4570c",
+      "commit": "2e70335919bce0de03d619c57d4b7a98f848fd52"
+    },
+    "external/google-breakpad": {
+      "name": "platform/external/google-breakpad",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "753bdd3baf908b67afaba547b44adc1762e59ef0",
+      "commit": "9712c20fc9bbfbac4935993a2ca0b3958c5adad2"
     }
   },
   "latest_three": [
@@ -2446,6 +2460,18 @@
       "modules": [
         "libFraunhoferAAC"
       ]
+    },
+    "external/fdlibm/Android.bp": {
+      "sha256": "bdd52f15615780aca727daffd81129c16034df51e59fc877e8819de12b6ef9db",
+      "modules": [
+        "libfdlibm"
+      ]
+    },
+    "external/google-breakpad/Android.bp": {
+      "sha256": "c9daf0d4f190ab8b4524df2cc9a7fd25e584c5c8faa2c21aed9996ae6045e7a9",
+      "modules": [
+        "breakpad_client"
+      ]
     }
   },
   "proven_transitive": [
@@ -2601,6 +2627,8 @@
     "frameworks/compile/slang",
     "external/dynamic_depth",
     "external/libexif",
-    "external/aac"
+    "external/aac",
+    "external/fdlibm",
+    "external/google-breakpad"
   ]
 }
