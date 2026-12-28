@@ -1284,6 +1284,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "35095846d8a2318df9c806535067cf11fb2d164c",
       "commit": "2e9a50d7694425ead7595bf98d3a9c0ab790e4f9"
+    },
+    "external/bcc": {
+      "name": "platform/external/bcc",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2be0a1a01e78ea03f83434c219f1c0ea30ca29b4",
+      "commit": "d3fb98e35da3af11c4678b6e911d926ac0ad1fff"
+    },
+    "external/igt-gpu-tools": {
+      "name": "platform/external/igt-gpu-tools",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "723c839ac0d3d49e6526bb9239c24388585f9665",
+      "commit": "b9614572ab5a66088a9c4fbf345058d1bf699f89"
     }
   },
   "latest_three": [
@@ -2739,6 +2753,31 @@
       "modules": [
         "libpcap"
       ]
+    },
+    "external/bcc/Android.bp": {
+      "sha256": "3812ae267266e5f84d42c95b4010e4fb186dc693d585a85b6ef2546df2416192",
+      "modules": [
+        "libbpf_bcc",
+        "libbpf_bcc_headers"
+      ]
+    },
+    "external/igt-gpu-tools/Android.bp": {
+      "sha256": "529f7da28eb883efccafb630cd0e84c7507580561ecf0add2e711db7d3af730c",
+      "modules": [
+        "kms_addfb_basic",
+        "kms_vblank",
+        "kms_plane_scaling",
+        "core_auth",
+        "kms_prop_blob",
+        "kms_atomic",
+        "kms_plane_lowres",
+        "kms_setmode",
+        "kms_atomic_interruptible",
+        "kms_properties",
+        "igt-gpu-tools",
+        "igt-gpu-tools-defaults",
+        "igt-gpu-tools-test-defaults"
+      ]
     }
   },
   "proven_transitive": [
@@ -2909,6 +2948,8 @@
     "frameworks/rs",
     "external/cblas",
     "hardware/google/apf",
-    "external/libpcap"
+    "external/libpcap",
+    "external/bcc",
+    "external/igt-gpu-tools"
   ]
 }
