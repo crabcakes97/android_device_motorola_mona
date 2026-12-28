@@ -1431,6 +1431,27 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "03795b3289e92d77b194c3fa1a47ba159241b3c9",
       "commit": "6949df5b55fd07de23c4624e915d65e70b7e94c8"
+    },
+    "external/mpdecimal": {
+      "name": "platform/external/mpdecimal",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "db4f01d20fc2bfc3d25b1023221658ba70d0bbfa",
+      "commit": "ed7ca08a5e74aab5f0c5a15cbc08f2364dbe69a3"
+    },
+    "kernel/prebuilts/6.12/arm64": {
+      "name": "kernel/prebuilts/6.12/arm64",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ad8a0073d0ee45f1aeaea9e5052858d466dc27be",
+      "commit": "0af99653adede9524c7dbb36ba901d22e6266404"
+    },
+    "kernel/prebuilts/6.12/x86_64": {
+      "name": "kernel/prebuilts/6.12/x86-64",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1c0bea30f0b52358cd4b8e2ed54b3ef5f960b44e",
+      "commit": "0cbffc1bfc41e1e6d399a23d1ffe45875213b67f"
     }
   },
   "latest_three": [
@@ -3040,6 +3061,29 @@
       "modules": [
         "trusty_metrics_atoms_protoc_plugin"
       ]
+    },
+    "external/mpdecimal/Android.bp": {
+      "sha256": "748570e4c6e3c52d3da18b57e3ae1c3d8d9c3d57d9b9f9b317a1ee6178b1e0a7",
+      "modules": [
+        "libmpdec",
+        "mpdecimal_h"
+      ]
+    },
+    "kernel/prebuilts/6.12/arm64/Android.bp": {
+      "sha256": "34892408a4fe77c764b4b5176675bc743cca67aeff85209fe18c798dd727d30a",
+      "modules": [
+        "microdroid_gki_kernel_modules-android16-6.12-arm64",
+        "microdroid_gki_kernel_prebuilts-android16-6.12-arm64",
+        "microdroid_gki_modules-android16-6.12-arm64"
+      ]
+    },
+    "kernel/prebuilts/6.12/x86_64/Android.bp": {
+      "sha256": "fe85ed31b8d93e28487226feebb3573f94b4e075ad1273928bdd0b5fe86995f7",
+      "modules": [
+        "microdroid_gki_kernel_modules-android16-6.12-x86_64",
+        "microdroid_gki_kernel_prebuilts-android16-6.12-x86_64",
+        "microdroid_gki_modules-android16-6.12-x86_64"
+      ]
     }
   },
   "proven_transitive": [
@@ -3231,6 +3275,9 @@
     "trusty/user/base",
     "trusty/user/desktop",
     "trusty/vendor/google/aosp",
-    "trusty/host/common"
+    "trusty/host/common",
+    "external/mpdecimal",
+    "kernel/prebuilts/6.12/arm64",
+    "kernel/prebuilts/6.12/x86_64"
   ]
 }
