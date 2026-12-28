@@ -416,6 +416,118 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "29e7c0535d51cd1cb4abb44ac8ff1cf9f03775f0",
       "commit": "16467b971bd3e2009fad32dd79016f2c7e421deb"
+    },
+    "external/apache-commons-math": {
+      "name": "platform/external/apache-commons-math",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0ae2317441ce057951f97d85fd6147ee4a0e7c6c",
+      "commit": "54b2db9e0e10bf0f5f34e97234201980f9757335"
+    },
+    "external/googleapis": {
+      "name": "platform/external/googleapis",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "7be18b6e9cec50755a6ad9ab2e347b5b38e4292e",
+      "commit": "99bff8ebcdde5aa21f01049c8c39900beef372e4"
+    },
+    "prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8": {
+      "name": "platform/prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2df7eb7d08bca45df403033474716762525b840f",
+      "commit": "517043524e83921c5b0be8ff2ad92a40376971a9"
+    },
+    "system/media": {
+      "name": "platform/system/media",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a50c3be94c3d46f5ae641ac87fde53e6f1b93d41",
+      "commit": "f01e84b958fb6a887dc0e74e4b5ebd159f03860a"
+    },
+    "external/speex": {
+      "name": "platform/external/speex",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e6bbe5299f39e1fb5d240ce06b167e027a327afe",
+      "commit": "6c44585f68f6f7f71c51ff1d56d9a5d0409d2d29"
+    },
+    "external/tinyalsa": {
+      "name": "platform/external/tinyalsa",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "cf81708dd30925109409cd39e03d486fd422868b",
+      "commit": "a72ec6d8c6bbeb7ca0293e51e33573640904e99b"
+    },
+    "external/tinyalsa_new": {
+      "name": "platform/external/tinyalsa_new",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "06c8baf4e837cc9ddbafc63b77da4d920d740026",
+      "commit": "86c164eaf9e10240dca32a2c8f0c26a7f88ad97f"
+    },
+    "external/flatbuffers": {
+      "name": "platform/external/flatbuffers",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a9aad023ebd37c362ec54f46267fa564cbb65488",
+      "commit": "ba0a3a76154937b0f3c0126062a486e1644ab9e4"
+    },
+    "external/tensorflow": {
+      "name": "platform/external/tensorflow",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0fc29861c0cd2424e186a6dd776eee626af48a34",
+      "commit": "b02be12795f49019bc2312316e6bffece143ed21"
+    },
+    "external/abseil-cpp": {
+      "name": "platform/external/abseil-cpp",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "240c7e81d7960198b05bf5789b390473e02cd16a",
+      "commit": "3c03adaaf6c28f5c5c47c753e860b9ac16957b35"
+    },
+    "external/eigen": {
+      "name": "platform/external/eigen",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2ec659dd9f69ae7ec7c4df856ea547d0ceccfed2",
+      "commit": "15bdc8bcfba097ad88c1e4a4afd0d6260c1abc15"
+    },
+    "external/fft2d": {
+      "name": "platform/external/fft2d",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2ec9c7c81a80170de02b1d6f5508c7c4b23718f0",
+      "commit": "fa0ad63f8b666836f56a823de546390a6e4ff4b6"
+    },
+    "external/FP16": {
+      "name": "platform/external/FP16",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "029c3029e8a009281bfc4c38b58a14c52488a919",
+      "commit": "8c6e6497ecf7aee9220ee39dbacbc57f4437717d"
+    },
+    "external/gemmlowp": {
+      "name": "platform/external/gemmlowp",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ea3aa8e1965f21b0abab20a47105839142a64b64",
+      "commit": "3b727b1baa7172cbfc22e9f52371a301b9cac79c"
+    },
+    "external/libtextclassifier": {
+      "name": "platform/external/libtextclassifier",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "89b2f86dad07d3efd205b46dd81ef18f10490568",
+      "commit": "e1ac719a8a882b1c01f85b4443d0c2961b9f839d"
+    },
+    "external/ruy": {
+      "name": "platform/external/ruy",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8754d6c020280c47c82fa5d0555f77b74a15f5f7",
+      "commit": "57ee36e9ad21509a1089323c0b9559cbb91701fe"
     }
   },
   "latest_three": [
@@ -981,6 +1093,123 @@
       "modules": [
         "antlr-runtime"
       ]
+    },
+    "external/apache-commons-math/Android.bp": {
+      "sha256": "dc9df46708e07db7ddd87ad188b7d7d04b65f63e421446427dd34ed25be04af7",
+      "modules": [
+        "apache-commons-math3"
+      ]
+    },
+    "external/googleapis/google/api/Android.bp": {
+      "sha256": "29829aa3f8e190139c0e6931fba176fc4872099f5daf86acd8e91e4f0a61c247",
+      "modules": [
+        "googleapis-field-behavior-java-proto",
+        "googleapis-annotations-java-proto",
+        "googleapis-client-java-proto",
+        "googleapis-http-java-proto",
+        "googleapis-launch-stage-java-proto"
+      ]
+    },
+    "external/googleapis/google/rpc/Android.bp": {
+      "sha256": "e91cb84531ade4cc2f29443cd7d4c34af7120f153438ad442797fbed1de4b178",
+      "modules": [
+        "googleapis-status-java-proto"
+      ]
+    },
+    "external/googleapis/google/longrunning/Android.bp": {
+      "sha256": "948c4def340b93e3a1c1f3330c6e0a8758e6596c57bccfe7a2ddda6bf7104fcb",
+      "modules": [
+        "googleapis-operations-java-proto"
+      ]
+    },
+    "prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8/Android.bp": {
+      "sha256": "5e37a571a4457eb1f4e6763f98357ac78f06b88c9c584b59bbb5a3eb7e324961",
+      "modules": [
+        "libwinpthread"
+      ]
+    },
+    "system/media/audio/Android.bp": {
+      "sha256": "d8d7359746f772b3fb902236f3d0e182e244e97d07d20c5f765d335be2ad0c42",
+      "modules": [
+        "libaudio_system_headers"
+      ]
+    },
+    "external/speex/Android.bp": {
+      "sha256": "a5538e84fc21c4ef502e1c2f97fabd2ec1bd951ecef68dc838f484baad72dd8a",
+      "modules": [
+        "libspeexresampler"
+      ]
+    },
+    "external/tinyalsa/Android.bp": {
+      "sha256": "1515cbf1bcf905161fd0dea0777ee1fb0ed6a56fbf5ba6e8906976f26dcd89e0",
+      "modules": [
+        "libtinyalsa"
+      ]
+    },
+    "external/tinyalsa_new/Android.bp": {
+      "sha256": "6a75d0fd3a7c7a3ea2bd1e87eaa53f4ecdc0473b7745dd8781ab147ba414c166",
+      "modules": [
+        "libtinyalsav2"
+      ]
+    },
+    "external/flatbuffers/Android.bp": {
+      "sha256": "cd9a8dee836f1084b9d250ac8f6eef182ce2d3339666ca01a7350b1045c45b32",
+      "modules": [
+        "flatbuffer_headers",
+        "flatc",
+        "libflatbuffers-cpp"
+      ]
+    },
+    "external/tensorflow/Android.bp": {
+      "sha256": "e219cf39f2fbbba78d9902aec316c58e6ed37f2f5e64cb375c700dccd2f4bf50",
+      "modules": [
+        "tensorflow_headers"
+      ]
+    },
+    "external/abseil-cpp/Android.bp": {
+      "sha256": "6dfc7509899a5904eaac1512539f1f6d928494b5ed43690677b7c3ea21231433",
+      "modules": [
+        "libabsl"
+      ]
+    },
+    "external/eigen/Android.bp": {
+      "sha256": "9476b4f08750bffdeb7693d9df8ce2e0c860b0cd821607de6ba8dbac716bfbd1",
+      "modules": [
+        "libeigen"
+      ]
+    },
+    "external/fft2d/Android.bp": {
+      "sha256": "86ecd73f64b1247cb39eb98579cfaf49be1f6d6bab99dbf4f2ee85baff89d6ba",
+      "modules": [
+        "libfft2d"
+      ]
+    },
+    "external/FP16/Android.bp": {
+      "sha256": "fe78ddc7d89902cd685762d03aaef69b7f41d33b9b055db60dac11788d6d641c",
+      "modules": [
+        "fp16_headers"
+      ]
+    },
+    "external/gemmlowp/Android.bp": {
+      "sha256": "77a228fc215dc6883203f11254435bc546a7609497071f2b59c288b769af61cd",
+      "modules": [
+        "gemmlowp_headers"
+      ]
+    },
+    "external/libtextclassifier/native/Android.bp": {
+      "sha256": "d89fc309dd4daa411ab379c6ae7e69cbb20573ca8e6877fe10b97fcdf8dfe9e0",
+      "modules": [
+        "libtextclassifier_hash",
+        "libtextclassifier_hash_headers",
+        "libtextclassifier_hash_static"
+      ]
+    },
+    "external/ruy/Android.bp": {
+      "sha256": "eea0f9833e9c1fd0b0fcd363a06f70b6757eb0c08ae299e5a9b1acc568180957",
+      "modules": [
+        "libruy_headers",
+        "libruy_static"
+      ]
     }
   },
   "proven_transitive": [
@@ -1027,6 +1256,22 @@
     "external/google-smali",
     "external/okio",
     "prebuilts/module_sdk/art",
-    "external/antlr"
+    "external/antlr",
+    "external/apache-commons-math",
+    "external/googleapis",
+    "prebuilts/gcc/linux-x86/host/x86_64-w64-mingw32-4.8",
+    "system/media",
+    "external/speex",
+    "external/tinyalsa",
+    "external/tinyalsa_new",
+    "external/flatbuffers",
+    "external/tensorflow",
+    "external/abseil-cpp",
+    "external/eigen",
+    "external/fft2d",
+    "external/FP16",
+    "external/gemmlowp",
+    "external/libtextclassifier",
+    "external/ruy"
   ]
 }
