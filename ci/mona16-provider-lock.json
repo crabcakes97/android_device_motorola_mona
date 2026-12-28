@@ -1200,6 +1200,48 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "5e2a13634809da259da3d153278699c744225e73",
       "commit": "1e1d5d137d487df875d7db69b5ff24e7d0291612"
+    },
+    "external/libutf": {
+      "name": "platform/external/libutf",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "66a0514805cf3314203e14cdf5f2e73e8cdea17e",
+      "commit": "61e1860912dd2c19dfe4ff59b6f8ce9e69a4339d"
+    },
+    "external/lua": {
+      "name": "platform/external/lua",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4a3cb52502d1f412230115ca8289cb7c258e5ffc",
+      "commit": "1ac810dae2874ee161b9e1ae4e0d0ad3f64c08e9"
+    },
+    "external/marisa-trie": {
+      "name": "platform/external/marisa-trie",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "51c4042ba6e192faca53a0c38ab87320e868f328",
+      "commit": "226c01d88c9944271f0b8d8f5969c6b49d61143d"
+    },
+    "external/libcups": {
+      "name": "platform/external/libcups",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1c7d47ad70591e9f293e3237e46b467ab16bb343",
+      "commit": "19c37bb83c28ae3325b7a38b72d601fa0a28dde0"
+    },
+    "prebuilts/ndk": {
+      "name": "platform/prebuilts/ndk",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2a744a37aff5a5b3bba083f82c5889bf8c7209ac",
+      "commit": "e0e58e67cd11713799cdf6b50ba5843d62881660"
+    },
+    "external/pdfium": {
+      "name": "platform/external/pdfium",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "df81890627c337373fe8f2c5b55e086df9cacd20",
+      "commit": "61aafefc3df2bda22588c7764d1177018f0af4e4"
     }
   },
   "latest_three": [
@@ -2501,6 +2543,58 @@
         "libminikin_cxx_bridge_code",
         "libminikin_cxx_bridge_header"
       ]
+    },
+    "external/libutf/Android.bp": {
+      "sha256": "951cdfafd6e1448e8347c34686b6160bcd1b7c935e05216a5ca95d83b04b4563",
+      "modules": [
+        "libutf"
+      ]
+    },
+    "external/lua/Android.bp": {
+      "sha256": "a7062441770fcbd0fd21ce9f02e381e78e0072fe24bfaddbb7b444374e9b703f",
+      "modules": [
+        "liblua"
+      ]
+    },
+    "external/marisa-trie/Android.bp": {
+      "sha256": "348f8fc8cfdc57e4e11a9686a5f2f0c5ec3bf3fe430b0f8087823f039beb9a0d",
+      "modules": [
+        "marisa-trie"
+      ]
+    },
+    "external/libcups/Android.bp": {
+      "sha256": "085a86eb5e18e34bada661d920cbdc89fea0f354fd26ea84d67f52f0eba8c686",
+      "modules": [
+        "libcups"
+      ]
+    },
+    "prebuilts/ndk/Android.bp": {
+      "sha256": "736b4710cdcc7ce96816966a109c97b3553de44e082f73f76229f3af483518f0",
+      "modules": [
+        "ndk_system"
+      ]
+    },
+    "external/pdfium/Android.bp": {
+      "sha256": "16dc4f245ac9e8319555ea1da3be47d1bd66a3190f65172395cb0dbacac92255",
+      "modules": [
+        "pdfium-common",
+        "pdfium-core",
+        "libpdfium"
+      ]
+    },
+    "external/pdfium/core/fxcrt/Android.bp": {
+      "sha256": "b80a00b12699115aa1ef82fa89960614d07819f2ea9311414b3a3b896497f6b8",
+      "modules": [
+        "libpdfium-fxcrt"
+      ]
+    },
+    "external/pdfium/third_party/Android.bp": {
+      "sha256": "2b197dfdc470510f3a581548797b0cf48165e81e2fde8f883b5ed3773e0f3e9d",
+      "modules": [
+        "pdfium-third-party",
+        "libpdfium-third_party-base",
+        "libpdfium-libopenjpeg2"
+      ]
     }
   },
   "proven_transitive": [
@@ -2659,6 +2753,12 @@
     "external/aac",
     "external/fdlibm",
     "external/google-breakpad",
-    "frameworks/minikin"
+    "frameworks/minikin",
+    "external/libutf",
+    "external/lua",
+    "external/marisa-trie",
+    "external/libcups",
+    "prebuilts/ndk",
+    "external/pdfium"
   ]
 }
