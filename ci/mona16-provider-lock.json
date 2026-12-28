@@ -1242,6 +1242,34 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "df81890627c337373fe8f2c5b55e086df9cacd20",
       "commit": "61aafefc3df2bda22588c7764d1177018f0af4e4"
+    },
+    "external/oboe": {
+      "name": "platform/external/oboe",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "339d17f3bc439c588995807b6f51ccd40de2deb6",
+      "commit": "dd93a0db2d7458fceea325612623b9996feba378"
+    },
+    "frameworks/wilhelm": {
+      "name": "platform/frameworks/wilhelm",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "41394caea411848a96d3af3ddfd8c6b72c18cd36",
+      "commit": "529601b3e1df4cbbf6065bc66a4c30246ffdbe1b"
+    },
+    "frameworks/rs": {
+      "name": "platform/frameworks/rs",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8c9825a79b822efa37fdd82c16c9d8648364ae05",
+      "commit": "0b7a6a27c1a995a9b5969582599248888799b167"
+    },
+    "external/cblas": {
+      "name": "platform/external/cblas",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "93ef2ac7d7f961b2b26584e7ea132dc9a1dac575",
+      "commit": "9a08d559988d01c83eae1d7f0ed8bf1a99c756a1"
     }
   },
   "latest_three": [
@@ -2487,7 +2515,8 @@
     "frameworks/compile/slang/Android.bp": {
       "sha256": "d35d89aff4360900e8d539bc5fd60c3fde59d3d9157f2f7c8c7fa556590822d2",
       "modules": [
-        "llvm-rs-cc"
+        "llvm-rs-cc",
+        "rs-version"
       ]
     },
     "external/dynamic_depth/Android.bp": {
@@ -2594,6 +2623,81 @@
         "pdfium-third-party",
         "libpdfium-third_party-base",
         "libpdfium-libopenjpeg2"
+      ]
+    },
+    "external/oboe/Android.bp": {
+      "sha256": "f056f5b6fbd5f84aeae02a47c5ed5d457151936cf33c514216ff7a1342f6f265",
+      "modules": [
+        "oboe",
+        "oboe_headers"
+      ]
+    },
+    "frameworks/wilhelm/Android.bp": {
+      "sha256": "7cf9cd1028100cc64c8079c7f107997c8a9c4137944d658bf750646f29115301",
+      "modules": [
+        "libOpenSLES",
+        "libOpenSLES_headers",
+        "libOpenSLES_ndk_headers"
+      ]
+    },
+    "frameworks/wilhelm/src/Android.bp": {
+      "sha256": "70925d675d7d910f8d0906a0316cffccc0e5c6718149d4f750a0142cc1b93f31",
+      "modules": [
+        "libOpenSLES",
+        "libwilhelm",
+        "libopensles_helper",
+        "libOpenSLESUT"
+      ]
+    },
+    "frameworks/rs/Android.bp": {
+      "sha256": "cfdba2058ea1256d5e733b18e1d22337dc62d287af0f307c332ef1640127a2fa",
+      "modules": [
+        "rs-headers",
+        "rs_defaults",
+        "libRS_internal",
+        "libRSDriver",
+        "libRS"
+      ]
+    },
+    "frameworks/rs/cpp/Android.bp": {
+      "sha256": "14c8e4d22d07898dd20f47d458e3f05962a8c45db3eedf2279758db0951bd4a5",
+      "modules": [
+        "libRSDispatch",
+        "libRScpp-defaults",
+        "libRScpp_static"
+      ]
+    },
+    "frameworks/rs/cpu_ref/Android.bp": {
+      "sha256": "d0f338cc4bfade574c6198d68e2054ded7fd2e6603582e87f5ea5747563df1f1",
+      "modules": [
+        "libRSCpuRef"
+      ]
+    },
+    "external/cblas/Android.bp": {
+      "sha256": "2dec50d33d017a483cf18df3f4cf8231802a1e478c1e2a40bcd90507acc5d03c",
+      "modules": [
+        "libblas",
+        "libblasV8"
+      ]
+    },
+    "external/eigen/blas/Android.bp": {
+      "sha256": "b263ea6f0fbd844bd172790bec96099ff594826c6960534f6298e9d99c312dcb",
+      "modules": [
+        "libF77blas",
+        "libF77blasV8"
+      ]
+    },
+    "external/gemmlowp/eight_bit_int_gemm/Android.bp": {
+      "sha256": "2456b3c7a8cf5f86829d6ca0ef1aeff52c6710f1532c4e1d19248f4e0eeac090",
+      "modules": [
+        "libbnnmlowp",
+        "libbnnmlowpV8"
+      ]
+    },
+    "frameworks/compile/libbcc/bcinfo/Android.bp": {
+      "sha256": "5de036d60938ea6fd8f5ec0ece88427a76a5e1539de6b8e13f6ad9c92577632d",
+      "modules": [
+        "libbcinfo"
       ]
     }
   },
@@ -2759,6 +2863,10 @@
     "external/marisa-trie",
     "external/libcups",
     "prebuilts/ndk",
-    "external/pdfium"
+    "external/pdfium",
+    "external/oboe",
+    "frameworks/wilhelm",
+    "frameworks/rs",
+    "external/cblas"
   ]
 }
