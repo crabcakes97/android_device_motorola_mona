@@ -1,15 +1,15 @@
-name: Mona Android 16 TWRP provider QA (source only)
+name: Mona Android 16 TWRP — Dependencies Disabled — Experimental
 
 # A new branch may not have workflow_dispatch registered on the default branch.
 # The only automatic trigger is this deliberately distinct experimental branch.
 on:
   push:
     branches:
-      - mona-android16-provider-qa
+      - mona-android16-missing-deps-experiment
   workflow_dispatch:
     inputs:
       build_variant:
-        description: Android build variant (source-only QA, not a release)
+        description: Android build variant (Dependencies Disabled — Experimental; not a release)
         type: choice
         required: true
         default: eng
@@ -21,12 +21,12 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: mona-android16-provider-qa
+  group: mona-android16-missing-deps-experiment
   cancel-in-progress: false
 
 jobs:
-  source-qa:
-    if: github.ref_name == 'mona-android16-provider-qa'
+  dependencies-disabled-experiment:
+    if: github.ref_name == 'mona-android16-missing-deps-experiment'
     runs-on: ubuntu-24.04
     timeout-minutes: 240
     env:
@@ -45,7 +45,7 @@ jobs:
         run: |
           set -euo pipefail
           case "$BUILD_VARIANT" in eng|userdebug|user) ;; *) echo "Unsupported build variant"; exit 1;; esac
-          test "$GITHUB_REF_NAME" = mona-android16-provider-qa
+          test "$GITHUB_REF_NAME" = mona-android16-missing-deps-experiment
           python3 tools/check-tree.py
           python3 ci/test_provider_overlay.py
           python3 ci/check_source_qa.py
@@ -116,7 +116,7 @@ jobs:
           git -C bootable/recovery diff --check
           git -C bootable/recovery diff > "$GITHUB_WORKSPACE/qa-diagnostics/recovery-qa-classic.patch"
 
-      - name: Compile native Android 16 recovery image
+      - name: Compile recovery — Dependencies Disabled (Experimental)
         working-directory: android
         run: |
           set -eo pipefail
@@ -137,8 +137,9 @@ jobs:
           monitor=$!
           trap 'kill "$monitor" 2>/dev/null || true' EXIT
           source build/envsetup.sh
-          # Retain the recovered tree's strict dependency policy. Do not fake providers.
-          export ALLOW_MISSING_DEPENDENCIES=false
+          # Diagnostic compile experiment on this branch only; no provider stubs.
+          export ALLOW_MISSING_DEPENDENCIES=true
+          echo "Dependencies Disabled — Experimental: missing Soong graph dependencies permitted; no security controls changed; do not flash."
           # lunch is a shell function: a pipeline would discard its exported target variables.
           # Log it without a subshell and fail before Soong if the intended release was lost.
           lunch_log="$GITHUB_WORKSPACE/qa-diagnostics/lunch.log"
@@ -152,27 +153,31 @@ jobs:
           test "${TARGET_RELEASE:-}" = bp2a
           test "${TARGET_BUILD_VARIANT:-}" = "$BUILD_VARIANT"
           printf 'Verified lunch environment: %s-%s-%s\n' "$TARGET_PRODUCT" "$TARGET_RELEASE" "$TARGET_BUILD_VARIANT"
-          # Resolve the complete selected Soong graph before any image compilation.
-          # A failing graph is retained in full; do not allow missing deps or fabricate provider stubs.
+          # Generate the selected experimental Soong graph, retaining all diagnostics.
+          # No provider stubs or changes to the device security configuration.
           m nothing -j2 2>&1 | tee "$GITHUB_WORKSPACE/qa-diagnostics/soong-graph.log"
           mka recoveryimage -j2 2>&1 | tee "$GITHUB_WORKSPACE/qa-diagnostics/build.log"
 
-      - name: Validate and package the dedicated source-only recovery image
+      - name: Inspect experimental image metadata without publishing the image
         run: |
           set -euo pipefail
           mkdir -p qa-output
-          artifact="mona-android16-source-qa-${BUILD_VARIANT}-recovery.img"
-          cp android/out/target/product/mona/recovery.img "qa-output/$artifact"
-          python3 mona-device/ci/validate_recovery_image.py "qa-output/$artifact" | tee qa-output/IMAGE-VALIDATION.txt
-          (cd qa-output && sha256sum "$artifact" > SHA256SUMS)
+          image=android/out/target/product/mona/recovery.img
+          python3 mona-device/ci/validate_recovery_image.py "$image" | tee qa-output/STRUCTURAL-CHECK-ONLY.txt
+          sha256sum "$image" > qa-output/SHA256SUMS
+          stat -c '%s bytes' "$image" > qa-output/IMAGE-SIZE.txt
           cp qa-diagnostics/source-manifest.xml qa-diagnostics/recovery-qa-classic.patch qa-diagnostics/soong-memory.patch qa-output/
           cp mona-device/ci/{mona16-provider-lock.json,twrp-fork-lock.json} qa-output/
-          printf 'Device source commit: %s\nBuild variant: %s\nSource-only Android 16 QA. Stock signing/verified boot protections retained; no OEM acceptance claim. The recovered native Boost data/crypto validation gate remains, no userdata mounting or decryption claim. Stock touch/haptic inputs are not included. No physical flash or QEMU boot has been validated. Do not flash.\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
+          for file in soong-graph build; do
+            tail -n 1600 "qa-diagnostics/$file.log" > "qa-output/$file-tail.log"
+            grep -Ei 'missing dep|undefined module|error:|warning:|namespace.*not exist' "qa-diagnostics/$file.log" > "qa-output/$file-findings.txt" || true
+          done
+          printf 'Dependencies Disabled — Experimental; compile diagnostics only. Not a validated recovery. No image distributed. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
 
-      - name: Store validated compile-only image for separate QA
+      - name: Upload experimental diagnostics only (never a recovery image)
         uses: actions/upload-artifact@v4
         with:
-          name: mona-android16-source-qa-${{ env.BUILD_VARIANT }}-${{ github.run_id }}
+          name: mona-android16-Dependencies-Disabled-experimental-diagnostics-${{ github.run_id }}
           path: qa-output/
           retention-days: 7
           if-no-files-found: error
@@ -193,13 +198,13 @@ jobs:
           if [[ -f qa-diagnostics/soong-graph.log ]]; then
             grep -E 'error:|depends on undefined module|missing dependencies|namespace.*not exist' qa-diagnostics/soong-graph.log > qa-diagnostics/failure-summary/soong-all-errors.txt || true
           fi
-          printf 'Source compile or validation failed; no valid image claimed.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-diagnostics/failure-summary/QA-STATUS.txt
+          printf 'Dependencies Disabled — Experimental: source compile or structural inspection failed; no valid image claimed.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-diagnostics/failure-summary/QA-STATUS.txt
 
       - name: Upload bounded failure diagnostics
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: mona-android16-failure-diagnostics-${{ github.run_id }}
+          name: mona-android16-Dependencies-Disabled-experimental-failure-diagnostics-${{ github.run_id }}
           path: qa-diagnostics/failure-summary/
           retention-days: 7
           if-no-files-found: warn
