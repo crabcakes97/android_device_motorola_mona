@@ -56,7 +56,7 @@ TW_H_OFFSET := 0
 # status clock right of the central camera hole in the 1080px portrait theme.
 TW_CUSTOM_CLOCK_POS := 600
 TW_EXTRA_LANGUAGES := true
-TW_DEVICE_VERSION := mona-android16-test1
+TW_DEVICE_VERSION := CRONCH Labs
 TW_BRIGHTNESS_PATH := /sys/class/backlight/panel0-backlight/brightness
 TW_MAX_BRIGHTNESS := 16120
 TW_DEFAULT_BRIGHTNESS := 2000
