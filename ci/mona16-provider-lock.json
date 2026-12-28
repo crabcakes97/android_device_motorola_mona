@@ -724,6 +724,62 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "11046861169570ff34879649f23004bbc9ea0c95",
       "commit": "44fcd14ebb8f3d1793bf1008ac0b881173864ddb"
+    },
+    "external/apache-commons-compress": {
+      "name": "platform/external/apache-commons-compress",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b9c19958a4526dc678693f078f6db621a153472b",
+      "commit": "4b700cfd7c3063cd0b00dac8d930dba78eedee0e"
+    },
+    "external/junit-params": {
+      "name": "platform/external/junit-params",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "52d68469d4c9ba6d8eb34617036bb0c51560b996",
+      "commit": "6c63c83301825c8b94560b1ff8f8381c2deedc52"
+    },
+    "external/ksp": {
+      "name": "platform/external/ksp",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "df30eae78e491ddda7e459842c393dff0a84c1e2",
+      "commit": "88db449f6444fd8a8a45e51a1e1a36ab88d820b0"
+    },
+    "external/sonivox": {
+      "name": "platform/external/sonivox",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5c58e66247115c1bccb7689566a8003853b3d87d",
+      "commit": "0dd66fcbc6f7456fd43d6bef4d2f670dfdc7b6d7"
+    },
+    "external/libdivsufsort": {
+      "name": "platform/external/libdivsufsort",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a8a337d55e90402f4f3b16eeed2ccde66e5402cd",
+      "commit": "f9226d8ff66736207cd7664bcca61b3760045691"
+    },
+    "external/connectedappssdk": {
+      "name": "platform/external/connectedappssdk",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a67e3781489ba7674670cc127521e3aa3dbb690f",
+      "commit": "21f658c783c6390c266210e2a7f72282dce74dea"
+    },
+    "external/libjpeg-turbo": {
+      "name": "platform/external/libjpeg-turbo",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "befb31210607403baabdebf71894c7b14bce2d7d",
+      "commit": "6cedbd6ff13946bef76a015693d02723b0d3226e"
+    },
+    "external/xz-java": {
+      "name": "platform/external/xz-java",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "ec8318f3870dbe3d0d9d0d54a9af39738e92ab38",
+      "commit": "e16429ac5ad2d18b7c9e5dbcd673005c5257e7a9"
     }
   },
   "latest_three": [
@@ -1586,6 +1642,56 @@
       "modules": [
         "py-uritemplate"
       ]
+    },
+    "external/apache-commons-compress/Android.bp": {
+      "sha256": "6bc17abb4b32d56d74f7abbd223f963e12b465c8a6284ad1b840b07ab8ecfa13",
+      "modules": [
+        "apache-commons-compress"
+      ]
+    },
+    "external/junit-params/Android.bp": {
+      "sha256": "85348fe51555dfca2a488dcefa8911acd4e8773ac312bc51cd7407156f9597e8",
+      "modules": [
+        "junit-params"
+      ]
+    },
+    "external/ksp/Android.bp": {
+      "sha256": "bfd6b9ecf1fb7bd3745e0ad71e18836fb0cb1f1312d5e005e6a3ac693aa6797e",
+      "modules": [
+        "kotlin_symbol_processing_api"
+      ]
+    },
+    "external/sonivox/arm-wt-22k/Android.bp": {
+      "sha256": "56acf1122501eff0c472480316a01a3253f6d60776fd8f0ff7e9be27a6efca6e",
+      "modules": [
+        "libsonivoxwithoutjet",
+        "libsonivox"
+      ]
+    },
+    "external/libdivsufsort/Android.bp": {
+      "sha256": "c76b150dbb66ade2d56505a8533fcb43b1e288684c73b5ccc4e75e8daebbac14",
+      "modules": [
+        "libdivsufsort",
+        "libdivsufsort64"
+      ]
+    },
+    "external/connectedappssdk/Android.bp": {
+      "sha256": "0c68340a2cfbec49aca698a908d24e52cc91dd73972a83ae4b03dc344c23b258",
+      "modules": [
+        "ConnectedAppsSDK_Annotations"
+      ]
+    },
+    "external/libjpeg-turbo/Android.bp": {
+      "sha256": "42685ce51cc58ae26b897c4625ac54a904602ca728d295c867544130c29b137b",
+      "modules": [
+        "libjpeg"
+      ]
+    },
+    "external/xz-java/Android.bp": {
+      "sha256": "5915ddf7953b792cced528299288c4f04e011b5b8bbbf663c4001178c97c4144",
+      "modules": [
+        "xz-java"
+      ]
     }
   },
   "proven_transitive": [
@@ -1676,6 +1782,14 @@
     "external/python/pyasn1",
     "external/python/pyasn1-modules",
     "external/python/rsa",
-    "external/python/uritemplates"
+    "external/python/uritemplates",
+    "external/apache-commons-compress",
+    "external/junit-params",
+    "external/ksp",
+    "external/sonivox",
+    "external/libdivsufsort",
+    "external/connectedappssdk",
+    "external/libjpeg-turbo",
+    "external/xz-java"
   ]
 }
