@@ -304,6 +304,76 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "115deca78406f1e4033ff851107358b1862c2608",
       "commit": "5ac17fa926548f3666053ed8dfdf1f759a1e2292"
+    },
+    "external/jsilver": {
+      "name": "platform/external/jsilver",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bda1237352d4a59cf01f097c6275a3072531250a",
+      "commit": "020d5f12b76c4b4a21c8edb761b6318e486141b0"
+    },
+    "external/google-cloud-java": {
+      "name": "platform/external/google-cloud-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2192149b5c8b30bde8f7091203559691bc9d6fe6",
+      "commit": "5ba13afc6ce627cb4c71ad1ff1ff62f625022ad2"
+    },
+    "external/aws-sdk-java-v2": {
+      "name": "platform/external/aws-sdk-java-v2",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "96f06b7c19d41e3465d32abfbafe0967d6aa9e45",
+      "commit": "5b6d2ca932250b95bb8fd65c6430e9425972ef1d"
+    },
+    "external/aws-crt-java": {
+      "name": "platform/external/aws-crt-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e335a200ac2472f0d861ebfec92e4bac974471a3",
+      "commit": "d6de37e00133e24434ad586120131e35c6d23064"
+    },
+    "external/aws-eventstream-java": {
+      "name": "platform/external/aws-eventstream-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4c24c43a42b164256ce9a16475e0976f5084c64b",
+      "commit": "4d25ba34e39ebb08772897d606ca054a61b6db82"
+    },
+    "external/sdk-platform-java": {
+      "name": "platform/external/sdk-platform-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6e2c9b92c64ba710754fdbfd2c0753986862a910",
+      "commit": "daf609d6e2f51440e9161eb2cdfc8a3cafacf565"
+    },
+    "external/google-auth-library-java": {
+      "name": "platform/external/google-auth-library-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6c6a32d70e9415517decd7cd8004eed36d64c5d1",
+      "commit": "65648776fb0f5e9582c12f6a432712a707fa6324"
+    },
+    "external/opencensus-java": {
+      "name": "platform/external/opencensus-java",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0df38c98dff1a98db579abcbf9510ce1811aba37",
+      "commit": "f5311957763aa0d5af59a7da58791a7d3d6a153d"
+    },
+    "external/threetenbp": {
+      "name": "platform/external/threetenbp",
+      "groups": "pdk,tradefed",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "3c86728fcecb350c6d792605070d7f48a8458e84",
+      "commit": "b6b56fd22e89d7362d1cf396d66d16975060cc26"
+    },
+    "external/slf4j": {
+      "name": "platform/external/slf4j",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "14f798e130b6f406a26dfe7641d12924c888d654",
+      "commit": "ef7a1a29d4e3942861760eb58b989f069a0f3200"
     }
   },
   "latest_three": [
@@ -601,6 +671,192 @@
       "modules": [
         "android-support-multidex"
       ]
+    },
+    "external/jsilver/Android.bp": {
+      "sha256": "bbfa4ee7b243aca563fa9b848f666258feb26703aaec51914b41da9aa385f127",
+      "modules": [
+        "jsilver"
+      ]
+    },
+    "external/google-cloud-java/java-kms/google-cloud-kms/Android.bp": {
+      "sha256": "88bb9bf32418df093c237119a159429f8cd5d462fd2c96bcb755263b3542ee63",
+      "modules": [
+        "google-cloud-kms"
+      ]
+    },
+    "external/google-cloud-java/java-kms/proto-google-cloud-kms-v1/Android.bp": {
+      "sha256": "b0c170f08ecec06f4fdf3e5a82bb3152c19350eaf02320411a1dfeac3db269bf",
+      "modules": [
+        "proto-google-cloud-kms-v1"
+      ]
+    },
+    "external/aws-sdk-java-v2/services/kms/Android.bp": {
+      "sha256": "9780ca47c72a0c8ca0168c51e83f3fbe60fad9b817581c2ebddbaa66e714b3d3",
+      "modules": [
+        "awssdk-kms"
+      ]
+    },
+    "external/aws-sdk-java-v2/http-clients/url-connection-client/Android.bp": {
+      "sha256": "dffe796a913a01391b0838de41cdb86289fa8c49e40a11f3798618d407486e55",
+      "modules": [
+        "awssdk-url-connection-client"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/annotations/Android.bp": {
+      "sha256": "0fa03e76718b09af5dffc79f028fd29d698d944d49c8f611951ec072fd3bce0b",
+      "modules": [
+        "awssdk-annotations"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/auth/Android.bp": {
+      "sha256": "d00bedd74d339e4b947707c61fd78943fd02dc8426ee5166d99bfb98224659d4",
+      "modules": [
+        "awssdk-auth"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/aws-core/Android.bp": {
+      "sha256": "23944163ce3b839a565bb67276ec164ee83c438ec3751132c115577b65e86b6f",
+      "modules": [
+        "awssdk-aws-core"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/crt-core/Android.bp": {
+      "sha256": "30bc0e4bcd53a6aef863db0e355a5ab12b4d3936cf8222c0d182ad6b6aea8ba4",
+      "modules": [
+        "awssdk-crt-core"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/http-auth-aws/Android.bp": {
+      "sha256": "95ce16a06dcc67459a7345f1b7b3c0d155842785673e5e874f03cd7cbe1aed64",
+      "modules": [
+        "awssdk-http-auth-aws"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/protocols/aws-json-protocol/Android.bp": {
+      "sha256": "2aa8dabecb306065fbebc73a6b2e244e0c7260b3ea5fafadd45dce5fe583a6a3",
+      "modules": [
+        "awssdk-aws-json-protocol"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/protocols/protocol-core/Android.bp": {
+      "sha256": "7b6a14d15c18b996003a315c1fbe69d3d28e94d6844a46c2faeca8b7cdbcbacc",
+      "modules": [
+        "awssdk-protocol-core"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/regions/Android.bp": {
+      "sha256": "e9605b3c5618152dbcc84b97151618788fc51ad7f3b43d94d0366e93ded9735d",
+      "modules": [
+        "awssdk-regions"
+      ]
+    },
+    "external/aws-sdk-java-v2/core/sdk-core/Android.bp": {
+      "sha256": "6134e3c20dab085a11a48a5484a106695235bb03867a032a4c222e125d525c91",
+      "modules": [
+        "awssdk-sdk-core"
+      ]
+    },
+    "external/aws-sdk-java-v2/http-client-spi/Android.bp": {
+      "sha256": "aa73d35a98c4184b1778fcdc4436ceb71595486b681e1964640de02c0fa5f93c",
+      "modules": [
+        "awssdk-http-client-spi"
+      ]
+    },
+    "external/aws-sdk-java-v2/utils/Android.bp": {
+      "sha256": "674d1c06a42d545f219ff1512ac837399f08fce6d55db5b6e4d353dba7dc9296",
+      "modules": [
+        "awssdk-utils"
+      ]
+    },
+    "external/aws-crt-java/Android.bp": {
+      "sha256": "11fb56d9936d1ced39d0ca11cb4c217f0a89bf8f3b8ac448b1a61fcd0971d89b",
+      "modules": [
+        "aws-crt-java"
+      ]
+    },
+    "external/aws-eventstream-java/Android.bp": {
+      "sha256": "8dd4bb622dc7d3e9a497a7756ee9efc88b2f2d646f1e74b3e3d4065deca44fcd",
+      "modules": [
+        "aws-eventstream-java"
+      ]
+    },
+    "external/sdk-platform-java/Android.bp": {
+      "sha256": "b059bd113c30f4c6b47c704d2539c45656db86092df2f0d0b482c0813dace718",
+      "modules": [
+        "sdk-platform-java-default-visibility"
+      ]
+    },
+    "external/sdk-platform-java/api-common-java/Android.bp": {
+      "sha256": "0b5a152811119be0f04d0ad068631443f3e8e33e639565033267fa5d681315ce",
+      "modules": [
+        "google-api-common"
+      ]
+    },
+    "external/sdk-platform-java/gax-java/gax/Android.bp": {
+      "sha256": "f4852b1be22d5b8e50a94f007838aaf40e3b98693d53e4f69795b403afee4e86",
+      "modules": [
+        "gax-java"
+      ]
+    },
+    "external/sdk-platform-java/gax-java/gax-grpc/Android.bp": {
+      "sha256": "03ce4527ac21079c7ebdbf788305da74479b43ade0c1840c72254546f66419e9",
+      "modules": [
+        "gax-java-grpc"
+      ]
+    },
+    "external/sdk-platform-java/gax-java/gax-httpjson/Android.bp": {
+      "sha256": "ac6bc2624cd434d99e7b518bd22bde8bdfd74d75d0f0b2afb13329f1b595fee1",
+      "modules": [
+        "gax-java-httpjson"
+      ]
+    },
+    "external/sdk-platform-java/java-common-protos/proto-google-common-protos/Android.bp": {
+      "sha256": "5e9d75f44dacac98785aa306ef7fed0b2ed434e0692233e24048c826be7fbb64",
+      "modules": [
+        "proto-google-common-protos"
+      ]
+    },
+    "external/sdk-platform-java/java-iam/proto-google-iam-v1/Android.bp": {
+      "sha256": "53fb7b35340e44c4b857a25e13d6c462d6118014bdaaa144525988b4057c185b",
+      "modules": [
+        "proto-google-iam-v1"
+      ]
+    },
+    "external/sdk-platform-java/java-core/Android.bp": {
+      "sha256": "9c06fa4973ac108b928e62095b124049c85955c146b8102aed332fb3a8720a90",
+      "modules": [
+        "google-cloud-core"
+      ]
+    },
+    "external/google-auth-library-java/credentials/Android.bp": {
+      "sha256": "c467ce7db84e45a4aee71ba481a04fa486b185e6b47d7ac562aeeea51ed2e700",
+      "modules": [
+        "google-auth-library-java-credentials"
+      ]
+    },
+    "external/google-auth-library-java/oauth2_http/Android.bp": {
+      "sha256": "a5e9b64db3fe419628ae19edb04c4816226491faf05b7322313a6e696d81e392",
+      "modules": [
+        "google-auth-library-java-oauth2_http"
+      ]
+    },
+    "external/opencensus-java/api/Android.bp": {
+      "sha256": "7d4bd26e0ee341eec5b500d0891692130734e2cca2888b5e5e28c0b734f35675",
+      "modules": [
+        "opencensus-java-api"
+      ]
+    },
+    "external/threetenbp/Android.bp": {
+      "sha256": "d1a04c8601ce2c41ff87ecdb5203fbed81b5e58165450a6053f4195fb4f7e93f",
+      "modules": [
+        "threetenbp"
+      ]
+    },
+    "external/slf4j/slf4j-api/Android.bp": {
+      "sha256": "d16bf7e31087a7b1d1e72ef6254f7874f7284bd8c0615a00fd0d79488bbd2583",
+      "modules": [
+        "slf4j-api"
+      ]
     }
   },
   "proven_transitive": [
@@ -631,6 +887,16 @@
     "external/TestParameterInjector",
     "external/dexmaker",
     "external/snakeyaml",
-    "frameworks/multidex"
+    "frameworks/multidex",
+    "external/jsilver",
+    "external/google-cloud-java",
+    "external/aws-sdk-java-v2",
+    "external/aws-crt-java",
+    "external/aws-eventstream-java",
+    "external/sdk-platform-java",
+    "external/google-auth-library-java",
+    "external/opencensus-java",
+    "external/threetenbp",
+    "external/slf4j"
   ]
 }
