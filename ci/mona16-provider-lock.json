@@ -990,6 +990,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "d75e5bfa32786fce0ba1300ec0bd2b15f1272464",
       "commit": "a7121b40f52a45c391cda8fb48430a833522a430"
+    },
+    "external/curl": {
+      "name": "platform/external/curl",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "76e1bbdf58158d3e8341ce90ed5f3072f2b12dfc",
+      "commit": "80fe7404cfd198a477ffe3d5865c630e33e94adf"
+    },
+    "external/jline": {
+      "name": "platform/external/jline",
+      "groups": "pdk,tradefed,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5ec556ed2c07f247d9417d06d36171dfd1884304",
+      "commit": "17e6dd618a45cad3178698c9d02d31ca30254bb2"
     }
   },
   "latest_three": [
@@ -2089,6 +2103,18 @@
       "modules": [
         "libpci"
       ]
+    },
+    "external/curl/Android.bp": {
+      "sha256": "beffc4c8b3210cbe315b144a8ca5a0d020df9400f5994f82ee6d9987aef8670b",
+      "modules": [
+        "libcurl"
+      ]
+    },
+    "external/jline/Android.bp": {
+      "sha256": "947ab3501292b5449853f5756b4dafc1ca93fd1772269926b42df92b7c0fbcad",
+      "modules": [
+        "jline"
+      ]
     }
   },
   "proven_transitive": [
@@ -2217,6 +2243,8 @@
     "external/libaom",
     "external/pffft",
     "external/rnnoise",
-    "external/pciutils"
+    "external/pciutils",
+    "external/curl",
+    "external/jline"
   ]
 }
