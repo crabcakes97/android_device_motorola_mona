@@ -1004,6 +1004,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "5ec556ed2c07f247d9417d06d36171dfd1884304",
       "commit": "17e6dd618a45cad3178698c9d02d31ca30254bb2"
+    },
+    "external/easymock": {
+      "name": "platform/external/easymock",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f65777956a4510cfd419ede2addc338af5a5ccd1",
+      "commit": "06a9728c3609f856e87db38a6602196cec3ab727"
     }
   },
   "latest_three": [
@@ -2115,6 +2122,12 @@
       "modules": [
         "jline"
       ]
+    },
+    "external/easymock/Android.bp": {
+      "sha256": "d4f9a44c826f62d5c3a47dfea6241b030bc28aaf693352572c7eaf86aaa40fe4",
+      "modules": [
+        "easymock"
+      ]
     }
   },
   "proven_transitive": [
@@ -2245,6 +2258,7 @@
     "external/rnnoise",
     "external/pciutils",
     "external/curl",
-    "external/jline"
+    "external/jline",
+    "external/easymock"
   ]
 }
