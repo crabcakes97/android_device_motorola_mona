@@ -556,6 +556,69 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "3ecdd3eedadfdcf749ee364a9ca089711fe86eb5",
       "commit": "35b27b915ed9f1a58b71b29ada4d5ce0b41458ef"
+    },
+    "external/apache-commons-bcel": {
+      "name": "platform/external/apache-commons-bcel",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "6eb63e67856dcb05d09626dabda0ad0aec9c2523",
+      "commit": "716e385615070dffa9e4201497808536bc692641"
+    },
+    "external/doclava": {
+      "name": "platform/external/doclava",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "31a1a98c99d4932ae4a7be0b3fce71502bed5565",
+      "commit": "07b2d9cd367915b6d90c448a2371ab31b58deb5d"
+    },
+    "external/jemalloc_new": {
+      "name": "platform/external/jemalloc_new",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b70203dbdada4ffa24e04464ff1d3b8c0a1ecd29",
+      "commit": "84644256fd89cd940d97c3ee264c6f1ec6daddf1"
+    },
+    "frameworks/layoutlib": {
+      "name": "platform/frameworks/layoutlib",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8903deaaf41c8cdf422166f6ee2fd01a76824f4d",
+      "commit": "c3d7325dd8817e32a50a88115d453c9e5115b07b"
+    },
+    "external/tagsoup": {
+      "name": "platform/external/tagsoup",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "562e241b03145a7a6edeadd8c4dd5003f11b0e5a",
+      "commit": "e55b6311e644c0df77cdb0fded945e53c5890bc8"
+    },
+    "frameworks/libs/systemui": {
+      "name": "platform/frameworks/libs/systemui",
+      "groups": "pdk-cw-fs,pdk-fs,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "17d73523ddb11c672ca116d758f2bea9081bf68c",
+      "commit": "9aacbcb77aa9353e75bc7c4ebc51d20b8b241b62"
+    },
+    "system/testing/gtest_extras": {
+      "name": "platform/system/testing/gtest_extras",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "883476d0907b9b2dfcc3b69e17ecfb3a1a554103",
+      "commit": "42ca057d3e9e46671647ca334f4e79552f546d2b"
+    },
+    "packages/apps/Launcher3": {
+      "name": "platform/packages/apps/Launcher3",
+      "groups": "pdk-fs,sysui-studio,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "aa6e8a1e9f1693cc9073b8bc387cb767b60aa66b",
+      "commit": "2f5b9b869d86620fdb899bc2df53d523dc9dc6ea"
+    },
+    "external/lottie": {
+      "name": "platform/external/lottie",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a1dfd60f513ca9300c5ea355f5bdd0931c2eab79",
+      "commit": "649ad7a4c743cd110b6cdda764f832b088f1d953"
     }
   },
   "latest_three": [
@@ -1266,6 +1329,61 @@
       "modules": [
         "jspecify"
       ]
+    },
+    "external/apache-commons-bcel/Android.bp": {
+      "sha256": "115ff3398756c8bf0aa67b7a5f892253ee7c2a76e5cbed8778544039ff3cd89b",
+      "modules": [
+        "apache-bcel"
+      ]
+    },
+    "external/doclava/Android.bp": {
+      "sha256": "6b0b3e14b4d611fc912d8577442a50edb955d74f3ffbc31de012389e46b29dd5",
+      "modules": [
+        "doclava"
+      ]
+    },
+    "external/jemalloc_new/Android.bp": {
+      "sha256": "b1f70175a051dd07aa62096afcd05c709ac5c29e3d335a91ba2f4937f2d42be9",
+      "modules": [
+        "libjemalloc5_je_prefixed"
+      ]
+    },
+    "frameworks/layoutlib/bridge/Android.bp": {
+      "sha256": "0e0bee86d0bab262fe76816464b55b827c91a7668721c29f3c0d76e0bd8f6a96",
+      "modules": [
+        "layoutlib"
+      ]
+    },
+    "external/tagsoup/Android.bp": {
+      "sha256": "a1e95f6c1518067a013dbdafc3043ccd8eea536a4b8b3c6095c7d313a4729d53",
+      "modules": [
+        "tagsoup"
+      ]
+    },
+    "frameworks/libs/systemui/iconloaderlib/Android.bp": {
+      "sha256": "f23bc2b0f05bb6c47ba7fa1db16760205679df2ce16f9cf8fe31b8c3f5cdb343",
+      "modules": [
+        "iconloader_base"
+      ]
+    },
+    "system/testing/gtest_extras/gtestifier/Android.bp": {
+      "sha256": "21b38d91f5220074d965a07b7fd3b01236d52b572f7eeb7b70f76410ea65d614",
+      "modules": [
+        "gtestifier",
+        "libgtestifier"
+      ]
+    },
+    "packages/apps/Launcher3/aconfig/Android.bp": {
+      "sha256": "e7957cd25698f57a8408bf607551cbbae528e0793817bc1327b1a1f8473fb8f6",
+      "modules": [
+        "com_android_launcher3_flags_lib"
+      ]
+    },
+    "external/lottie/Android.bp": {
+      "sha256": "b58f52da046755a5af919d6c577142799f8ff28d7c682c9591bdbf81c025f353",
+      "modules": [
+        "lottie"
+      ]
     }
   },
   "proven_transitive": [
@@ -1332,6 +1450,15 @@
     "external/dagger2",
     "external/google-java-format",
     "external/jakarta.inject",
-    "external/jspecify"
+    "external/jspecify",
+    "external/apache-commons-bcel",
+    "external/doclava",
+    "external/jemalloc_new",
+    "frameworks/layoutlib",
+    "external/tagsoup",
+    "frameworks/libs/systemui",
+    "system/testing/gtest_extras",
+    "packages/apps/Launcher3",
+    "external/lottie"
   ]
 }
