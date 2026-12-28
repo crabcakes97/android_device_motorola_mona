@@ -1270,6 +1270,20 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "93ef2ac7d7f961b2b26584e7ea132dc9a1dac575",
       "commit": "9a08d559988d01c83eae1d7f0ed8bf1a99c756a1"
+    },
+    "hardware/google/apf": {
+      "name": "platform/hardware/google/apf",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bb4825c9c4ccded6b0078fe00bb7e57cda7e4c7d",
+      "commit": "40d36d317d9367641e685e88e46343f25b192fc4"
+    },
+    "external/libpcap": {
+      "name": "platform/external/libpcap",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "35095846d8a2318df9c806535067cf11fb2d164c",
+      "commit": "2e9a50d7694425ead7595bf98d3a9c0ab790e4f9"
     }
   },
   "latest_three": [
@@ -2699,6 +2713,32 @@
       "modules": [
         "libbcinfo"
       ]
+    },
+    "hardware/google/apf/Android.bp": {
+      "sha256": "b7fa3e833c42db9a68880e84db3fc94246487ec07a68caa3524d9769ba0f4e86",
+      "modules": [
+        "libapf",
+        "libapfdisassembler",
+        "libapfbuf"
+      ]
+    },
+    "hardware/google/apf/next/Android.bp": {
+      "sha256": "12946c25bc65f3232fb8ba5343a1e8f1f7a11c41c61b39b9615ee448675fc8d2",
+      "modules": [
+        "libapf_next"
+      ]
+    },
+    "hardware/google/apf/v6/Android.bp": {
+      "sha256": "a74b96fcb254de780350b9b36051704745b65b3cafd4a095c20b6a5459c086ca",
+      "modules": [
+        "libapf_v6"
+      ]
+    },
+    "external/libpcap/Android.bp": {
+      "sha256": "cae372b3f5d1eda7d387e2129d5e2d12b469902657543c892f1e7ea20d97ea2b",
+      "modules": [
+        "libpcap"
+      ]
     }
   },
   "proven_transitive": [
@@ -2867,6 +2907,8 @@
     "external/oboe",
     "frameworks/wilhelm",
     "frameworks/rs",
-    "external/cblas"
+    "external/cblas",
+    "hardware/google/apf",
+    "external/libpcap"
   ]
 }
