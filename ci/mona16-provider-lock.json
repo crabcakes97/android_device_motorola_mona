@@ -374,6 +374,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "14f798e130b6f406a26dfe7641d12924c888d654",
       "commit": "ef7a1a29d4e3942861760eb58b989f069a0f3200"
+    },
+    "external/jackson-core": {
+      "name": "platform/external/jackson-core",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "29ae4cbc6bb2dc055dc7e7367a5b7f7a5ea96e29",
+      "commit": "a1462bea974256c3b2d4ae0c61d906592d21e7ef"
     }
   },
   "latest_three": [
@@ -857,6 +864,12 @@
       "modules": [
         "slf4j-api"
       ]
+    },
+    "external/jackson-core/Android.bp": {
+      "sha256": "c456c3ff3cc79f16e090ba331ca45ce7e51e9c64beef6c55970a20123ee555b7",
+      "modules": [
+        "jackson-core"
+      ]
     }
   },
   "proven_transitive": [
@@ -897,6 +910,7 @@
     "external/google-auth-library-java",
     "external/opencensus-java",
     "external/threetenbp",
-    "external/slf4j"
+    "external/slf4j",
+    "external/jackson-core"
   ]
 }
