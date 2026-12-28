@@ -52,6 +52,9 @@ TW_INCLUDE_FBE_METADATA_DECRYPT := true
 TW_THEME := portrait_hdpi
 TW_Y_OFFSET := 0
 TW_H_OFFSET := 0
+# Preserve the tested fullscreen and rounded-corner padding; move only the
+# status clock right of the central camera hole in the 1080px portrait theme.
+TW_CUSTOM_CLOCK_POS := 600
 TW_EXTRA_LANGUAGES := true
 TW_DEVICE_VERSION := mona-android16-test1
 TW_BRIGHTNESS_PATH := /sys/class/backlight/panel0-backlight/brightness
