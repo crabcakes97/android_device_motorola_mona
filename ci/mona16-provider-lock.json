@@ -1452,6 +1452,90 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "1c0bea30f0b52358cd4b8e2ed54b3ef5f960b44e",
       "commit": "0cbffc1bfc41e1e6d399a23d1ffe45875213b67f"
+    },
+    "external/exoplayer": {
+      "name": "platform/external/exoplayer",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "dc48cad5340ccc20790e6d2bf6a9004c54a4c259",
+      "commit": "562c956cd875e623d041e0819f39125f903722c5"
+    },
+    "external/mockftpserver": {
+      "name": "platform/external/mockftpserver",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e209c2a8d0fef820cf1caf9d9e20ab75d79e5dd9",
+      "commit": "59892565b6b7f8e60db9299b4bb7ace4a16dff7a"
+    },
+    "external/mockwebserver": {
+      "name": "platform/external/mockwebserver",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1689a424c1038909cb5e207efbac5304c1933b2a",
+      "commit": "a94bb9bc1f426fc1ae3e892ff08f0efeb763a809"
+    },
+    "external/nist-pkits": {
+      "name": "platform/external/nist-pkits",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d5b5cb60765efb57ab44d514d9a85e6a933599a8",
+      "commit": "ee62ccc6b7665d12a4328db024f449f7ca5320fb"
+    },
+    "external/javasqlite": {
+      "name": "platform/external/javasqlite",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "06c86f2d04dc8e60f8b8bb1dad74c9932af716c5",
+      "commit": "0bdef7b65a85435705cf37408cb3e438d2c2f64e"
+    },
+    "external/jsmn": {
+      "name": "platform/external/jsmn",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f49fd23520966f0d2aa5af24d655fee2cb528be1",
+      "commit": "75c0d7b4f48725ffa51f1f5ee7b1af0034e2f280"
+    },
+    "external/moshi": {
+      "name": "platform/external/moshi",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0a26dadddedf044bef3d089f3e350f63a4c7745b",
+      "commit": "57cf8f201e673c82d1640738c5928ed758a4ff75"
+    },
+    "packages/apps/Car/Notification": {
+      "name": "platform/packages/apps/Car/Notification",
+      "groups": "pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a71ab69f582eaa5be5dc8a0e68ebc374ec5271ac",
+      "commit": "b898ef2fdf52ec885d6e18a0e0b63b897a6d2f34"
+    },
+    "external/downloader": {
+      "name": "platform/external/downloader",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bbaa154a03b44c6e50fc5c2a6a13ee006a6ddf32",
+      "commit": "53a45f0c0d914c6a2d5c31fa077ef0e47b0aa9f9"
+    },
+    "packages/apps/Car/systemlibs": {
+      "name": "platform/packages/apps/Car/systemlibs",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "8145c74ef98ec7f98c79a10ed79fda39f3efdb90",
+      "commit": "7c5ab604646f1bd085ca5b7f086c125057231038"
+    },
+    "kernel/prebuilts/6.6/arm64": {
+      "name": "kernel/prebuilts/6.6/arm64",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "953e4bbc712c167b4d7e49eea0c8c166c90f7223",
+      "commit": "810308806a7a4677f8e4a0d37daa707a0832bbea"
+    },
+    "kernel/prebuilts/6.6/x86_64": {
+      "name": "kernel/prebuilts/6.6/x86-64",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f2d9ffc5d1ca294e4a2950602e151fe48033bbc5",
+      "commit": "88d6379eab0da6425d570d22531c210e40f5abd6"
     }
   },
   "latest_three": [
@@ -3084,6 +3168,94 @@
         "microdroid_gki_kernel_prebuilts-android16-6.12-x86_64",
         "microdroid_gki_modules-android16-6.12-x86_64"
       ]
+    },
+    "external/exoplayer/Android.bp": {
+      "sha256": "aaa8a08ac053b44a77b575a80600a9b9682443156b932547c8716af3c0ad67b8",
+      "modules": [
+        "exoplayer-media_apex",
+        "exoplayer-annotation_stubs"
+      ]
+    },
+    "external/mockftpserver/Android.bp": {
+      "sha256": "fd78d8e5e373e4dca8b93d1190aa26aaf37b3dd1c8c7c03f391ed0768b669f93",
+      "modules": [
+        "mockftpserver"
+      ]
+    },
+    "external/mockwebserver/Android.bp": {
+      "sha256": "4c445d586dd113cb3426ee2d5ba5ebc2c53e14a4b948a7936d7abbfc44e708fd",
+      "modules": [
+        "mockwebserver"
+      ]
+    },
+    "external/nist-pkits/Android.bp": {
+      "sha256": "fda52e19d6777fa60e4112477837302d4c9efdba88c2e50cdd9bc13ae78f1dda",
+      "modules": [
+        "nist-pkix-tests"
+      ]
+    },
+    "external/javasqlite/Android.bp": {
+      "sha256": "be950d37715bd63e9b798344bf9396c64cfbbf5f35c120a86b7e1f25b9dadcb3",
+      "modules": [
+        "sqlite-jdbc",
+        "libsqlite_jni"
+      ]
+    },
+    "external/slf4j/Android.bp": {
+      "sha256": "0aaecf7c9fdcf0132866b293e68c08abc5f9f3669f3fdd4633ac7813eeeb8d02",
+      "modules": [
+        "slf4j-jdk14"
+      ]
+    },
+    "external/jsmn/Android.bp": {
+      "sha256": "de5d7b1cb3bafacd2c4d8bd4761bd8f444a60243cb0f9ba47d98cf79bf026f18",
+      "modules": [
+        "libjsmn"
+      ]
+    },
+    "external/moshi/Android.bp": {
+      "sha256": "b08f19db679cdd19e16409a9a877fea46405880da95ea9d9047bac435794ea6b",
+      "modules": [
+        "moshi"
+      ]
+    },
+    "packages/apps/Car/Notification/Android.bp": {
+      "sha256": "aa71696a0dac11ec2c3926264a58a486f6cdbeaf18a8c669841768952e05dd08",
+      "modules": [
+        "CarNotificationLib",
+        "CarNotification-res",
+        "CarNotificationLibForUnitTesting",
+        "CarNotification",
+        "CarNotificationForRoboTesting"
+      ]
+    },
+    "external/downloader/src/main/Android.bp": {
+      "sha256": "4f09c799fa2918d3bb0bed042a04fcdc39827ca85a180350e896a924e13de8ba",
+      "modules": [
+        "android_downloader_lib"
+      ]
+    },
+    "packages/apps/Car/systemlibs/car-assist-client-lib/Android.bp": {
+      "sha256": "56ebbad6d3ac511bd71bb9c3065591e94df2e420217d5f4fc1074e8e49a626dc",
+      "modules": [
+        "car-assist-client-lib"
+      ]
+    },
+    "kernel/prebuilts/6.6/arm64/Android.bp": {
+      "sha256": "e39a8f3665445edd07d031a4c35c82c3fdffc47238e183688e07bb09ea4e1cee",
+      "modules": [
+        "microdroid_gki_kernel_modules-android15-6.6-arm64",
+        "microdroid_gki_kernel_prebuilts-android15-6.6-arm64",
+        "microdroid_gki_modules-android15-6.6-arm64"
+      ]
+    },
+    "kernel/prebuilts/6.6/x86_64/Android.bp": {
+      "sha256": "f8da48548401481a52d6ae30cc6a2eb9011baeb1ded6c11a0153d9b6ee35c5a2",
+      "modules": [
+        "microdroid_gki_kernel_modules-android15-6.6-x86_64",
+        "microdroid_gki_kernel_prebuilts-android15-6.6-x86_64",
+        "microdroid_gki_modules-android15-6.6-x86_64"
+      ]
     }
   },
   "proven_transitive": [
@@ -3278,6 +3450,18 @@
     "trusty/host/common",
     "external/mpdecimal",
     "kernel/prebuilts/6.12/arm64",
-    "kernel/prebuilts/6.12/x86_64"
+    "kernel/prebuilts/6.12/x86_64",
+    "external/exoplayer",
+    "external/mockftpserver",
+    "external/mockwebserver",
+    "external/nist-pkits",
+    "external/javasqlite",
+    "external/jsmn",
+    "external/moshi",
+    "packages/apps/Car/Notification",
+    "external/downloader",
+    "packages/apps/Car/systemlibs",
+    "kernel/prebuilts/6.6/arm64",
+    "kernel/prebuilts/6.6/x86_64"
   ]
 }
