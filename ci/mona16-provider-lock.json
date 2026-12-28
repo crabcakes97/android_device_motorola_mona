@@ -1025,6 +1025,90 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "0a198f5a87d70ecb8ba1d712d4954944f17ca4fe",
       "commit": "0abfc7ad91e9914459b11e65a572de9f8a546365"
+    },
+    "tools/security": {
+      "name": "platform/tools/security",
+      "groups": "pdk,tools",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0d2b5737cf0c51fa15ea82c37bf1e2c1f9ff54ab",
+      "commit": "8d8a8332751c3b20a87f38dd7cb4039eeea489b5"
+    },
+    "tools/trebuchet": {
+      "name": "platform/tools/trebuchet",
+      "groups": "tools,cts,pdk,pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "da786bd7ea58a4df92bbc482df0a700fd1bb483a",
+      "commit": "ce9f55a2ba161e0363727fe85178c67c4b5341ca"
+    },
+    "external/deqp": {
+      "name": "platform/external/deqp",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "7f8f565eff603586746630b4c387ca1baf1b3e13",
+      "commit": "230a1897a8c33452735a02a17c63f3c9c6bcb2b1"
+    },
+    "external/caliper": {
+      "name": "platform/external/caliper",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c99dc7694143e8aea9ada7cdbaf1ebdb7fd737bd",
+      "commit": "dab7f1ed7741aaa71102341533da32d312563359"
+    },
+    "external/ms-tpm-20-ref": {
+      "name": "platform/external/ms-tpm-20-ref",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "1d4160da33d5d585604ea8b9b8515dc86cd94dc6",
+      "commit": "7a19ad6cd0477327033d71f0f462c06378ea97d5"
+    },
+    "external/tpm2-tss": {
+      "name": "platform/external/tpm2-tss",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "cc8ab11465cf85e35a2e06adaec7c33fdeb5dec3",
+      "commit": "d103f8adf3139e74046206c9c54029877f72603f"
+    },
+    "external/deqp-deps/SPIRV-Tools": {
+      "name": "platform/external/deqp-deps/SPIRV-Tools",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "86efadd7e357f39a07a6971933dd5921be4ce95a",
+      "commit": "7935793a768d7f6c6b0671cc61fda3286841da0e"
+    },
+    "external/deqp-deps/amber": {
+      "name": "platform/external/deqp-deps/amber",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "affd2c3d8e2a62af17b3e3243ce59531572ac50f",
+      "commit": "166c03c471039f3efc935a68d89b52521870ffd9"
+    },
+    "external/deqp-deps/glslang": {
+      "name": "platform/external/deqp-deps/glslang",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c073f1c449f7896aa0aceeb4a8f55057bb9145cc",
+      "commit": "0733c837682fd25e3363b598947126ff1838908c"
+    },
+    "external/deqp-deps/SPIRV-Headers": {
+      "name": "platform/external/deqp-deps/SPIRV-Headers",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bb605ef47aec45ff6f98a7715acbb79204d144b7",
+      "commit": "aa7b8a45763915dc5ad8f9537232e84e3796a33a"
+    },
+    "external/s2-geometry-library-java": {
+      "name": "platform/external/s2-geometry-library-java",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f4a043687814560306d5b8f3a9a5b9d72223248c",
+      "commit": "221a93fa99a93436336816289d06bc487e3ee294"
+    },
+    "external/xmp_toolkit": {
+      "name": "platform/external/xmp_toolkit",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "f40294e3e61460c71bb47b9bab29da962d37697f",
+      "commit": "4581aa1b0230c0aa1683e2564afc4687f3a22b48"
     }
   },
   "latest_three": [
@@ -2154,6 +2238,81 @@
       "modules": [
         "PlatformProperties"
       ]
+    },
+    "tools/security/remote_provisioning/hwtrust/Android.bp": {
+      "sha256": "f4cfc683077d6f1bd6df5c32b402b78caf32f593d69dbc7f1cd4652de997182e",
+      "modules": [
+        "hwtrust"
+      ]
+    },
+    "tools/trebuchet/Android.bp": {
+      "sha256": "6d53b3c0ab73010f6b49b3cb794fe18f2e93011922ce1e6e7e6637ecf33fd022",
+      "modules": [
+        "trebuchet-core"
+      ]
+    },
+    "external/deqp/android/cts/runner/tests/Android.bp": {
+      "sha256": "53e34061eaf71d2da1d036c16646a4327015a7c583f4df3d6397afb7e73a568c",
+      "modules": [
+        "CtsDeqpRunnerTests"
+      ]
+    },
+    "external/caliper/Android.bp": {
+      "sha256": "3840744aea249f527f097ed1b795cb7ed07b92e907719548de722d617d1e9db2",
+      "modules": [
+        "caliper-prebuilts"
+      ]
+    },
+    "external/ms-tpm-20-ref/Android.bp": {
+      "sha256": "c0d04fe704e94b01773d4edf5453651b54137fc1cb2dc53508793c1657737218",
+      "modules": [
+        "ms-tpm-20-ref-lib"
+      ]
+    },
+    "external/tpm2-tss/Android.bp": {
+      "sha256": "7f718f6a05bfc5f606cffef7e52230e2997ce1512e9bf010ff0429ea79db22ca",
+      "modules": [
+        "tpm2-tss2-esys",
+        "tpm2-tss2-mu",
+        "tpm2-tss2-rc",
+        "tpm2-tss2-tcti"
+      ]
+    },
+    "external/deqp-deps/SPIRV-Tools/Android.bp": {
+      "sha256": "96d2aa5b3fa4d972f89523ba3588b07782d2c22338b28a5d8a2714d4cbf9e594",
+      "modules": [
+        "deqp_spirv-tools"
+      ]
+    },
+    "external/deqp-deps/amber/Android.bp": {
+      "sha256": "5481fc9068794994db28a51d3e80368641e82df2b50ca9693031d28f525f4eab",
+      "modules": [
+        "deqp_amber"
+      ]
+    },
+    "external/deqp-deps/glslang/Android.bp": {
+      "sha256": "d6a279a4f3cafe2d9b415334290896585fb0d69cad3895e419d56cab75659e04",
+      "modules": [
+        "deqp_glslang_glslang"
+      ]
+    },
+    "external/deqp-deps/SPIRV-Headers/Android.bp": {
+      "sha256": "0fa6b9ebeed222d0fb4f290848a89d220e8ae7eca1776ad40b2613959c1fe70b",
+      "modules": [
+        "deqp_spirv_headers_unified1_spirv.core.grammar.json"
+      ]
+    },
+    "external/s2-geometry-library-java/Android.bp": {
+      "sha256": "57bbd5a68efd11049f9e531a8209f974af7dc3a764d39b5c90f741cfb5498081",
+      "modules": [
+        "s2-geometry-library-java"
+      ]
+    },
+    "external/xmp_toolkit/XMPCore/Android.bp": {
+      "sha256": "4f533b76aaa35fe8fc1ad7919f5c4b550d0da838d89bd8016f099e61be5b507d",
+      "modules": [
+        "xmp_toolkit"
+      ]
     }
   },
   "proven_transitive": [
@@ -2287,6 +2446,18 @@
     "external/jline",
     "external/easymock",
     "external/cn-cbor",
-    "system/libsysprop"
+    "system/libsysprop",
+    "tools/security",
+    "tools/trebuchet",
+    "external/deqp",
+    "external/caliper",
+    "external/ms-tpm-20-ref",
+    "external/tpm2-tss",
+    "external/deqp-deps/SPIRV-Tools",
+    "external/deqp-deps/amber",
+    "external/deqp-deps/glslang",
+    "external/deqp-deps/SPIRV-Headers",
+    "external/s2-geometry-library-java",
+    "external/xmp_toolkit"
   ]
 }
