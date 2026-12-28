@@ -381,6 +381,41 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "29ae4cbc6bb2dc055dc7e7367a5b7f7a5ea96e29",
       "commit": "a1462bea974256c3b2d4ae0c61d906592d21e7ef"
+    },
+    "prebuilts/r8": {
+      "name": "platform/prebuilts/r8",
+      "groups": "pdk,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "46b3c3058bc6d7e513ff8fa5611ec02d5a1c4010",
+      "commit": "318c3c8b381636efd5d7b00d085b07eeb5515949"
+    },
+    "external/google-smali": {
+      "name": "platform/external/google-smali",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "c7b4d337d96171c0de05355429d923f89f5103f2",
+      "commit": "112192259df4c8cfe9491affe3728f98024a630c"
+    },
+    "external/okio": {
+      "name": "platform/external/okio",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "909f84965151620c05f5674889070573cd836226",
+      "commit": "bef9e8ef12ad63247afe846957492f4ddb0f2b42"
+    },
+    "prebuilts/module_sdk/art": {
+      "name": "platform/prebuilts/module_sdk/art",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0cc62c2d99ac325b6b954e959507c285e8bf04ad",
+      "commit": "d3ea1fa46c01e68e387ec1f8264892aceeaf4607"
+    },
+    "external/antlr": {
+      "name": "platform/external/antlr",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "29e7c0535d51cd1cb4abb44ac8ff1cf9f03775f0",
+      "commit": "16467b971bd3e2009fad32dd79016f2c7e421deb"
     }
   },
   "latest_three": [
@@ -870,6 +905,82 @@
       "modules": [
         "jackson-core"
       ]
+    },
+    "prebuilts/r8/Android.bp": {
+      "sha256": "7230844db582ba7995659b84fd5f0862f3a8ec2bb8c583891a81f1f98e472c4b",
+      "modules": [
+        "d8",
+        "r8lib",
+        "r8lib-prebuilt"
+      ]
+    },
+    "prebuilts/r8/tests/Android.bp": {
+      "sha256": "0370fa82cd818db1279601f1a3c1974784a1971dfaba52e151256648577f2c60",
+      "modules": [
+        "r8retrace-run-retrace"
+      ]
+    },
+    "external/google-smali/Android.bp": {
+      "sha256": "5d8eb24c1f24dec6c94bd415269b20f429bfd618d7b991741e98fcff9e032731",
+      "modules": [
+        "android-smali_version_defaults"
+      ]
+    },
+    "external/google-smali/smali/Android.bp": {
+      "sha256": "d669485b10f06fd352d719c25e1e23fda8288de6f6ae272a78029cc1d24bbeb5",
+      "modules": [
+        "android-smali"
+      ]
+    },
+    "external/google-smali/util/Android.bp": {
+      "sha256": "45494786d008341d086a4ebdf4dc078f7fecf1ac2f0d82d4a55eba5fbf9cf3e4",
+      "modules": [
+        "android-smali-util"
+      ]
+    },
+    "external/google-smali/dexlib2/Android.bp": {
+      "sha256": "6fe64fa0b6b1d0c06f494f0640c05c6aa859552da93bc03e17d68ff403ab3faf",
+      "modules": [
+        "smali-dexlib2"
+      ]
+    },
+    "external/google-smali/baksmali/Android.bp": {
+      "sha256": "12c9111da03ca87f8b77230c61b61bdc500803d33ce03cf0661fdc13d62ca7ca",
+      "modules": [
+        "smali-baksmali"
+      ]
+    },
+    "external/okio/Android.bp": {
+      "sha256": "db58ef8703e74e2247bd8adee3d57164bbe5e51e2aa77bd1945b26a02ee4cee0",
+      "modules": [
+        "okio-lib"
+      ]
+    },
+    "prebuilts/module_sdk/art/current/sdk/Android.bp": {
+      "sha256": "5c0c630a7e0bf549229efa0881df86d17cea1e7f03e120396e22fc58c15cfea8",
+      "modules": [
+        "core-lambda-stubs",
+        "core-lambda-stubs-for-system-modules",
+        "art-module-sdk.contributions"
+      ]
+    },
+    "prebuilts/module_sdk/art/current/host-exports/Android.bp": {
+      "sha256": "6c306c167cb5d86a83624f46c45b6a8cfb97826a6d52d67197c59c249ac90874",
+      "modules": [
+        "art-module-host-exports.contributions"
+      ]
+    },
+    "prebuilts/module_sdk/art/current/test-exports/Android.bp": {
+      "sha256": "a16c6c1be7d300dd94d7c5eb99baa7e65bcc93a18ff17fa46f5521d4fd8c3c65",
+      "modules": [
+        "art-module-test-exports.contributions"
+      ]
+    },
+    "external/antlr/Android.bp": {
+      "sha256": "8c3b515a730092a92036c6c0cd59858d0f225570b662d132d6ee18a2fa3fd1ea",
+      "modules": [
+        "antlr-runtime"
+      ]
     }
   },
   "proven_transitive": [
@@ -911,6 +1022,11 @@
     "external/opencensus-java",
     "external/threetenbp",
     "external/slf4j",
-    "external/jackson-core"
+    "external/jackson-core",
+    "prebuilts/r8",
+    "external/google-smali",
+    "external/okio",
+    "prebuilts/module_sdk/art",
+    "external/antlr"
   ]
 }
