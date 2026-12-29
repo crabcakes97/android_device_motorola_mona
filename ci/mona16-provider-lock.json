@@ -1410,6 +1410,34 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "b9480dfb8ed2af337c11b971420433d68220b20c",
       "commit": "992f12a51fe30792084b3b1923d8565217e15aa6"
+    },
+    "external/nist-sip": {
+      "name": "platform/external/nist-sip",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "33cc986f0f271612c9d017e8a64aea414d56a535",
+      "commit": "1db572a42315b95f37311478b7701b607fd9810a"
+    },
+    "external/nanohttpd": {
+      "name": "platform/external/nanohttpd",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "71dd980c12ad92b7ae57d636ba19dbf11baaa810",
+      "commit": "4711b67f075d8ed195ca46785b125dbea03982c3"
+    },
+    "external/setupcompat": {
+      "name": "platform/external/setupcompat",
+      "groups": "pdk,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "bb0ea518bbd82c49a054d19ceb4b09de044168f5",
+      "commit": "5e79860031bf30df936ebc08db2996874eb0ff9e"
+    },
+    "frameworks/libs/service_entitlement": {
+      "name": "platform/frameworks/libs/service_entitlement",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "120c01b5f2063b57a7fd8b9c760883a293a298a8",
+      "commit": "9bdaed61465be24bccdc928bc4d042c8b512fb1d"
     }
   },
   "latest_three": [
@@ -3037,6 +3065,41 @@
       "modules": [
         "libhwcryptohal_common"
       ]
+    },
+    "external/nist-sip/Android.bp": {
+      "sha256": "9d791f89315d9c48a0f60783d46d5b9ea2ca7d0ac0faaf62569aaf46b67df07e",
+      "modules": [
+        "nist-sip"
+      ]
+    },
+    "external/nanohttpd/Android.bp": {
+      "sha256": "86c6a378dad93ff660a5859c99c435790df118729e2c00e80b0ffab88c28b6b4",
+      "modules": [
+        "libnanohttpd"
+      ]
+    },
+    "external/setupcompat/Android.bp": {
+      "sha256": "c7b84c44d28e735e4fb898601f259c67dcfd1ec254093b7a3dac44700182f044",
+      "modules": [
+        "setupcompat"
+      ]
+    },
+    "frameworks/libs/service_entitlement/Android.bp": {
+      "sha256": "4f3c907bd8d0878f37519a3ece7f85e5a85001dbe8c75687c6ab69f7e87994a1",
+      "modules": [
+        "service-entitlement",
+        "service-entitlement-api",
+        "service-entitlement-data",
+        "service-entitlement-impl",
+        "service-entitlement-defaults"
+      ]
+    },
+    "frameworks/libs/service_entitlement/tests/Android.bp": {
+      "sha256": "a1b6132ee79525176c8155885011a0ff2888ef62e5416e7fad6044c3f856fdce",
+      "modules": [
+        "service-entitlement-testing-utils",
+        "service-entitlement-tests"
+      ]
     }
   },
   "proven_transitive": [
@@ -3225,6 +3288,10 @@
     "external/cbor-java",
     "frameworks/opt/vcard",
     "hardware/ril",
-    "trusty/user/app/sample"
+    "trusty/user/app/sample",
+    "external/nist-sip",
+    "external/nanohttpd",
+    "external/setupcompat",
+    "frameworks/libs/service_entitlement"
   ]
 }
