@@ -1487,6 +1487,34 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "5bc18f12ef89525daeaa34025767a5f21056e26e",
       "commit": "07da2d12899c8a083060b9bdd77473fa93564567"
+    },
+    "packages/modules/GeoTZ": {
+      "name": "platform/packages/modules/GeoTZ",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "fd8876a0b20884d4b5a39d85ffcff01eaee62fd9",
+      "commit": "15cb260974f84795cf6f415296d79cc26e97f010"
+    },
+    "external/geojson-jackson": {
+      "name": "platform/external/geojson-jackson",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4d9c06c84931274eab710cb5d830926d95db00d4",
+      "commit": "8a46ab3fb500c34471b26fd77c85b0fff3c9a752"
+    },
+    "external/jackson-annotations": {
+      "name": "platform/external/jackson-annotations",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "620c095877a26fa6bbc37f91ef962a006e308a49",
+      "commit": "0f61d1a12af53066055fcde3f094dd385041481e"
+    },
+    "external/jackson-databind": {
+      "name": "platform/external/jackson-databind",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "cf7afc6ee3e6b831301c6b480f1c9e016215d5ff",
+      "commit": "94510fd06c9dc10c1deb211d30b1cb153a764fb7"
     }
   },
   "latest_three": [
@@ -3219,6 +3247,39 @@
       "modules": [
         "setupdesign-lottie-loading-layout"
       ]
+    },
+    "packages/modules/GeoTZ/s2storage/Android.bp": {
+      "sha256": "60cecaed219c2f97124e5a7d05ef30d78d885973e1b880c947ff469b665ceace",
+      "modules": [
+        "s2storage_ro",
+        "s2storage_rw",
+        "s2storage_testing"
+      ]
+    },
+    "packages/modules/GeoTZ/data_pipeline/Android.bp": {
+      "sha256": "ec29397c7c4e6f7dca0b0e41d31c9449416cb46d4693509e4dcf6b789aa109b0",
+      "modules": [
+        "geotz_data_pipeline",
+        "geotz_geojson"
+      ]
+    },
+    "external/geojson-jackson/Android.bp": {
+      "sha256": "548da8e560ec4cf0191af1f3250b04f77c1dfecf7882ce1bcb0032f7af2e5dae",
+      "modules": [
+        "geojson-jackson"
+      ]
+    },
+    "external/jackson-annotations/Android.bp": {
+      "sha256": "0fbeecd33e6e8f796efc2488c07afc9fb07e630ad458a278aac99c5de6faf829",
+      "modules": [
+        "jackson-annotations"
+      ]
+    },
+    "external/jackson-databind/Android.bp": {
+      "sha256": "7b8e901cd0f69bf2b0d1d68116176ac284f09f9262cf8704d87068388bdbbe9c",
+      "modules": [
+        "jackson-databind"
+      ]
     }
   },
   "proven_transitive": [
@@ -3418,6 +3479,10 @@
     "packages/apps/Settings",
     "external/jsoup",
     "packages/apps/PhoneCommon",
-    "external/setupdesign"
+    "external/setupdesign",
+    "packages/modules/GeoTZ",
+    "external/geojson-jackson",
+    "external/jackson-annotations",
+    "external/jackson-databind"
   ]
 }
