@@ -1599,6 +1599,48 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "f2c1d04f5f65366465ce7a3810fea87880deb500",
       "commit": "781a9de78af68f825dc0031457c5fc12ff58cf39"
+    },
+    "packages/apps/TvSettings": {
+      "name": "platform/packages/apps/TvSettings",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "3f6ac880a2b72fbfcf835bdc4887581b69c3964e",
+      "commit": "139dd3c1a8f626a57271baf4926180f8d1f3bade"
+    },
+    "packages/apps/Car/Settings": {
+      "name": "platform/packages/apps/Car/Settings",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "4f3f7d6359a952bb26e56a123338a451bea554b7",
+      "commit": "64634c7bfc79be369f0cd251d6c61df995cdf8b1"
+    },
+    "external/glide": {
+      "name": "platform/external/glide",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "2ef9c489be3653c0a996f9a3064a134badbca3ea",
+      "commit": "2078ac4e2023465dd8f4473554ec65583b9267a6"
+    },
+    "test/mlts/benchmark": {
+      "name": "platform/test/mlts/benchmark",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a5280d8686d4ff1f4efa1e584da7508ef57ecfea",
+      "commit": "4617f7e28793f979153f3b088a79ba796e0268b3"
+    },
+    "test/mlts/models": {
+      "name": "platform/test/mlts/models",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d43541fff80db7d4183600a11a3de65b25dc67cc",
+      "commit": "cbb1ae5cfde49ed06ccf4afaa2fae1054364d4f3"
+    },
+    "external/volley": {
+      "name": "platform/external/volley",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "e8cfe353d3b30212f500dc3bb92cb62048655736",
+      "commit": "c34e6c11e6d8f47807f31fe1dbb655ab5ab4534b"
     }
   },
   "latest_three": [
@@ -3458,6 +3500,59 @@
         "TraceurCommon",
         "Traceur-res"
       ]
+    },
+    "packages/apps/TvSettings/SettingsAPI/Android.bp": {
+      "sha256": "f29e7d2acca2c15c690ef3b7ada125ff7e9142e60edd3424a44d18dec4314d80",
+      "modules": [
+        "TvSettingsAPI"
+      ]
+    },
+    "packages/apps/TvSettings/TwoPanelSettingsLib/Android.bp": {
+      "sha256": "36705653eb94de87fea9693187003a5e232fa45961fe4c9f35e6cfbbde9ff670",
+      "modules": [
+        "TvSliceLib",
+        "TwoPanelSettingsLib"
+      ]
+    },
+    "packages/apps/Car/Settings/aconfig/Android.bp": {
+      "sha256": "9c656832b5b558fa6bfe1f3c2977d574c3dc5add06f4852646b94e80322b774b",
+      "modules": [
+        "com_android_car_settings_flags_lib",
+        "com_android_car_settings_flags"
+      ]
+    },
+    "external/glide/Android.bp": {
+      "sha256": "1ffa6a4bf5e1900bb7d138781e174adc28bdd8ac24e720c0c1fe4845f9457075",
+      "modules": [
+        "glide"
+      ]
+    },
+    "test/mlts/benchmark/Android.bp": {
+      "sha256": "3921eeb4f70a27b4313f3f9ecf814ed05279fba17f871543a4dca5bfb3c3baa4",
+      "modules": [
+        "NeuralNetworksApiBenchmark_Lib"
+      ]
+    },
+    "test/mlts/benchmark/jni/Android.bp": {
+      "sha256": "e87c7bf3cc5b0c2783d78a8b19ee520fb7f8158f0b56e60bb4d7d224c64d1259",
+      "modules": [
+        "libnnbenchmark_jni",
+        "libsupport_library_jni",
+        "libnnbenchmark_jni_static",
+        "librandom_graph_test_jni"
+      ]
+    },
+    "test/mlts/models/Android.bp": {
+      "sha256": "e0542875b3211d6695e7ecfc91cf49bbe3fa1bcd45bd8191cec23bd2a82dfd5b",
+      "modules": [
+        "test_mlts_models_assets"
+      ]
+    },
+    "external/volley/Android.bp": {
+      "sha256": "9f4fcd382955d42076b923c0e6ce185c749854fc45b629371a7a5a1097ffc2e6",
+      "modules": [
+        "volley"
+      ]
     }
   },
   "proven_transitive": [
@@ -3673,6 +3768,12 @@
     "packages/apps/ManagedProvisioning",
     "prebuilts/maven_repo/bumptech",
     "packages/providers/ContactsProvider",
-    "packages/apps/Traceur"
+    "packages/apps/Traceur",
+    "packages/apps/TvSettings",
+    "packages/apps/Car/Settings",
+    "external/glide",
+    "test/mlts/benchmark",
+    "test/mlts/models",
+    "external/volley"
   ]
 }
