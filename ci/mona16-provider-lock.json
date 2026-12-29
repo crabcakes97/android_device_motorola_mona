@@ -1641,6 +1641,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "e8cfe353d3b30212f500dc3bb92cb62048655736",
       "commit": "c34e6c11e6d8f47807f31fe1dbb655ab5ab4534b"
+    },
+    "external/wycheproof": {
+      "name": "platform/external/wycheproof",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "303883a68de923368efc14243dea9f94f7ad2cae",
+      "commit": "bf75d8ae31587a5c81fe70533ea831728b3fdf0e"
     }
   },
   "latest_three": [
@@ -3553,6 +3560,13 @@
       "modules": [
         "volley"
       ]
+    },
+    "external/wycheproof/Android.bp": {
+      "sha256": "545de3d93d118198f6564709674293775c30fe72ce7ba0e06f92c8a1c98c23c3",
+      "modules": [
+        "wycheproof",
+        "wycheproof-keystore"
+      ]
     }
   },
   "proven_transitive": [
@@ -3774,6 +3788,7 @@
     "external/glide",
     "test/mlts/benchmark",
     "test/mlts/models",
-    "external/volley"
+    "external/volley",
+    "external/wycheproof"
   ]
 }
