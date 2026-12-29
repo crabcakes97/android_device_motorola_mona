@@ -1403,6 +1403,13 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "2ae80d88e4f26a9882fde85f7a4fc3ea6cb496e8",
       "commit": "6bd627062458024e2cd1c13cf3d0b6c71cdfa495"
+    },
+    "trusty/user/app/sample": {
+      "name": "trusty/app/sample",
+      "groups": "trusty,pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b9480dfb8ed2af337c11b971420433d68220b20c",
+      "commit": "992f12a51fe30792084b3b1923d8565217e15aa6"
     }
   },
   "latest_three": [
@@ -3018,6 +3025,18 @@
       "modules": [
         "libreference-ril"
       ]
+    },
+    "trusty/user/app/sample/Android.bp": {
+      "sha256": "1e656c8f2699bcfff07ad506c9e4817607d30d4a8f856cc15e084a1fc9390a56",
+      "modules": [
+        "trusty_dirgroup_trusty_user_app_sample"
+      ]
+    },
+    "trusty/user/app/sample/hwcryptohal/common/Android.bp": {
+      "sha256": "43997d33de938d82a6ecd403adc57dc91468f6558b186425f2f0f0be0488b998",
+      "modules": [
+        "libhwcryptohal_common"
+      ]
     }
   },
   "proven_transitive": [
@@ -3205,6 +3224,7 @@
     "trusty/user/base",
     "external/cbor-java",
     "frameworks/opt/vcard",
-    "hardware/ril"
+    "hardware/ril",
+    "trusty/user/app/sample"
   ]
 }
