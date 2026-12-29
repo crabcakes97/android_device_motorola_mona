@@ -1515,6 +1515,76 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "cf7afc6ee3e6b831301c6b480f1c9e016215d5ff",
       "commit": "94510fd06c9dc10c1deb211d30b1cb153a764fb7"
+    },
+    "external/ksoap2": {
+      "name": "platform/external/ksoap2",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "67233c1cbf3e9f342e899bc72b3cbb894d4b300a",
+      "commit": "405109123a9513ed7ec91529d62f4f2e040c01ee"
+    },
+    "external/zxing": {
+      "name": "platform/external/zxing",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "53c200af27f99c3f5895a801ce7c2c7ff5292664",
+      "commit": "32fbdf1955cc1fad33e6a791284d316dc3834d1b"
+    },
+    "packages/apps/Car/SystemUI": {
+      "name": "platform/packages/apps/Car/SystemUI",
+      "groups": "pdk-fs,pdk-cw-tvc",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5c5c439aab1b5d7127689ddecea7303d4831cacd",
+      "commit": "91b4d23b06eacfe7bece26131b99d84544f03c58"
+    },
+    "packages/apps/Car/Launcher": {
+      "name": "platform/packages/apps/Car/Launcher",
+      "groups": "pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "d0150a03c7c2cd6da7e4387dce0dfc7ae32afff3",
+      "commit": "8900bb2713174e8726a309139b29d700dfa4c393"
+    },
+    "frameworks/ex": {
+      "name": "platform/frameworks/ex",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "42ee11aa81a3341c33114f5828a6746bf4de3df6",
+      "commit": "06933c05c643430497ea48c713db04c0feb70d2e"
+    },
+    "frameworks/opt/setupwizard": {
+      "name": "platform/frameworks/opt/setupwizard",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a7a903acfc1eeb29c4480d7dff04a3dc9ce9a639",
+      "commit": "8346eb25a87c195812e9255757ae8d3b47173da9"
+    },
+    "frameworks/opt/car/setupwizard": {
+      "name": "platform/frameworks/opt/car/setupwizard",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "fee562fa599c45436b1732d042138b6fe38dd510",
+      "commit": "88633872840ea628864842da3818db7588f8ec66"
+    },
+    "external/subsampling-scale-image-view": {
+      "name": "platform/external/subsampling-scale-image-view",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0d6e31dcacd7c5c4773f5330e8682c90bfe83312",
+      "commit": "7c166c441cfc7d2de61396e7ebc0e574c5c6c585"
+    },
+    "packages/apps/ManagedProvisioning": {
+      "name": "platform/packages/apps/ManagedProvisioning",
+      "groups": "pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "0e52fa0a662bf428b02793a78ef86eb41378433b",
+      "commit": "29f3b0730fa0f439e1bd853cc77b7b6c476e8ff0"
+    },
+    "prebuilts/maven_repo/bumptech": {
+      "name": "platform/prebuilts/maven_repo/bumptech",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "b5630e078065930fb4de8f1f06a022e07a4798a4",
+      "commit": "5fa5ea996556070a62957f197876d124f3a1e1b7"
     }
   },
   "latest_three": [
@@ -3280,6 +3350,87 @@
       "modules": [
         "jackson-databind"
       ]
+    },
+    "external/ksoap2/Android.bp": {
+      "sha256": "208708fcfe92f90c42117cb958e6196a0c47b0988322e3991fa8ff2a5da5da10",
+      "modules": [
+        "ksoap2"
+      ]
+    },
+    "external/zxing/Android.bp": {
+      "sha256": "85c8325a465d99819dbed92e39222179de6a177972f191f2feb95c7ff1af3ac7",
+      "modules": [
+        "zxing-core"
+      ]
+    },
+    "packages/apps/Car/SystemUI/Android.bp": {
+      "sha256": "b5d8d18962aab5d1a19eeb92d4b71eb401e10100225a391f1a8678d3d185b641",
+      "modules": [
+        "CarSystemUI-core",
+        "CarSystemUI-tests"
+      ]
+    },
+    "packages/apps/Car/Launcher/app/Android.bp": {
+      "sha256": "84c8854937ff1faa805561e2aee78dc52426eebf65c1ee813a15649c36f91b45",
+      "modules": [
+        "CarLauncher-core"
+      ]
+    },
+    "frameworks/ex/common/Android.bp": {
+      "sha256": "b541bcb5355f3a84513c19acdbd82588fffbcffce00d680117610c61cc3c3e83",
+      "modules": [
+        "android-common"
+      ]
+    },
+    "frameworks/ex/camera2/public/Android.bp": {
+      "sha256": "d0eefde16a11f4af9c815c9081f2395750560dff040849ef949b09e1616af3e1",
+      "modules": [
+        "android-ex-camera2"
+      ]
+    },
+    "frameworks/ex/camera2/extensions/stub/Android.bp": {
+      "sha256": "70fe6af26440c4d98b9696bfd2666bde40ab482225af7b3a1b9ddab3cd3b52fd",
+      "modules": [
+        "androidx.camera.extensions.stub"
+      ]
+    },
+    "frameworks/opt/setupwizard/library/Android.bp": {
+      "sha256": "dbb4a674d32030129f347a9e008a5c2200c39be4aecfba1eaa17e3fa1990cd24",
+      "modules": [
+        "setup-wizard-lib"
+      ]
+    },
+    "frameworks/opt/car/setupwizard/library/main/Android.bp": {
+      "sha256": "447e919b351640a7477ef8f5ab5eaa2b56f417aaec7c3f192995b256d0e6e5d1",
+      "modules": [
+        "car-setup-wizard-lib"
+      ]
+    },
+    "external/subsampling-scale-image-view/Android.bp": {
+      "sha256": "50f860b3dfb738a48a6024c3427b8d0d574a5a8fc78a533fb4b7e9a43d3546a8",
+      "modules": [
+        "subsampling-scale-image-view"
+      ]
+    },
+    "packages/apps/ManagedProvisioning/Android.bp": {
+      "sha256": "970015a9f28923fcef3e36e434c0ce7bb4a1027cd1206d32181c7861f2183bd7",
+      "modules": [
+        "managedprovisioning_protoslite",
+        "ManagedProvisioningLib"
+      ]
+    },
+    "prebuilts/maven_repo/bumptech/Android.bp": {
+      "sha256": "67381cbe00c1996234a7ea8ecc15f720b5f69aff8aa270110b0194d529c74c09",
+      "modules": [
+        "glide-prebuilt",
+        "glide-gifdecoder-prebuilt",
+        "glide-disklrucache-prebuilt",
+        "glide-annotation-and-compiler-prebuilt",
+        "glide-ktx-prebuilt",
+        "glide-compose-prebuilt",
+        "glide-annotation-processor",
+        "glide-integration-webpdecoder-prebuilt"
+      ]
     }
   },
   "proven_transitive": [
@@ -3483,6 +3634,16 @@
     "packages/modules/GeoTZ",
     "external/geojson-jackson",
     "external/jackson-annotations",
-    "external/jackson-databind"
+    "external/jackson-databind",
+    "external/ksoap2",
+    "external/zxing",
+    "packages/apps/Car/SystemUI",
+    "packages/apps/Car/Launcher",
+    "frameworks/ex",
+    "frameworks/opt/setupwizard",
+    "frameworks/opt/car/setupwizard",
+    "external/subsampling-scale-image-view",
+    "packages/apps/ManagedProvisioning",
+    "prebuilts/maven_repo/bumptech"
   ]
 }
