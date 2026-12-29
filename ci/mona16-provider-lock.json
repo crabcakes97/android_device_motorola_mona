@@ -1438,6 +1438,55 @@
       "tag": "refs/tags/android-16.0.0_r1",
       "tag_object": "120c01b5f2063b57a7fd8b9c760883a293a298a8",
       "commit": "9bdaed61465be24bccdc928bc4d042c8b512fb1d"
+    },
+    "external/accessibility-test-framework": {
+      "name": "platform/external/accessibility-test-framework",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "7680734b5c62ab460662ac52ec3fc5e90f64950c",
+      "commit": "35527c4073b7219b33e4cb52290b1a577a68810c"
+    },
+    "external/sonic": {
+      "name": "platform/external/sonic",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "311f65f68aa91b7e26d4e298f5c4e0e0919003c6",
+      "commit": "ecc59065227009230b8f52701948de495ec22a58"
+    },
+    "packages/services/Telephony": {
+      "name": "platform/packages/services/Telephony",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "255aaa0dbd76e7f9a49de609057501db6eefbe48",
+      "commit": "3066368aaebabf12ee002da3a6ceb46169a79071"
+    },
+    "packages/apps/Settings": {
+      "name": "platform/packages/apps/Settings",
+      "groups": "pdk-fs,pdk-cw-tvc,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "746a21fd57dedab20c920d573026a2f5463016ca",
+      "commit": "0fb38ed81e9b49d5da4be8f50d9d69865c1192e8"
+    },
+    "external/jsoup": {
+      "name": "platform/external/jsoup",
+      "groups": "pdk",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "a64db95ab52c6aae04c2c48425145659da3767a6",
+      "commit": "1c57858b5fc8a56e1c284dc60c59a68e7300ae2b"
+    },
+    "packages/apps/PhoneCommon": {
+      "name": "platform/packages/apps/PhoneCommon",
+      "groups": "pdk-cw-fs,pdk-fs",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "9bbb46e3ec26c88960c661432b8240d4777a2de0",
+      "commit": "8167c931b193b19a14de2ebe94b5081e34772732"
+    },
+    "external/setupdesign": {
+      "name": "platform/external/setupdesign",
+      "groups": "pdk,sysui-studio",
+      "tag": "refs/tags/android-16.0.0_r1",
+      "tag_object": "5bc18f12ef89525daeaa34025767a5f21056e26e",
+      "commit": "07da2d12899c8a083060b9bdd77473fa93564567"
     }
   },
   "latest_three": [
@@ -3100,6 +3149,76 @@
         "service-entitlement-testing-utils",
         "service-entitlement-tests"
       ]
+    },
+    "external/accessibility-test-framework/Android.bp": {
+      "sha256": "4578cbfc8a8a03e44da38a44d6d04761a0d9725e6626e4477ae49c5f8d3dcefc",
+      "modules": [
+        "aatf"
+      ]
+    },
+    "external/accessibility-test-framework/src/main/proto/Android.bp": {
+      "sha256": "7281b9b324e02f81002672aaa968f24e6656e4e976ac9f348f4263476b2c62c3",
+      "modules": [
+        "aatf-java-proto-lite"
+      ]
+    },
+    "external/sonic/Android.bp": {
+      "sha256": "f57ab6e3e858564dfc934b60739df83eba19ab2eef7adc9e00e7cf3bdbbf39f3",
+      "modules": [
+        "libsonic"
+      ]
+    },
+    "packages/services/Telephony/Android.bp": {
+      "sha256": "81a8e01cd321334a55ac1ddd46da7c7ff59ccbb2edf2a7189aae4a413f4ae54f",
+      "modules": [
+        "TeleService",
+        "SlicePurchaseController"
+      ]
+    },
+    "packages/services/Telephony/ecc/conversion_toolset_v1/proto/Android.bp": {
+      "sha256": "be4443de302954d78012b9d8b61b2867486490e1d6f3eac9a5e2db8864cf5c94",
+      "modules": [
+        "ecc-protos-lite"
+      ]
+    },
+    "packages/apps/Settings/Android.bp": {
+      "sha256": "16baa55c8fb1192691b6dfbd2d1a2f22ced469995e011ae75b3cebbd30961533",
+      "modules": [
+        "Settings-core",
+        "Settings"
+      ]
+    },
+    "packages/apps/Settings/aconfig/Android.bp": {
+      "sha256": "dbbef9a62fb004a88613b38a8d23f3e64d56aa99ebfbcfa461d9faea91d22d75",
+      "modules": [
+        "aconfig_settings_flags",
+        "aconfig_settings_flags_lib"
+      ]
+    },
+    "external/jsoup/Android.bp": {
+      "sha256": "670d392d73a48db658db771aa6b7329dcc244a252e1fc3cce7a9dee2f7573375",
+      "modules": [
+        "jsoup"
+      ]
+    },
+    "packages/apps/PhoneCommon/Android.bp": {
+      "sha256": "56a304ae5837e30b697f473e471628a9248baf8e1a5e71a3d2e9ef17f03829ce",
+      "modules": [
+        "com.android.phone.common-lib"
+      ]
+    },
+    "external/setupdesign/Android.bp": {
+      "sha256": "13bb622ccfe2d19a87b576adc5296312f676c2508621b0c00be402774751b006",
+      "modules": [
+        "setupdesign",
+        "setupdesign-strings"
+      ]
+    },
+    "external/setupdesign/lottie_loading_layout/Android.bp": {
+      "sha256": "67d0f7362215004e84a6946fa93fc5c470767cd38d64072028075371dd58b7da",
+      "modules": [
+        "setupdesign-lottie-loading-layout"
+      ]
     }
   },
   "proven_transitive": [
@@ -3292,6 +3411,13 @@
     "external/nist-sip",
     "external/nanohttpd",
     "external/setupcompat",
-    "frameworks/libs/service_entitlement"
+    "frameworks/libs/service_entitlement",
+    "external/accessibility-test-framework",
+    "external/sonic",
+    "packages/services/Telephony",
+    "packages/apps/Settings",
+    "external/jsoup",
+    "packages/apps/PhoneCommon",
+    "external/setupdesign"
   ]
 }
