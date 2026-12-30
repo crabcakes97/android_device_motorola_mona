@@ -158,13 +158,15 @@ jobs:
           m nothing -j2 2>&1 | tee "$GITHUB_WORKSPACE/qa-diagnostics/soong-graph.log"
           mka recoveryimage -j2 2>&1 | tee "$GITHUB_WORKSPACE/qa-diagnostics/build.log"
 
-      - name: Inspect experimental image metadata without publishing the image
+      - name: Validate and preserve experimental recovery image
         run: |
           set -euo pipefail
           mkdir -p qa-output
           image=android/out/target/product/mona/recovery.img
           python3 mona-device/ci/validate_recovery_image.py "$image" | tee qa-output/STRUCTURAL-CHECK-ONLY.txt
-          sha256sum "$image" > qa-output/SHA256SUMS
+          cp "$image" qa-output/recovery.img
+          cmp "$image" qa-output/recovery.img
+          (cd qa-output && sha256sum recovery.img > SHA256SUMS)
           stat -c '%s bytes' "$image" > qa-output/IMAGE-SIZE.txt
           cp qa-diagnostics/source-manifest.xml qa-diagnostics/recovery-qa-classic.patch qa-diagnostics/soong-memory.patch qa-output/
           cp mona-device/ci/{mona16-provider-lock.json,twrp-fork-lock.json} qa-output/
@@ -172,12 +174,12 @@ jobs:
             tail -n 1600 "qa-diagnostics/$file.log" > "qa-output/$file-tail.log"
             grep -Ei 'missing dep|undefined module|error:|warning:|namespace.*not exist' "qa-diagnostics/$file.log" > "qa-output/$file-findings.txt" || true
           done
-          printf 'Dependencies Disabled — Experimental; compile diagnostics only. Not a validated recovery. No image distributed. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
+          printf 'Dependencies Disabled — Experimental; structural checks only. Image supplied for offline inspection, not a validated recovery or release. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
 
-      - name: Upload experimental diagnostics only (never a recovery image)
+      - name: Upload experimental image and diagnostics (not a release)
         uses: actions/upload-artifact@v4
         with:
-          name: mona-android16-Dependencies-Disabled-experimental-diagnostics-${{ github.run_id }}
+          name: mona-android16-Dependencies-Disabled-UNTESTED-image-${{ github.run_id }}
           path: qa-output/
           retention-days: 7
           if-no-files-found: error
