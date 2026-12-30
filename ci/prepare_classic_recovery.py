@@ -46,6 +46,11 @@ def patch_source(root):
     require('ADD_ACTION(disableAVB2)' not in pending['gui/action.cpp'], "AVB2 action still exposed")
     for name,data in pending.items():
         (root/name).write_text(data)
+    # Port the previously hardware-tested 12.1 Mona force feedback implementation.
+    ff_path = root / "twrpminui/force_feedback.cpp"
+    require(hashlib.sha256(ff_path.read_bytes()).hexdigest() == "3c0057c512bccd6689d0f0fb11a8d2c233d28973279845607f518efee6276006", "Mona FF preimage changed")
+    ff_path.write_text((Path(__file__).resolve().parent / "mona-force-feedback.cpp").read_text())
+    print("Mona FF_CONSTANT: exact Qualcomm device, bounded pulse, retained effect.")
     print("Pinned classic source: authentication/verified-boot guards and DRM cleanup applied.")
 
 def main():
