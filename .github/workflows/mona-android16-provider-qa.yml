@@ -51,6 +51,48 @@ jobs:
           python3 ci/check_source_qa.py
           git rev-parse HEAD
 
+      - name: Check out exact previously touch-tested 12.1 tree
+        uses: actions/checkout@v4
+        with:
+          ref: 5f558fcc1e41f37d0fe3570560dd09f4ff9718bf
+          path: mona-touch-reference
+          persist-credentials: false
+
+      - name: Stage only the twelve previously verified stock touch inputs
+        run: |
+          set -euo pipefail
+          test "$(git -C mona-touch-reference rev-parse HEAD)" = 5f558fcc1e41f37d0fe3570560dd09f4ff9718bf
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          dev = pathlib.Path("mona-device")
+          ref = pathlib.Path("mona-touch-reference/recovery/root")
+          root = dev / "recovery/root"
+          records = json.loads((dev / "prebuilt/boost-touch-inputs.json").read_text())["files"]
+          assert len(records) == 12
+          staged = []
+          for entry in records:
+              partition, rel = entry["path"].split("/", 1)
+              assert partition in ("vendor", "vendor_dlkm")
+              name = pathlib.Path(rel).name
+              assert name.endswith((".ko", ".bin"))
+              dest = pathlib.Path("lib") / ("firmware" if partition == "vendor" else "modules") / name
+              src = ref / dest
+              assert src.is_file() and not src.is_symlink(), dest
+              assert hashlib.sha256(src.read_bytes()).hexdigest() == entry["sha256"], dest
+              staged.append((src, dest, partition, entry["sha256"]))
+          for src, dest, partition, expected in staged:
+              targets = [root / dest]
+              if partition == "vendor":
+                  targets.append(root / "vendor/firmware" / dest.name)
+              for target in targets:
+                  assert not target.exists(), target
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(src, target)
+                  assert hashlib.sha256(target.read_bytes()).hexdigest() == expected
+              print("VERIFIED", dest, expected)
+          PY
+          python3 mona-device/tools/check-tree.py
+
       - name: Prepare disposable hosted build runner
         run: |
           set -euo pipefail
@@ -113,6 +155,18 @@ jobs:
         run: |
           set -euo pipefail
           python3 "$GITHUB_WORKSPACE/mona-device/ci/prepare_classic_recovery.py" bootable/recovery
+          # Preserve the native Android 16 theme, but use the proven 12.1 clock x-position.
+          python3 - <<'PY'
+          import hashlib, pathlib
+          p = pathlib.Path("bootable/recovery/gui/theme/portrait_hdpi/ui.xml")
+          raw = p.read_bytes()
+          assert hashlib.sha256(raw).hexdigest() == "528bfd373d5446c42d202484358b452ae436b327b042f9d4863fe058f13a3dbb"
+          for token in (b"{clock_12_pos}", b"{clock_24_pos}"):
+              assert raw.count(token) == 1
+              raw = raw.replace(token, b"600")
+          p.write_bytes(raw)
+          print("Verified clock positions: 600px (1080px theme), both clock formats.")
+          PY
           git -C bootable/recovery diff --check
           git -C bootable/recovery diff > "$GITHUB_WORKSPACE/qa-diagnostics/recovery-qa-classic.patch"
 
@@ -164,6 +218,31 @@ jobs:
           mkdir -p qa-output
           image=android/out/target/product/mona/recovery.img
           python3 mona-device/ci/validate_recovery_image.py "$image" | tee qa-output/STRUCTURAL-CHECK-ONLY.txt
+          python3 - "$image" <<'PY' | tee qa-output/TOUCH-INPUT-VERIFICATION.txt
+          import hashlib, json, pathlib, struct, subprocess, sys
+          raw = pathlib.Path(sys.argv[1]).read_bytes()
+          size = struct.unpack_from("<I", raw, 12)[0]
+          data = subprocess.run(["lz4", "-d", "-c"], input=raw[4096:4096+size], check=True, stdout=subprocess.PIPE).stdout
+          expected = json.loads(pathlib.Path("mona-device/prebuilt/boost-touch-inputs.json").read_text())["files"]
+          hashes = {}
+          offset = 0
+          while offset + 110 <= len(data):
+              assert data[offset:offset+6] in (b"070701", b"070702"), offset
+              length = int(data[offset+54:offset+62], 16)
+              namelen = int(data[offset+94:offset+102], 16)
+              name = data[offset+110:offset+110+namelen-1].decode().removeprefix("./")
+              offset = (offset + 110 + namelen + 3) & ~3
+              if name == "TRAILER!!!":
+                  break
+              hashes[name] = hashlib.sha256(data[offset:offset+length]).hexdigest()
+              offset = (offset + length + 3) & ~3
+          for entry in expected:
+              partition, rel = entry["path"].split("/", 1)
+              path = "lib/" + ("firmware/" if partition == "vendor" else "modules/") + pathlib.Path(rel).name
+              assert hashes.get(path) == entry["sha256"], f"missing or mismatched built input: {path}"
+              print("PASS", path, hashes[path])
+          print("All 12 matched. Hardware touch still requires testing.")
+          PY
           cp "$image" qa-output/recovery.img
           cmp "$image" qa-output/recovery.img
           (cd qa-output && sha256sum recovery.img > SHA256SUMS)
@@ -174,7 +253,7 @@ jobs:
             tail -n 1600 "qa-diagnostics/$file.log" > "qa-output/$file-tail.log"
             grep -Ei 'missing dep|undefined module|error:|warning:|namespace.*not exist' "qa-diagnostics/$file.log" > "qa-output/$file-findings.txt" || true
           done
-          printf 'Dependencies Disabled — Experimental; structural checks only. Image supplied for offline inspection, not a validated recovery or release. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
+          printf 'Dependencies Disabled — Experimental; structural checks only. Includes verified 12.1 stock touch files and clock placement; hardware validation pending. Not a validated recovery or release. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
 
       - name: Upload experimental image and diagnostics (not a release)
         uses: actions/upload-artifact@v4
