@@ -93,6 +93,87 @@ jobs:
           PY
           python3 mona-device/tools/check-tree.py
 
+      - name: Stage isolated 12.1 hardware-module compatibility candidate
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, shutil
+          dev = pathlib.Path("mona-device")
+          source = pathlib.Path("mona-touch-reference")
+          ref = source / "recovery/root/lib/modules"
+          dest = dev / "recovery/root/lib/modules"
+          manifest = json.loads((source / "docs/stock-prebuilts.json").read_text())
+          locked = manifest["sha256"]
+          for path, record in manifest["boost_touch_test_overlay"]["files"].items():
+              locked[path] = record["sha256"]
+          def digest(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+          def verified(name):
+              p = ref / name
+              assert p.is_file() and not p.is_symlink(), name
+              assert digest(p) == locked["recovery/root/lib/modules/" + name], name
+              return p
+          deps = {}
+          dep_lines = {}
+          for line in verified("modules.dep").read_text().splitlines():
+              if ":" not in line:
+                  continue
+              key, rest = line.split(":", 1)
+              name = pathlib.Path(key).name
+              deps[name] = [pathlib.Path(s).name for s in rest.split()]
+              dep_lines[name] = line
+          soft_lines = {}
+          canonical = {name.removesuffix(".ko").replace("-", "_"): name for name in deps}
+          for line in verified("modules.softdep").read_text().splitlines():
+              parts = line.split()
+              if parts and parts[0] == "softdep" and len(parts) > 2:
+                  soft_lines[parts[1].replace("-", "_")] = (line, [s.replace("-", "_") for s in parts[2:] if s not in ("pre:", "post:")])
+          # The two charger/ADSP roots mirror the 12.1 board's normal module list.
+          # Thermal modules are bundled for inspection, not newly forced to load.
+          roots = ("goodix_brl_mmi.ko", "adsp_loader_dlkm.ko", "qti_glink_charger.ko", "thermal_config.ko", "thermal_pause.ko", "qti_thermal_vendor_hooks.ko")
+          closure = set()
+          def visit(name):
+              if name in closure:
+                  return
+              assert name in deps, name
+              closure.add(name)
+              for dep in deps[name]:
+                  visit(dep)
+              for soft in soft_lines.get(name.removesuffix(".ko").replace("-", "_"), ("", []))[1]:
+                  visit(canonical[soft])
+          for name in roots:
+              visit(name)
+          assert 30 < len(closure) < 70, len(closure)
+          records = {}
+          for name in sorted(closure):
+              p = verified(name)
+              target = dest / name
+              if target.exists():
+                  assert digest(target) == digest(p), name
+              else:
+                  shutil.copyfile(p, target)
+              records[name] = digest(target)
+              print("VERIFIED", name, records[name])
+          # Retain dependency information for libmodprobe's ordinary, non-forced loading.
+          (dest / "modules.dep").write_text("\n".join(dep_lines[n] for n in sorted(closure)) + "\n")
+          (dest / "modules.softdep").write_text("\n".join(soft_lines[n.removesuffix(".ko").replace("-", "_")][0] for n in sorted(closure) if n.removesuffix(".ko").replace("-", "_") in soft_lines) + "\n")
+          aliases = []
+          for line in verified("modules.alias").read_text().splitlines():
+              parts = line.split()
+              if len(parts) == 3 and parts[0] == "alias" and canonical.get(parts[2].replace("-", "_")) in closure:
+                  aliases.append(line)
+          (dest / "modules.alias").write_text("\n".join(aliases) + "\n")
+          for n in ("modules.dep", "modules.softdep", "modules.alias"):
+              records[n] = digest(dest / n)
+          (dev / "prebuilt/legacy-hardware-staged.json").write_text(json.dumps(records, indent=2) + "\n")
+          board = dev / "BoardConfig.mk"
+          s = board.read_text()
+          old = 'TW_LOAD_VENDOR_MODULES := "mmi_relay.ko sensors_class.ko panel_event_notifier.ko touchscreen_mmi.ko hall_pen.ko mmi_annotate.ko mmi_info.ko goodix_brl_mmi.ko"'
+          assert s.count(old) == 1
+          board.write_text(s.replace(old, old[:-1] + ' adsp_loader_dlkm.ko qti_glink_charger.ko"'))
+          print("Verified previous hardware closure; no forced module loading or kernel ABI override.")
+          PY
+
       - name: Prepare disposable hosted build runner
         run: |
           set -euo pipefail
@@ -242,6 +323,12 @@ jobs:
               assert hashes.get(path) == entry["sha256"], f"missing or mismatched built input: {path}"
               print("PASS", path, hashes[path])
           print("All 12 matched. Hardware touch still requires testing.")
+          legacy = json.loads(pathlib.Path("mona-device/prebuilt/legacy-hardware-staged.json").read_text())
+          for name, expected_hash in legacy.items():
+              path = "lib/modules/" + name
+              assert hashes.get(path) == expected_hash, f"missing or mismatched legacy candidate input: {path}"
+              print("PASS legacy", path, expected_hash)
+          print("Legacy modules packaged; compatibility with this phone's kernel is not established.")
           PY
           cp "$image" qa-output/recovery.img
           cmp "$image" qa-output/recovery.img
@@ -253,7 +340,7 @@ jobs:
             tail -n 1600 "qa-diagnostics/$file.log" > "qa-output/$file-tail.log"
             grep -Ei 'missing dep|undefined module|error:|warning:|namespace.*not exist' "qa-diagnostics/$file.log" > "qa-output/$file-findings.txt" || true
           done
-          printf 'Dependencies Disabled — Experimental; structural checks only. Includes verified 12.1 stock touch files and clock placement; hardware validation pending. Not a validated recovery or release. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
+          printf 'Dependencies Disabled — Experimental; structural checks only. Includes verified 12.1 touch files, clock placement and legacy charger/thermal candidate modules. Normal kernel module checks retained; compatibility unknown. Hardware validation pending. Not a validated recovery or release. Do not flash.\nSource commit: %s\nVariant: %s\n' "$GITHUB_SHA" "$BUILD_VARIANT" > qa-output/QA-STATUS.txt
 
       - name: Upload experimental image and diagnostics (not a release)
         uses: actions/upload-artifact@v4
